@@ -1,0 +1,11 @@
+keyword,landing_page,intent,notes
+Etno selo Dukat,https://etnoselodukat.rs/,brand,Track separately from nonbrand queries
+Etno selo Mislođin,https://etnoselodukat.rs/,local discovery,Include Mislodjin and Cyrillic variants in grouped analysis
+Restoran Mislođin,https://etnoselodukat.rs/restoran/,restaurant,Include Mislodjin and Cyrillic variants
+Restoran Obrenovac,https://etnoselodukat.rs/restoran/,restaurant,Restaurant is in Mislođin near Obrenovac
+Smeštaj Mislođin,https://etnoselodukat.rs/smestaj/,accommodation,Include smestaj and Mislodjin variants
+Smeštaj Obrenovac,https://etnoselodukat.rs/smestaj/,accommodation,Do not create a duplicate city landing page
+Proslave Mislođin,https://etnoselodukat.rs/proslave/,celebrations,Only confirmed family celebrations
+Proslave Obrenovac,https://etnoselodukat.rs/proslave/,celebrations,No separate wedding baptism birthday pages yet
+Etno sela u blizini Beograda,https://etnoselodukat.rs/,destination comparison,Current best existing page; informational comparison intent only partly satisfied
+Etno restoran Beograd,https://etnoselodukat.rs/restoran/,restaurant discovery,Be clear about Mislođin location; lower geographical match for central Belgrade intent

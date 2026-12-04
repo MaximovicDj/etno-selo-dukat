@@ -1,0 +1,177 @@
+ETNO SELO DUKAT — ODRŽAVANJE, A11Y I BEZBEDNOST
+03.12.2026. Vue 3 + Vite MPA ostaje postojeća arhitektura.
+
+AUTORITATIVNI PODACI
+
+src/content.js:
+- venue: naziv, telefon i izvedeni tel link, email, adresa, lokacija, Maps,
+  društveni profili i potvrđeno radno vreme. JSON-LD koristi isti venue.
+- navigation: id/href/label glavnih stranica; header, 404 servisni linkovi i
+  site.config.js koriste istu konfiguraciju. Koriste se canonical root putanje.
+- copy.offer.price/currency: tekst ponude sredom i alt plakata izvode cenu.
+  Aktuelnost ponude se i dalje proverava, kao u prethodnom sadržaju.
+- accommodationPage.pricing.amountEUR: vidljivo „Преноћиште 40 €“; ovo nije
+  potvrda osnova po osobi/jedinici ili uključenog doručka.
+- celebration.capacity: 70; naslovi, tekst i SEO opis izvode isti kapacitet.
+  Stari, nekorišćeni iznosi 28/35/40 i priceUnit uklonjeni su iz paketa.
+
+src/restaurantMenu.js ostaje jedini izvor tekstualnog jelovnika i njegovih
+cena, uključujući Menu/Offer schema. Cene jela nisu menjane. Originalni
+plakati ostaju na svojim javnim URL-ovima; stvarnu poslovnu promenu treba
+uskladiti i sa njihovim sadržajem, ne samo sa tekstom/JSON-LD-om.
+SEO metadata ostaje u site.config.js, graph u scripts/seo.mjs.
+Poslovni podaci se ne menjaju na osnovu pretpostavki ili samo tuđeg imenika.
+
+NEAKTIVNE KOMPONENTE
+
+StorySection.vue nije bio importovan ni korišćen u aktivnom source grafu.
+ImageCarousel.vue koristio je samo StorySection. Nakon provere source
+referenci uklonjene su ove dve komponente i nekorišćeni copy.restaurant i
+copy.accommodation blokovi. PhotoGallery i ImageLightbox ostaju aktivni.
+CSS nije automatski brisan: istorijski selektori mogu preklapati aktivne
+komponente i zahtevaju coverage plus testiranje svih stanja/breakpoint-a.
+Nijedna originalna ili generisana slika nije obrisana ovim zadatkom.
+
+PROCEDURA DODAVANJA NOVE SEO STRANICE
+
+1. Potvrditi namenu, poslovne činjenice, canonical putanju i sadržaj. Ne
+   menjati postojeće URL-ove. Za standardne direktorijumske stranice ostaje /.
+2. Napraviti src/<Name>Page.vue: jedan H1, semantički naslovi, vidljiv koristan
+   tekst, SiteHeader sa odgovarajućim current id-jem, SiteFooter i skip-link.
+   Glavni sadržaj treba da ima id="main" i tabindex="-1". Za fotografije
+   koristiti postojeće VenueImage/ResponsiveImage i opisne alt tekstove.
+3. Za novu glavnu stranicu dopuniti content.navigation jedinstvenim id-jem,
+   canonical href-om i labelom. Za stranicu van glavne navigacije planirati
+   eksplicitno povezivanje i prilagoditi test koji proverava glavne rute.
+4. Napraviti <putanja>/index.html prema postojećim entry fajlovima: lang="sr",
+   charset, viewport bez zabrane zoom-a, theme-color, favicon, #app i
+   #image-lightboxes. Bez ručno dupliranog title/description/OG/Twitter bloka.
+5. Napraviti src/<entry>.js: import mountPage i page komponente, zatim iste
+   globalne CSS slojeve istim redosledom kao u postojećim entry fajlovima.
+   mountPage bira hydration za prerenderovan HTML, a createApp za dev shell.
+6. U site.config.js dodati file, route podatke, jedinstven title/description i
+   postojeću sliku. Za glavne stranice koristiti route(id), koji uzima
+   putanju/label/component iz navigation. Dodati entry u vite.config.js
+   build.rollupOptions.input. Dodati komponentu i mapiranje istog id-ja u
+   src/entry-server.js. Naziv component mora odgovarati SSR registru.
+7. Za hero preload dodati samo opravdan početni LCP resurs u preloadImages;
+   isti srcset i sizes moraju važiti za preload i HTML sliku. Ne preloadovati
+   celu galeriju. Ako su slike nove, prvo images:optimize, uz čuvanje originala.
+8. Dodati prirodne kontekstualne linkove sa relevantnih postojećih stranica.
+   Sitemap i robots se generišu automatski. JSON-LD dopuniti samo kada stvarni
+   sadržaj to opravdava; ne kopirati Event/FAQ/Offer bez odgovarajućih podataka.
+9. Pokrenuti build, verify-build i sve testove ispod. Pregledati dist HTML bez
+   JavaScripta: sadržaj, jedan H1/title/description/canonical, linkove,
+   fragmente, alt, schema i sitemap. Ažurirati očekivanja testova za novu rutu.
+   Proveriti status 200/404 i host pravila tek na odobrenom preview/deploy-u.
+
+Trenutni depth prop rešava root i jedan nivo direktorijuma, uključujući
+legacy magaze.html. Za dublje rute mora se posebno proveriti relativni home
+link headera/footera i putanja favicon-a; depth nije automatski višeslojni router.
+Ne objavljivati samo sirovi vite build bez postbuild prerender koraka.
+
+PRISTUPAČNOST I SSR
+
+- Noscript stil u generisanom head-u otkriva mobilne navigacione linkove u
+  toku dokumenta i skriva nefunkcionalni toggle. Desktop i JS meni ostaju.
+- Header zadržava Tab/Shift+Tab disclosure obrazac: Escape vraća fokus na
+  toggle, a izlazak fokusa iz headera zatvara mobilni prikaz. Nema role=menu
+  niti nepotrebne zamke za fokus. Linkovi i button imaju nativnu aktivaciju.
+- Skip-link target je eksplicitno fokusabilan, ali nije dodatna Tab stanica.
+- Footer dobija godinu tokom prerendera, upisuje je u data-copyright-year,
+  a klijent je pre hydration-a ponovo čita. Nije zavisan od klijentove godine
+  ili vremenske zone. Rebuild osvežava godinu; planirati godišnji rebuild.
+- Footer hover kontrast na jednobojnoj pozadini: 2,49:1 -> 11,91:1.
+  Fokusni okvir: 2,61:1 -> 6,74:1. Ovo je proračun poznatih boja, ne kompletna
+  browser provera svih pozadina, tekstova ili WCAG usaglašenosti.
+- Blago je potamnjena postojeća hover boja na svetloj podlozi. Kontakt linkovi
+  mogu da se skupljaju i prelome dugačak email pri uskom viewport-u/zoom-u.
+- BackToTop i CSS scroll poštuju prefers-reduced-motion; normalne animacije
+  i galerijski efekti nisu uklanjani.
+
+Browser access host nije dostupan. Pre objave ručno proveriti 320/360/390 px,
+200% i 400% zoom, Tab/Shift+Tab/Enter/Space/Escape, vidljiv fokus, otvoreni
+meni, lightbox fokus trap/restore, menu tabove i no-JS navigaciju. SSR i
+handlerski testovi nisu zamena za browser/screen-reader proveru.
+
+ZAVISNOSTI I SEC PROVERA
+
+Online npm audit --json: 0 poznatih prijavljenih ranjivosti na datum provere.
+Nije pokrenut audit fix, npm update, npm install niti automatski prune.
+Direktne zavisnosti imaju aktivnu namenu:
+- vue 3.5.44: aplikacija i SSR.
+- vite 7.3.7: build, dev i SSR/test loader.
+- @vitejs/plugin-vue 6.0.10: SFC kompilacija.
+- sharp 0.35.5: optimizacija slika i provere metadata/transparencije.
+npm ls prijavljuje lokalne extraneous @emnapi/runtime, @img/sharp-wasm32 i
+tslib; nisu dodate aplikacione dependencije. Ne brisati naslepo lokalni
+node_modules. Čistu reprodukciju npm ci proveriti u zasebnom čistom okruženju.
+package-lock.json nije menjan ovim zadatkom.
+Privremeni SSR/test Vite serveri imaju hmr:false, da paralelni testovi ne
+otvaraju isti HMR WebSocket port. HMR normalnog dev servera ostaje uključen.
+
+Javni HTTPS odgovor ima X-Content-Type-Options: nosniff i
+Referrer-Policy: strict-origin-when-cross-origin. Iste vrednosti su eksplicitno
+uključene u generisani Pages _headers. U uzorku nisu prisutni CSP/HSTS/X-Frame-
+Options/Permissions-Policy; odsustvo samo po sebi ne dokazuje ranjivost.
+Stroga CSP, HSTS includeSubDomains i iframe zabrane nisu dodati bez provere.
+Nema novih tajni ili credentials u klijentskom kodu; .env.production ostaje
+ignorisan, a build ne objavljuje npm audit izveštaj ili ovu dokumentaciju.
+
+CSP inventar pre bilo kakve buduće politike:
+- lokalni module scriptovi i modulepreload; Google Fonts CSS i fonts.gstatic;
+- inline noscript CSS i dinamički Vue style atributi/CSS promenljive;
+- JSON-LD script blokovi, Teleport i Cloudflare email decode transformacija;
+- lokalne responsive slike i dekoracije; Maps/social linkovi nisu iframe-ovi.
+Prvo izdvojen preview sa Content-Security-Policy-Report-Only i definisanim
+načinom prikupljanja izveštaja, zatim provera svih stranica, no-JS i dijaloga.
+Ne dodavati unsafe-eval ili široku unsafe-inline politiku napamet. Potrebu za
+nonce/hash i style-src-attr pravilima rešiti prema stvarnim izveštajima.
+
+POSEBNI PREDLOZI ZA VEĆE ZADATKE — NISU IMPLEMENTIRANI
+
+1. Jedinstven registry entry/SSR/build podataka ili generator stranice, uz
+   migracione testove svih postojećih ruta. Trenutni eksplicitni MPA postupak
+   ostaje jer takav refaktor prevazilazi male, bezbedne korekcije.
+2. Razdvajanje build originala u build-assets/ od javnog output-a: prvo popis
+   svih source putanja, fallback-ova, spolja linkovanih originala i logova.
+   Direktni originalni jelovnici i plakat sredom moraju ostati na postojećim
+   URL-ovima. Za druge stare javne URL-ove predvideti kopiju/alias ili odobren
+   permanentni redirect, pre pomeranja. Ne izvršavati masovno uklanjanje iz
+   public/. Originals nisu browser trošak dok se stvarno ne zatraže, ali jesu
+   deo deploy veličine. Ovaj zadatak ih ne pomera niti briše.
+3. CSS slojevi: coverage na svim rutama/breakpoint-ima i aktivnim stanjima,
+   pa postepeno uklanjanje uz vizuelnu regresiju. Ne brisati po duplikatima.
+4. CSP/hardening i potpuni WCAG audit kao zasebni, merljivi zadaci.
+
+PROVERE POSLE IZMENA
+npm.cmd run build -- --configLoader native
+node scripts/verify-build.mjs
+npm.cmd run test:quality
+npm.cmd run test:gallery
+npm.cmd run test:images
+npm.cmd run test:schema
+npm.cmd run test:hosting
+npm.cmd audit --json
+
+Commit, push, deploy i infrastrukturne izmene zahtevaju zasebno odobrenje.
+
+FAJLOVI IZMENJENI OVIM ZADATKOM
+Podaci/rute: src/content.js, site.config.js.
+Zajedničke komponente: src/components/SiteHeader.vue, SiteFooter.vue,
+  BackToTop.vue.
+Skip-link target / 404 navigacija: src/App.vue, RestaurantPage.vue,
+  AccommodationPage.vue, CelebrationsPage.vue, ContactPage.vue,
+  NotFoundPage.vue.
+Stilovi: src/style.css, src/enhancements.css.
+Build/hosting: scripts/seo.mjs, scripts/hosting-headers.mjs,
+  scripts/prerender.mjs.
+Testovi: scripts/test-quality.mjs (nov), scripts/test-hosting.mjs,
+  scripts/test-gallery.mjs, scripts/test-images.mjs.
+Dokumentacija/pokretanje: README.md, package.json, ovaj dokument (nov).
+Uklonjeno: src/components/StorySection.vue, src/components/ImageCarousel.vue.
+
+Reference:
+https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/
+https://docs.npmjs.com/cli/v11/commands/npm-audit/
+docs/hosting-tehnicki-seo.txt

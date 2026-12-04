@@ -5,6 +5,10 @@
   "type": "module",
   "scripts": {
     "test:gallery": "node scripts/test-gallery.mjs",
+    "test:schema": "node scripts/test-schema.mjs",
+    "test:images": "node scripts/test-images.mjs",
+    "test:hosting": "node scripts/test-hosting.mjs",
+    "test:quality": "node scripts/test-quality.mjs",
     "images:optimize": "node scripts/optimize-images.mjs",
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",

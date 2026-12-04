@@ -1,0 +1,97 @@
+{
+  "capturedAt": "2026-12-03T19:57:49.819Z",
+  "build": {
+    "command": "npm.cmd run build -- --configLoader native",
+    "exitCode": 0,
+    "prerenderedPages": 7,
+    "compressedFiles": 30
+  },
+  "tests": [
+    {
+      "command": "npm.cmd run test:gallery",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "17b6e6",
+        "wall_time_seconds": 0.0000295,
+        "exit_code": 0,
+        "original_token_count": 172,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\n\n> etno-selo-dukat@1.0.0 test:gallery\n> node scripts/test-gallery.mjs\n\n✔ keeps the displayed image until ready and warms both neighbors (1.7841ms)\n✔ rapid forward/back clicks and closing cannot commit stale requests (0.4066ms)\n✔ indicator waits 250ms and an error preserves the old image (0.8666ms)\n✔ single-image galleries do not issue duplicate neighbor requests (0.3104ms)\n✔ responsive preloader waits for decode, reuses work, and retries failures (1.2285ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 48.9046\n"
+      }
+    },
+    {
+      "command": "npm.cmd run test:schema",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "90ef7f",
+        "wall_time_seconds": 0.0000292,
+        "exit_code": 0,
+        "original_token_count": 210,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\n\n> etno-selo-dukat@1.0.0 test:schema\n> node scripts/test-schema.mjs\n\n✔ prerendered graphs match the generator and preserve linked entity identifiers (26.5312ms)\n✔ menu sections, all dishes and offers match the visible restaurant menu (26.7937ms)\n✔ menu identifiers survive reordering, and invalid prices do not create offers (1.2775ms)\n✔ accommodation describes existing units without selling unconfirmed availability (0.4764ms)\n✔ celebrations are a linked service without events or unpublished package prices (0.3526ms)\n✔ opening hours use the owner-confirmed schedule and remain absent otherwise (0.3581ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 65.2147\n"
+      }
+    },
+    {
+      "command": "npm.cmd run test:images",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "53af8a",
+        "wall_time_seconds": 4.5701499,
+        "exit_code": 0,
+        "original_token_count": 242,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\n\n> etno-selo-dukat@1.0.0 test:images\n> node scripts/test-images.mjs\n\n✔ all manifest candidates exist and have matching intrinsic dimensions within resize rounding (3129.6508ms)\n✔ reviewed large variants stay within their selective transfer budgets (4.6754ms)\n✔ the transparent decoration preserves its alpha channel and provides mobile candidates (544.3947ms)\n✔ hero preloads and initial HTML images share the exact responsive request hints (7.9553ms)\n✔ Wednesday posters stay lazy and retain the original full-size link (3.7514ms)\n✔ the runtime manifest preserves every responsive URL and dimension without build metadata (149.6931ms)\n✔ font requests retain all active families and weights without unused Noto Sans italics (17.5411ms)\nℹ tests 7\nℹ suites 0\nℹ pass 7\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3893.579\n"
+      }
+    },
+    {
+      "command": "npm.cmd run test:hosting",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "6f3b5a",
+        "wall_time_seconds": 1.0937519,
+        "exit_code": 0,
+        "original_token_count": 183,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\n\n> etno-selo-dukat@1.0.0 test:hosting\n> node scripts/test-hosting.mjs\n\n✔ the built Pages policy is generated from the actual assets and respects platform limits (4.1439ms)\n✔ only versioned JS, CSS and optimized image variants receive immutable caching (69.767ms)\n✔ header generation fails instead of silently exceeding Pages limits (0.6323ms)\n✔ every gzip and Brotli sidecar decompresses to the exact original file (135.547ms)\n✔ legacy accommodation redirects remain permanent and unchanged (4.8704ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 220.9762\n"
+      }
+    },
+    {
+      "command": "npm.cmd run test:quality",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "b96872",
+        "wall_time_seconds": 0.619098,
+        "exit_code": 0,
+        "original_token_count": 240,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\n\n> etno-selo-dukat@1.0.0 test:quality\n> node scripts/test-quality.mjs\n\n✔ navigation, SEO routes and prerendered header links share one canonical configuration (22.3493ms)\n✔ all pages retain a focusable skip target and mobile no-JavaScript navigation fallback (12.2839ms)\n✔ shared price and capacity getters retain the displayed values and propagate owner edits (0.6891ms)\n✔ removed legacy components have no remaining source references (50.5806ms)\n✔ navigation keyboard handlers restore focus on Escape and close on focus exit (481.0805ms)\n✔ footer retains the prerendered year when the client clock has moved to another year (156.338ms)\n✔ corrected solid footer and navigation colors meet their contrast thresholds (1.8798ms)\nℹ tests 7\nℹ suites 0\nℹ pass 7\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 777.874\n"
+      }
+    },
+    {
+      "command": "node scripts/verify-build.mjs",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "b8c938",
+        "wall_time_seconds": 0.1841706,
+        "exit_code": 0,
+        "original_token_count": 42,
+        "output": "Verified 6 HTML pages and 404: headings, metadata, structured data, scoped CSS, local links and fragments. Contextual links, canonical paths and breadcrumbs verified.\n"
+      }
+    },
+    {
+      "command": "npm.cmd audit --json",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "adfcb6",
+        "wall_time_seconds": 2.6964192000000002,
+        "exit_code": 1,
+        "original_token_count": 173,
+        "output": "npm warn Unknown env config \"min-release-age\". This will stop working in the next major version of npm.\nnpm warn audit request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: \nnpm error audit endpoint returned an error\n{\n  \"message\": \"request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: \",\n  \"error\": {\n    \"summary\": \"\",\n    \"detail\": \"\"\n  }\n}\nnpm error Log files were not written due to an error writing to the directory: C:\\Users\\maxim\\AppData\\Local\\JetBrains\\PhpStorm2026.2\\acp-agents\\.runtimes\\node\\24.19.0\\npm-cache\\_logs\nnpm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal\n"
+      }
+    }
+  ],
+  "securityRetry": {
+    "command": "npm.cmd audit --json",
+    "exitCode": 0,
+    "knownVulnerabilities": 0
+  },
+  "browser": {
+    "status": "not_run",
+    "reason": "Automatic approval review rejected browser inventory because it could inspect an unrelated Chrome session. No workaround attempted."
+  }
+}

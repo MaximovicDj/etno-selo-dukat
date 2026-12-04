@@ -1,0 +1,5 @@
+{
+    "completedAt":  "2026-12-02T15:27:30.5441883+01:00",
+    "exitCode":  0,
+    "command":  "npm.cmd run build -- --configLoader native"
+}

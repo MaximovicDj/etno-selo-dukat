@@ -1,0 +1,9 @@
+# Local raw snapshots. Keep summarized audit evidence in version control if approved.
+/html/
+/production/
+# Reproducible copies of build output, not repository source files.
+/404.html
+/_headers
+/_redirects
+/robots.txt
+/sitemap.xml

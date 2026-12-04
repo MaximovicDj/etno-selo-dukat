@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { createServer } from 'vite';
+import { runtimeImageManifestPlugin } from './runtime-image-manifest.mjs';
 
 // Load the production modules through Vite, including their JSON manifest import.
 const server = await createServer({
-  configFile: false, appType: 'custom',
+  configFile: false, appType: 'custom', plugins: [runtimeImageManifestPlugin()],
   optimizeDeps: { noDiscovery: true, include: [] },
-  server: { middlewareMode: true, watch: null },
+  server: { middlewareMode: true, watch: null, hmr: false },
 });
 const deferred = () => {
   let resolve, reject;

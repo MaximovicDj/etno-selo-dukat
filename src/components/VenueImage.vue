@@ -35,6 +35,7 @@ watch(
       v-if="!failed"
       :source="image.src"
       :sizes="sizes"
+      :fixed-sizes="eager"
       :alt="image.alt"
       :eager="eager"
       :priority="eager ? 'high' : 'auto'"

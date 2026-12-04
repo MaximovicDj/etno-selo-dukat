@@ -311,7 +311,7 @@ main section::before,
 .animal-copy {
   padding: 23px 20px 27px;
 }
-.animal-copy h3 {
+.animal-copy :is(h3, h4) {
   color: #5f3d2f;
   margin-bottom: 12px;
 }
@@ -569,7 +569,7 @@ main section::before,
   .animal-copy {
     padding: 18px 12px 22px;
   }
-  .animal-copy h3 {
+  .animal-copy :is(h3, h4) {
     font-size: 1.5rem;
   }
   .animal-copy p {

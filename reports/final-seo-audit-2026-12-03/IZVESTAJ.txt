@@ -1,0 +1,403 @@
+ZAVRŠNI SEO I TEHNIČKI AUDIT — ETNO SELO DUKAT
+Datum: 3. decembar 2026.
+
+1. OBIM I ZAKLJUČAK
+
+Izvršena je provera trenutnog lokalnog projekta, kompletnog produkcijskog builda,
+postojećih testova i javnih produkcijskih odgovora. Poređenje je zasnovano na
+reports/baseline-2026-12-02, trenutnom kodu i njegovom diff-u. Originalni potpuni
+tekst početnog audita nije pronađen u ovom checkout-u; oznake nalaza koriste se
+u značenju koje je korisnik naveo u zadacima. Ne tvrdi se nezavisna provera svake
+rečenice nedostupnog originalnog dokumenta.
+
+Lokalni build i svih 30 testova prolaze. Nije utvrđen P0 problem u izvršenim
+proverama. Ovo nije potpuno browser odobrenje za produkciju: hydration,
+Cloudflare email transformacija, vizuelni responsive prikaz i realne interakcije
+ostaju za proveru u namenskom browseru.
+
+PRODUKCIJA JOŠ PRIKAZUJE STARE SEO NASLOVE NA SVIH PET STRANICA.
+Lokalno pripremljena poboljšanja ne smeju se predstavljati kao već objavljena.
+Nije izvršen commit, push, deploy, promena DNS-a ili instalacija analytics-a.
+U ovom zadatku dodata je isključivo dokumentacija/evidencija u ovoj reports mapi.
+Sirovi HTML i HTTP odgovori čuvaju se lokalno i isključeni su iz Git-a lokalnim
+.gitignore fajlom. Postojeće korisničke izmene i staging nisu menjani.
+
+2. STANJE PRE OPTIMIZACIJE
+
+Baseline je već imao Vue 3 + Vite MPA, prerendering, tekstualni jelovnik,
+responsive WebP infrastrukturu, JSON-LD, sitemap i robots. To nisu nove funkcije.
+Prerendering i postojeći URL-ovi su zadržani, bez prelaska na Nuxt.
+
+Početni podaci koje je dostavio korisnik do 2. decembra: 648 prikaza,
+23 organska klika, CTR 3,55%, prosečna pozicija 4,98, 52 evidentirane ključne
+reči; svih 23 klika pripisano početnoj. To su istorijski dostavljeni podaci,
+ne današnji nezavisni GSC izvoz. Prikazi po stranicama ne sabiraju se nužno
+kao ukupni property prikazi zbog različitih agregacija u Search Console.
+Nisu pribavljeni novi podaci o pozicijama, saobraćaju, backlinkovima ili rezervacijama.
+
+Baseline nije sadržao uspešno Lighthouse ni browser merenje. Zato ne postoji
+validna numerička CWV/Lighthouse pre-posle serija.
+
+3. PROVERA PET GLAVNIH STRANICA
+
+Na svih pet potvrđeno u završnom HTML-u:
+- tačno jedan title, meta description, canonical i H1;
+- jedinstveni naslovi i opisi iz site.config.js;
+- Open Graph i Twitter naslovi/opisi odgovaraju istim SEO vrednostima;
+- canonical HTTPS non-www, ista putanja i trailing slash kao ranije;
+- lang=sr, footer sa izdvojenim sr-Latn delom;
+- robots=index, follow, max-image-preview:large;
+- stvaran sadržaj unutar prerenderovanog main elementa, bez zavisnosti od
+  izvršavanja JS-a za tekst, naslove, jelovnik, primarne slike i kontekstualne linkove.
+
+Puni stari/novi title, description, H1, svi trenutni H2/H3 i linkovi nalaze se
+u stranice-pre-posle.txt. Strukturirani podaci, brojači i veličine su u local-audit.json.
+
+Početna: jasni Dukat/Mislođin identitet i usluge, odvojeni restoran/smeštaj/proslave,
+porodični ambijent, životinje i igralište. Korisna za etno selo i izlet pretrage.
+Ne pretvara se u generički članak. Upit "etno sela u blizini Beograda" ima i
+uporednu nameru koju stranica jednog objekta zadovoljava samo delimično.
+
+Restoran: lokacija, domaća kuhinja, jelovnik, bašta/terasa/sala, rezervacije i
+prirodni linkovi ka ostalim uslugama. Svih 51 stavki jelovnika ima odgovarajuće
+schema podatke i cene. Zadržani kategorije, tabovi i noscript CSS prikaz panela.
+Ponuda sredom ima napomenu o telefonskoj potvrdi aktuelnosti. Naziv "Јела са жара
+и из воде" u trećoj grupi jelovnika nije razlog za samostalnu izmenu izvornog menija.
+Ne predstavljati lokaciju kao centralni Beograd.
+
+Smeštaj: H1 sa Mislođinom i Obrenovcem, noćenje u magazama, fotografije,
+informacije pre rezervacije i veza ka restoranu/kontaktu. Magaza 3 je u pripremi;
+nema booking poziva niti Accommodation entiteta za nju. Magaze 1 i 2 imaju upit
+za dostupnost, bez tvrdnje o live raspoloživosti. Vidljivo "Преноћиште 40 €" je
+sačuvano. Osnov obračuna, doručak, kapacitet, oprema i check-in/out nisu potvrđeni
+i ne smeju se pretpostaviti. Dodatne odabrane fotografije postoje u SSR HTML-u;
+cela interaktivna galerija se ne učitava unapred i bez JS-a nije puni lightbox.
+
+Proslave: potvrđena sala do 70 gostiju, tri menija i piće, dogovor o terminu,
+porodične proslave i smeštaj gostiju uz zasebnu proveru. Ne potvrđuje se organizacija
+svadbi/krštenja/rođendana pojedinačno. Stare nepotvrđene cene paketa nisu objavljene
+kao aktuelna ponuda u sadržajnom modelu. Originalni poslovni resursi su sačuvani.
+
+Kontakt: poziv, adresa/dolazak, rezervacije i radno vreme. NAP dolazi iz venue
+objekta. Nepotvrđeno radno vreme prikazano kao poziv da se proveri telefonom.
+Statične ocene i broj recenzija zamenjeni neutralnim linkom. Precizan Place ID,
+pin i vlasništvo društvenih profila zahtevaju potvrdu vlasnika.
+
+4. IMPLEMENTIRANE I SAČUVANE PROMENE U ODNOSU NA BASELINE
+
+- Metadata centralizovana u site.config.js i generisana kroz scripts/seo.mjs;
+  pet novih lokalno relevantnih naslova/opisa i sinhronizovane društvene kartice.
+- Sadržaj, H1/H2/H3 i CTA unapređeni na pet stranica bez promene URL-ova i pisma.
+- Prirodni kontekstualni linkovi unutar sadržaja, pored postojeće navigacije.
+- Poslovni podaci, cene 40 EUR/ponuda sredom i kapacitet 70 koriste zajedničke
+  vrednosti/gettere; izostavljene nepotvrđene tvrdnje i istorijske cene paketa.
+- Navigacija i SEO putanje izvedene iz zajedničke konfiguracije.
+- JSON-LD graph proširen povezanim breadcrumbs, mainEntity, Menu podacima,
+  postojećim smeštajnim prostorima i Service opisom proslava.
+- Selektivna optimizacija pet porodica velikih slika; manji dekorativni kandidati,
+  preload/sizes usklađenost, lazy plakati, čuvanje originala i galerijskih zaštita.
+- Runtime image manifest ne nosi nepotrebne build encoding metapodatke.
+- Uklonjeni nepotrebni Noto Sans italic zahtevi; aktivne porodice/težine sačuvane.
+- Generisanje ciljane Cloudflare Pages cache konfiguracije i ručna hosting uputstva.
+- Mobilna navigacija bez JS-a, skip target, keyboard zatvaranje/fokus,
+  korekcije potvrđenih problematičnih boja, reduced-motion za back-to-top.
+- Deterministička SSR/footer godina preuzeta iz prerenderovanog DOM-a.
+- Uklonjene nereferencirane StorySection/ImageCarousel komponente nakon provere;
+  originalne slike ostale. Nije izvršen opšti CSS/dependency refaktor.
+- Dokumentovana procedura dodavanja stranice u docs/odrzavanje-i-kvalitet.txt.
+- Dodati schema/image/hosting/quality regresioni testovi i proširena build verifikacija.
+- HMR isključen u pomoćnim SSR/test serverima; normalni dev režim sačuvan.
+
+Ključni fajlovi: site.config.js:15, scripts/seo.mjs:35, src/content.js:3,
+src/content.js:517, src/content.js:696, src/restaurantMenu.js:4,
+scripts/optimize-images.mjs:14, scripts/runtime-image-manifest.mjs:3,
+scripts/hosting-headers.mjs:4, src/components/ResponsiveImage.vue:21,
+src/components/SiteHeader.vue:18, src/components/SiteFooter.vue:16,
+src/components/PhotoGallery.vue:44, src/components/ImageLightbox.vue:41.
+Brojevi linija se odnose na ovaj pregledani checkout.
+
+5. CRAWLABILITY, LINKOVI, SCHEMA I PRISTUPAČNOST
+
+Sitemap sadrži tačno pet canonical URL-ova, bez /magaze.html ili 404. Nema
+veštačkih lastmod datuma. Robots dozvoljava crawl i referencira ispravan sitemap.
+Build proverava lokalne href/src, fragmente, sadržajne veze, canonical putanje i
+breadcrumbs. Nisu pronađeni broken lokalni linkovi u obuhvatu tih provera.
+To nije potpuna provera svakog spoljnog društvenog linka ili zahteva u browseru.
+Svih pet stranica dostupno je kroz navigaciju i sadržaj; nisu orphan pages.
+Legacy dokument ostaje alias sa canonical ka /smestaj/ i hosting 301 pravilima.
+Vidljivi breadcrumbs nisu dodati; postojeći povezani JSON-LD je sačuvan.
+
+Graph: stabilni /#business i /#website, WebPage/ContactPage, PostalAddress,
+BreadcrumbList sa @id i WebPage.breadcrumb vezom. Nema duplih top-level @id
+vrednosti u graph-u jedne stranice. Ponavljanje istog biznisa na različitim
+stranicama sa istim @id je očekivano. Restoran dobija Menu/MenuSection/MenuItem
+i Offer samo za vidljive RSD cene. Dve Accommodation jedinice bez izmišljenih
+Offers/live dostupnosti; proslave kao Service, bez opšteg Event entiteta.
+Nema lažnih recenzija/aggregateRating, nepotvrđenih koordinata ili rasporeda rada.
+FAQ, Organization i ImageObject nisu dodavani samo radi broja schema tipova.
+JSON parsing i testovi generatora/vidljivog sadržaja prolaze. Spoljni Schema.org
+Validator i Google Rich Results Test nisu interaktivno izvršeni. Ovo nije njihova
+potvrda niti garancija rich rezultata. Menu/Service/Accommodation semantika sama
+po sebi ne garantuje poseban Google prikaz.
+
+42 img elementa na pet stranica, nijedan bez alt atributa. Deset praznih alt
+vrednosti koristi se za dekorativni/prateći prikaz. Brojač nije puna stručna
+procena svakog opisa; vidljivi opisi soba i kontekst ostaju važni. CSS dekoracije
+ne zahtevaju alt. Dimenzije, lazy/eager pravila i hero request hints provereni.
+
+Kod/testovi potvrđuju mobilni noscript fallback, fokusabilan #main, Escape i
+vraćanje fokusa u meniju, native dialog lightbox, keyboard handler-e i cleanup.
+Testovi potvrđuju kontrast ciljano izmenjenih jednobojnih kombinacija, ne celog sajta.
+Realni 360/390px, zoom 200/400%, iOS/Android, fokusni ciklus dialoga, touch i
+vizuelne animacije ostaju za namenski browser. Nije izdata WCAG sertifikacija.
+
+Hydration: mount.js koristi createSSRApp za prerenderovani sadržaj; footer godina
+ima test prelaska kalendarske godine. Produkcija transformiše email preko Cloudflare
+data-cfemail/email-decode. Bez browsera mismatch NIJE potvrđen niti isključen.
+Nije menjana Cloudflare email zaštita na osnovu pretpostavke.
+
+6. IZMERENE VELIČINE I OGRANIČENJA PERFORMANSI
+
+Sve veličine ispod su decimalni kB (1000 B), ne KiB.
+
+Resurs                              Pre kB      Posle kB     Promena
+Home banner 1186px                   571,382     500,658      -12,4%
+Wednesday poster sharp 640px         743,436     180,950      -75,7%
+Wednesday poster sharp 1052px       1887,320     373,090      -80,2%
+Accommodation hero 1024px            467,714     409,164      -12,5%
+Celebration dekoracija 1024px       2025,188     474,924      -76,5%
+Restaurant dekoracija 1440px        1648,210     536,510      -67,4%
+
+Pet izmenjenih porodica, sve širine: 12.811.016 B -> 6.251.752 B;
+ušteda 6.559.264 B odnosno oko 51,2%. Posle uključuje i nove manje dekorativne
+varijante. Ovo nije ušteda po poseti: browser bira širinu i ne preuzima sve varijante.
+Selektivni lossy WebP donosi promene piksela; u ovom završnom auditu nije ponovljena
+vizuelna browser provera čitljivosti. Originali i njihovi javni URL-ovi ostali.
+
+Ukupan JS inventar builda: 206.718 -> 215.483 B (+4,24%).
+Ukupan CSS inventar builda: 126.031 -> 128.113 B (+1,65%).
+Gzip JS: 65.436 -> 68.388 B. Gzip CSS: 25.590 -> 26.560 B.
+Brotli JS: 56.285 -> 58.761 B. Brotli CSS: 21.753 -> 22.374 B.
+Ukupan JS/CSS nije smanjen u odnosu na početni baseline. Ne pripisivati ovom
+stanju poboljšanje bundle veličine. Dodatni sadržaj i izmenjeni moduli imaju
+neto trošak uprkos pojedinačnim optimizacijama.
+
+HTML-linked JS+CSS gzip zbir po stranici (bez slika/fontova/HTML-a):
+/             79.629 -> 83.149 B
+/restoran/    81.281 -> 85.198 B
+/smestaj/     77.540 -> 80.246 B
+/proslave/    76.972 -> 80.745 B
+/kontakt/     70.122 -> 73.408 B
+To su zbirovi script/modulepreload/stylesheet resursa u HTML-u, a ne browser
+transfer merenje ili izmerena težina inicijalne posete. Ne sabirati stranice
+kao pet nezavisnih preuzimanja zajedničkih keširanih resursa.
+
+Globalni CSS i Google Fonts stylesheet ostaju render-blocking kandidati.
+Nema CSS coverage merenja: istorijski slojevi nisu proglašeni neupotrebljenim
+samo zato što ponavljaju selektore. ResponsiveImage naknadno precizira sizes;
+za neke slike to potencijalno može izazvati izbor većeg kandidata. Hero testovi
+potvrđuju usklađenost preload-a i SSR slike, ali dupli browser zahtevi nisu mereni.
+Prefetch/decode/race zaštite galerije zadržane; ponašanje na sporoj mreži nije izmereno.
+
+Lighthouse lokalni paket, Playwright i Puppeteer nisu instalirani. Nisu instalirani
+novi alati. PSI mobile i desktop ponovljeni: oba HTTP 429/quota exceeded.
+LCP, CLS, FCP, TBT i INP NISU IZMERENI. TBT se ne predstavlja kao INP.
+Nema izmerene ukupne težine inicijalnih browser resursa.
+Jednokratni curl TTFB stare produkcije: početna 0,167 s; restoran 0,166 s;
+smeštaj 0,132 s; proslave 0,144 s; kontakt 0,106 s. To nije CWV, kontrolisani
+pre-posle eksperiment ili dokaz ubrzanja buduće verzije.
+
+7. PRODUKCIJSKI HTTP, CACHE I KOMPRESIJA
+
+Svih pet canonical stranica: 200 bez preusmeravanja.
+/robots.txt i /sitemap.xml: 200.
+/magaze i /magaze.html: 301 -> /smestaj/.
+Oba legacy oblika sa ?audit=1: 301 zadržava query.
+/restoran: 308 -> /restoran/; očekivana normalizacija.
+HTTP /restoran/?audit=1: 301 na isti HTTPS non-www URL, query sačuvan.
+Dve proizvoljne nepostojeće putanje, uključujući duboku: stvarni 404.
+Lokalni 404 ima noindex, follow, apsolutne assets putanje i prerenderovan sadržaj.
+Nema soft-404 dokaza u ovom uzorku.
+www.etnoselodukat.rs: DNS greška, HTTP kod 000, ne HTTP 404.
+
+Produkcijski HTML: public, max-age=0, must-revalidate; gzip; Vary: accept-encoding.
+Provereni stari hashovani JS i slika: public, max-age=14400, must-revalidate.
+Lokalni dist/_headers priprema public, max-age=31536000, immutable SAMO za
+hashovane JS/CSS/optimized image porodice. Ostalo zadržava revalidaciju.
+82 pravila, ispod Pages limita 100; test sprečava prekoračenje pri rastu sajta.
+Primenu nakon deploy-a može nadjačati zone/Worker pravilo; dashboard nije pregledan.
+
+Lokalno 30 tekstualnih fajlova: original 607.572 B, Brotli 122.296 B,
+gzip 145.479 B. Testovi dekompresije svih sidecar-a prolaze.
+Produkcijski isti JS URL identity/gzip/br: 7219/2866/2979 B; sve tri
+dekompresovane reprezentacije identične i Vary ispravan. Brotli u ovom uzorku
+nije manji od gzip-a. Dokazana ispravna HTTP kompresija, ali nije dokazana interna
+upotreba lokalno generisanih .br/.gz sidecar-a. Precompression nije uklonjen.
+
+Nosniff i strict-origin-when-cross-origin prisutni u uzorku produkcijskih odgovora.
+Nije potvrđena CSP/HSTS politika; odsustvo samo po sebi nije dokaz eksploatacije.
+Stroga CSP nije uvedena bez testiranja fontova, mapa, Cloudflare skripti i inline delova.
+
+8. TESTOVI I BEZBEDNOST ZAVISNOSTI
+
+npm.cmd run build -- --configLoader native: PASS.
+Automatski postbuild: 7 prerenderovanih HTML dokumenata, verify-build PASS,
+precompress PASS. Zasebno node scripts/verify-build.mjs: PASS.
+test:gallery 5/5; test:schema 6/6; test:images 7/7;
+test:hosting 5/5; test:quality 7/7. Ukupno 30/30.
+npm audit --json prvi pokušaj: mrežna greška. Ponovljen odobren read-only
+pristup npm registru: uspešan, 0 prijavljenih poznatih ranjivosti.
+To nije garancija odsustva svake bezbednosne greške.
+Nema automatskog audit fix/update/install. images:optimize nije test komanda i
+nije ponovo pokretana radi nepotrebnog regenerisanja resursa; dev/preview su serveri.
+Npm upozorenje o nepoznatom min-release-age potiče iz okruženja, build nije pao.
+
+9. PREOSTALI NALAZI I PRIORITETI
+
+P1 — WWW DNS/TLS/301 još nije podešen. Potvrđen produkcijski problem.
+Rešenje: ručni koraci u docs/hosting-tehnicki-seo.txt; sačuvati path/query,
+validan TLS pre redirecta. Korist: konsolidacija pristupa; mala/srednja složenost;
+rizik: pogrešan DNS/redirect. Ne menjati apex/MX/TXT i ne raditi automatski.
+
+P1 — Pre-deploy browser provera nepotpuna, ne potvrđen bug.
+Obuhvat: hydration/email, menu, galerije/dialog, jelovnik, 360/390px i zoom.
+Korist: sprečavanje funkcionalne regresije; mala/srednja složenost;
+rizik: skrivena greška pri objavi ako se preskoči. Potreban namenski projektni browser.
+
+P1 — Stara verzija još na produkciji. Očekivano bez odobrenog deploy-a.
+Rešenje: pregled i odobrenje kompletnog izdanja, preview smoke test, zatim deploy.
+Korist: tek tada lokalni SEO i image/cache efekti postaju javni; srednja složenost;
+rizik: nepotpun upload/dist bez postbuilda. Nije odobren deploy u ovom zadatku.
+
+P2 — Nepotvrđene poslovne činjenice. src/content.js:32 i :517.
+Potvrditi radno vreme, osnov 40 EUR, doručak/kapacitet/opremu i uslove smeštaja,
+Place pin i konkretne tipove proslava. Trenutni kod ne tvrdi izmišljene podatke.
+Korist: jasnija odluka gosta i precizniji podaci; mala složenost nakon odgovora;
+rizik: pogrešne informacije ako se upišu bez potvrde.
+
+P2 — JS/CSS neto rast i veliki istorijski CSS. src/enhancements.css, style.css,
+ethno.css, gallery.css i zajednički bundle. Potrebna coverage/runtime merenja,
+ne automatsko brisanje. Korist moguća, još neizmerena; srednja/visoka složenost;
+rizik promene dizajna. AVIF i lazy lightbox chunk ostaju odvojene opcije.
+
+P2 — Cache aktivacija i verifikacija posle deploy-a. scripts/hosting-headers.mjs:4.
+Lokalno ispravno, stara produkcija još nema immutable politiku. Mala složenost
+provere; rizik dashboard override-a i keširanja HTML-a pogrešnim pravilom.
+
+P2 — CWV i potpuni mobile/network rezultati nedostaju. Dodatno merenje.
+Ne postoji dokaz da su LCP/INP/CLS loši ili bolji. Potreban LH na istoj verziji,
+istom uređaju/profilu i kasnije GSC/CrUX kada postoji dovoljno terenskih podataka.
+
+P3 — Rastući broj _headers pravila i ručno dodavanje MPA stranica.
+Postoji dokumentacija i limit test. Revidirati tek pri stvarnom proširenju.
+Ne zahteva Nuxt migraciju ili sadašnje veće refaktorisanje.
+
+10. PRAĆENJE POSLOVNIH AKCIJA — PRIPREMLJENA SPECIFIKACIJA, BEZ TRACKINGA
+
+measurement-plan.json definiše phone_click, maps_click, accommodation_inquiry_click,
+restaurant_inquiry_click i celebration_inquiry_click. Parametri: canonical page
+path bez query-ja, položaj, usluga i tel/maps metod. Jedan primarni događaj po
+aktivaciji: uslužni CTA ne sme se dvaput sabrati kao opšti telefon i rezervacija.
+Header poziv ne postaje rezervacija određene usluge samo zbog trenutne stranice.
+Klik nije obavljen razgovor, potvrđena rezervacija ili prihod. Uspešne rezervacije
+zahtevaju odvojenu potvrdu poslovanja, bez slanja privatnih podataka analytics-u.
+
+Opcije za odobrenje:
+A) Samo GSC: bez novih skripti, meri Google prikaze/klikove, ne meri CTA akcije.
+B) Plausible: jednostavnije agregatno praćenje i ciljevi; proveriti plan, način
+   hostovanja, podatke i pravila privatnosti pre instalacije.
+C) GA4: events/izveštaji i buduća ads integracija; definisati consent/privacy
+   konfiguraciju pre aktivacije, bez pretpostavke da Consent Mode predstavlja pristanak.
+D) Matomo: veća kontrola, uz dodatno održavanje i pažljivo privacy podešavanje.
+Ne daje se univerzalna tvrdnja da alat bez cookies automatski uklanja sve obaveze.
+Nisu dodati SDK, dataLayer, event listener, cookies, beacon ili consent banner.
+
+UTM predlog za GBP: utm_source=google&utm_medium=organic&utm_campaign=gbp,
+utm_content=website/menu/post_<tema>. Canonical ostaje bez UTM-a. Izbegavati PII
+u query parametrima. UTM sam po sebi ne meri klik na telefonski link sajta.
+
+11. DEPLOY I ROLLBACK — SAMO UPUTSTVO
+
+1) Pregledati sve postojeće staged/unstaged izmene i odobriti konkretno izdanje.
+   Ne uključivati node_modules, lokalne tajne, raw HTTP/HTML snimke i dist u
+   source commit samo zato što postoje na disku. Originale i potrebne optimized
+   resurse/manifest uključiti prema postojećem procesu projekta.
+2) Sačuvati prethodni uspešni deployment/artifact i njegove _headers/_redirects;
+   zabeležiti trenutna dashboard pravila. Ne koristiti git reset/clean kao rollback
+   nad korisničkim radnim direktorijumom.
+3) U čistom build okruženju sa odgovarajućim Node/Vite verzijama koristiti lockfile
+   i npm ci. Ovaj korak nije izvršen u auditu. Proveriti SITE_URL i verifikacione
+   promenljive; nikad ne ugrađivati tajne u javni build.
+4) Pokrenuti puni npm run build (u ovom okruženju native configLoader), sve testove
+   i verify-build. Ne uploadovati rani Vite output bez završenog postbuilda.
+5) Objaviti prvo odobren preview/namensku test verziju, bez izlaganja indexable
+   kopije kao konkurenta produkciji. Proveriti browser interakcije, SSR i network.
+6) Tek posle odobrenja objaviti ceo dist sa _headers, _redirects i 404.html kroz
+   stvarni Pages proces. Potvrditi output dist i da Worker ne presreće pravila.
+7) Ponoviti pet URL-ova, 404, legacy query, HTTP/WWW, sitemap/robots, headere,
+   encoding, nove image URL-ove i hydration. HTML revalidacija; immutable samo hash.
+8) Rollback: vratiti kompletan prethodni uspešni Pages deployment/artifact, ne
+   kombinovati stari HTML sa samo novim asset-ima. Ne brisati prethodno izdanje
+   pre provere. DNS/redirect promene imaju zaseban ručni rollback prema zapisu.
+   Ponoviti iste HTTP/browser provere; ne brisati trenutne source izmene.
+
+12. GSC POSLE OBJAVE I PLAN 30/60/90 DANA
+
+Na dan deploy-a zabeležiti vreme i izdanje, izvesti pre-deploy GSC podatke po
+upitu/stranici/uređaju i odvojiti brendirane/nebrendirane upite. Prethodni zbir
+648/23 nije zamena za uporediv izvoz istog trajanja i filtera.
+U URL Inspection testirati svih pet URL-ova, status/crawl pristup, rendered HTML
+i Google-selected vs user canonical; zatražiti indeksiranje važnih izmenjenih
+stranica jednom. Ponovo poslati/proveriti sitemap, ne koristiti temporary removals
+za normalno osvežavanje stranica. Proveriti schema u Rich Results/Schema.org alatima;
+Google rich results podrška ne obuhvata svaki semantički validan tip.
+
+GSC keyword mapping je u gsc-keywords.csv. Varijante smeštaj/smestaj,
+Mislođin/Mislodjin i ćirilicu pratiti kao grupu i pojedinačno gde ima podataka;
+ne kreirati posebne stranice ili tekstualne liste varijanti. Prosečna pozicija
+nije stalna pozicija na svakom uređaju/lokaciji. GSC ne daje potpunu gradsku
+lokaciju korisnika; ne tvrditi precizno rangiranje u Beogradu iz tih podataka.
+
+0–30 dana od odobrenog deploy-a:
+- prvih 24–72 sata proveriti HTTP/browser/headers i indeksabilnost;
+- nedeljno proveriti canonical/indeksiranje i pogrešne 404;
+- pratiti nonbrand prikaze/klikove i odobrene CTA događaje ako alat bude uveden;
+- prikupiti owner odgovore; izmeriti LH mobile/desktop na istom profilu i 3 ponavljanja.
+
+31–60 dana:
+- uporediti jednake 28-dnevne periode sa istim filterima; sezonu navesti;
+- analizirati upit + landing page, uređaj i CTR uz dovoljno prikaza;
+- proveriti da li se intent uslužnih stranica preklapa; ne menjati URL na osnovu
+  nekoliko prikaza i ne zaključivati rast iz jedne prosečne pozicije;
+- razmotriti prvi odobren originalni vikend vodič i relevantne lokalne reference.
+
+61–90 dana:
+- proceniti nebrendirane upite i kvalitet upita/rezervacija prema poslovnoj evidenciji;
+- pregledati GSC CWV ako postoji dovoljno podataka; nedostatak podataka nije prolaz testa;
+- dati prioritet samo izmerenim CSS/font/gallery problemima;
+- odobriti nove sadržaje samo ako imaju jedinstvenu nameru i potvrđene činjenice.
+
+Svaki mesečni pregled: prikazi, klikovi, CTR, prosečna pozicija, landing stranica,
+brendirano/nebrendirano, uređaj, inquiry klikovi po usluzi i potvrđene rezervacije
+kao odvojene metrike. Ne izmišljati uplift, obim pretrage ili ROI.
+
+IZVORI ZA OPCIJE PRAĆENJA I GSC:
+https://support.google.com/analytics/answer/9322688?hl=en
+https://plausible.io/privacy-focused-web-analytics
+https://matomo.org/faq/general/configure-privacy-settings-in-matomo/
+https://developers.google.com/search/docs/monitor-debug/search-console-start
+
+PRILOZI:
+local-audit.json — kompletna lokalna metadata, heading struktura, graph i veličine.
+stranice-pre-posle.txt — čitljiv prikaz starih/novih vrednosti i linkova.
+test-results.json — izlazi testova i stanje browser provere.
+http-results.json — javni GET statusi i jednokratni timing podaci.
+compression.json — identity/gzip/Brotli identičnost produkcijskog JS-a.
+lighthouse-status.json i lighthouse-mobile/desktop.json — stvarne 429 greške.
+measurement-plan.json i gsc-keywords.csv — predlog praćenja, bez aktivnog trackera.
+html/ i production/ — lokalni sirovi snimci, Git ignorisani.
+
+Automatska bezbednosna kontrola odbila je browser inventory zahtev jer može
+zahvatiti nepovezanu postojeću Chrome sesiju. Nije pokušano zaobilaženje. Za
+završetak UI provere potrebno je omogućiti namensku projektnu browser sesiju;
+nije potrebno odobravati pristup privatnim nepovezanim tabovima.

@@ -1,0 +1,130 @@
+[
+  {
+    "file": "assets/ContactSection-BR400wIe.js",
+    "type": "js",
+    "bytes": 1938,
+    "gzipBytes": 810,
+    "brotliBytes": 699,
+    "sha256": "db19caebb98173076bf20ccf3536323c50634884d347adf869d970a93dc58105"
+  },
+  {
+    "file": "assets/enhancements-BmLnNaKh.css",
+    "type": "css",
+    "bytes": 112243,
+    "gzipBytes": 21580,
+    "brotliBytes": 18433,
+    "sha256": "0763524d3fa42b5ea90972eae27e879decd2744ccc7cf2686b0c24c2eb3ecdc4"
+  },
+  {
+    "file": "assets/enhancements-BQ88nrjP.js",
+    "type": "js",
+    "bytes": 157081,
+    "gzipBytes": 44639,
+    "brotliBytes": 38638,
+    "sha256": "88713b7236215b0d9b79415db48dfd0dae66d6b03392c23df25f20f532d4b86c"
+  },
+  {
+    "file": "assets/kontakt-2kdrexFS.js",
+    "type": "js",
+    "bytes": 1155,
+    "gzipBytes": 753,
+    "brotliBytes": 617,
+    "sha256": "ed47f2e800ddbe1685121ff8fac05b201800fd2864d563719035c6011d25eb28"
+  },
+  {
+    "file": "assets/magaze-CSFhiNS2.js",
+    "type": "js",
+    "bytes": 5853,
+    "gzipBytes": 2360,
+    "brotliBytes": 1978,
+    "sha256": "bab96cbdca3a055d8bf72772b5b01f726ee344eb01236cfeb0cab5821554ed83"
+  },
+  {
+    "file": "assets/main-Bqffh0Hx.js",
+    "type": "js",
+    "bytes": 7219,
+    "gzipBytes": 2894,
+    "brotliBytes": 2419,
+    "sha256": "b3eb35cbeba5f0a01f03c329e121b88f9f841d7d7831026fb4b88c7d85d9193d"
+  },
+  {
+    "file": "assets/notFound-BLlqf9M1.js",
+    "type": "js",
+    "bytes": 1779,
+    "gzipBytes": 866,
+    "brotliBytes": 700,
+    "sha256": "c24dabc2d6af3662e2c61cae867a28e9b7667ff6ab3ec1339d0453d38cd9fccb"
+  },
+  {
+    "file": "assets/notFound-BOfcJOBa.css",
+    "type": "css",
+    "bytes": 1720,
+    "gzipBytes": 588,
+    "brotliBytes": 467,
+    "sha256": "512ed216b1aca9d35fdb066c90b8ebf37790b5b616c7ad96f57d2b8f3283edd4"
+  },
+  {
+    "file": "assets/PhotoGallery-B_6VQnFA.css",
+    "type": "css",
+    "bytes": 7639,
+    "gzipBytes": 2147,
+    "brotliBytes": 1813,
+    "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+  },
+  {
+    "file": "assets/PhotoGallery-DMlpmnmv.js",
+    "type": "js",
+    "bytes": 9963,
+    "gzipBytes": 3823,
+    "brotliBytes": 3345,
+    "sha256": "b05fbf8c5dadd9e6824fe15dd2106a941c32d8dc8507e41d16149dbd3f0cb419"
+  },
+  {
+    "file": "assets/proslave-BdlM2Wt_.js",
+    "type": "js",
+    "bytes": 3724,
+    "gzipBytes": 1633,
+    "brotliBytes": 1372,
+    "sha256": "eb3029ee1c80ad32279374749b226ca0222ecb44b9bcc2ebb36924e22be5c263"
+  },
+  {
+    "file": "assets/restoran-BsdgGxF6.js",
+    "type": "js",
+    "bytes": 10948,
+    "gzipBytes": 3922,
+    "brotliBytes": 3363,
+    "sha256": "cfaace09e55285cc24fc525e52bfa20e0a1eca377186ca836b6b1a720b786c80"
+  },
+  {
+    "file": "assets/restoran-Chqn2Iq_.css",
+    "type": "css",
+    "bytes": 4429,
+    "gzipBytes": 1275,
+    "brotliBytes": 1040,
+    "sha256": "f9bfeb542206fb8cd065e1e875f0bf4528119ca20c8177b9ae5d7ae3d5be170c"
+  },
+  {
+    "file": "assets/useScrollReveal-Dqk7MABR.js",
+    "type": "js",
+    "bytes": 4794,
+    "gzipBytes": 2340,
+    "brotliBytes": 1963,
+    "sha256": "e5fba4bb808ea6db62f6d33283568c4fc863b626e048a8d70e27c9f946fbcc30"
+  },
+  {
+    "file": "assets/VenueImage-Ca_yDwrt.js",
+    "type": "js",
+    "bytes": 1055,
+    "gzipBytes": 651,
+    "brotliBytes": 566,
+    "sha256": "1f16cc3226108fec6cb916278e6a753b091a3fe4319c5cd5bf4d48f5eccbe252"
+  },
+  {
+    "file": "assets/WednesdayOffer-DJn-bXAe.js",
+    "type": "js",
+    "bytes": 1209,
+    "gzipBytes": 745,
+    "brotliBytes": 625,
+    "sha256": "911d32ef2a4074a15889c9377b4caab3781400da7dc059dec1fdfe70e701e651"
+  }
+]

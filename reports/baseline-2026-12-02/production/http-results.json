@@ -1,0 +1,257 @@
+[
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/",
+    "name": "home",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.157288,
+      "time_total": 0.158797,
+      "size_download": 9657,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:54.5034414+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/restoran/",
+    "name": "restoran",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.113663,
+      "time_total": 0.115472,
+      "size_download": 7675,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/restoran/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:54.6668356+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/smestaj/",
+    "name": "smestaj",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.096458,
+      "time_total": 0.099377,
+      "size_download": 6634,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/smestaj/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:54.8256160+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/proslave/",
+    "name": "proslave",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.110788,
+      "time_total": 0.115761,
+      "size_download": 6628,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/proslave/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.0018019+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/kontakt/",
+    "name": "kontakt",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.135085,
+      "time_total": 0.137236,
+      "size_download": 4119,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/kontakt/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.1957122+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/robots.txt",
+    "name": "robots",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.1044,
+      "time_total": 0.10544,
+      "size_download": 86,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/robots.txt",
+      "content_type": "text/plain; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.3637135+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/sitemap.xml",
+    "name": "sitemap",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.119059,
+      "time_total": 0.11998,
+      "size_download": 180,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/sitemap.xml",
+      "content_type": "application/xml",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.5372471+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/baseline-nepostojeca-stranica-20261202/",
+    "name": "not-found",
+    "metrics": {
+      "http_code": 404,
+      "time_starttransfer": 0.121346,
+      "time_total": 0.122337,
+      "size_download": 1945,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/baseline-nepostojeca-stranica-20261202/",
+      "content_type": "text/html; charset=utf-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.6963979+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/magaze",
+    "name": "legacy-magaze",
+    "metrics": {
+      "http_code": 301,
+      "time_starttransfer": 0.081478,
+      "time_total": 0.082552,
+      "size_download": 24,
+      "redirect_url": "https://etnoselodukat.rs/smestaj/",
+      "url_effective": "https://etnoselodukat.rs/magaze",
+      "content_type": "text/plain;charset=UTF-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:55.8274011+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/magaze.html",
+    "name": "legacy-magaze-html",
+    "metrics": {
+      "http_code": 301,
+      "time_starttransfer": 0.116172,
+      "time_total": 0.117179,
+      "size_download": 24,
+      "redirect_url": "https://etnoselodukat.rs/smestaj/",
+      "url_effective": "https://etnoselodukat.rs/magaze.html",
+      "content_type": "text/plain;charset=UTF-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:56.0078749+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/restoran",
+    "name": "restoran-no-slash",
+    "metrics": {
+      "http_code": 308,
+      "time_starttransfer": 0.118335,
+      "time_total": 0.11944,
+      "size_download": 0,
+      "redirect_url": "https://etnoselodukat.rs/restoran/",
+      "url_effective": "https://etnoselodukat.rs/restoran",
+      "content_type": null,
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:56.1921184+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "https://etnoselodukat.rs/restoran/index.html",
+    "name": "restoran-index",
+    "metrics": {
+      "http_code": 308,
+      "time_starttransfer": 0.10218,
+      "time_total": 0.103362,
+      "size_download": 0,
+      "redirect_url": "https://etnoselodukat.rs/restoran/",
+      "url_effective": "https://etnoselodukat.rs/restoran/index.html",
+      "content_type": null,
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:56.3411763+01:00"
+  },
+  {
+    "exitCode": 0,
+    "url": "http://etnoselodukat.rs/",
+    "name": "http",
+    "metrics": {
+      "http_code": 301,
+      "time_starttransfer": 0.024061,
+      "time_total": 0.036947,
+      "size_download": 167,
+      "redirect_url": "https://etnoselodukat.rs/",
+      "url_effective": "http://etnoselodukat.rs/",
+      "content_type": "text/html; charset=UTF-8",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:27:56.4146479+01:00"
+  },
+  {
+    "exitCode": 6,
+    "url": "https://www.etnoselodukat.rs/",
+    "name": "www-https",
+    "metrics": {
+      "http_code": 0,
+      "time_starttransfer": 0.054618,
+      "time_total": 0.054628,
+      "size_download": 0,
+      "redirect_url": null,
+      "url_effective": "https://www.etnoselodukat.rs/",
+      "content_type": null,
+      "num_redirects": 0,
+      "http_version": "0"
+    },
+    "capturedAt": "2026-12-02T15:27:56.6516193+01:00"
+  },
+  {
+    "exitCode": 6,
+    "url": "http://www.etnoselodukat.rs/",
+    "name": "www-http",
+    "metrics": {
+      "http_code": 0,
+      "time_starttransfer": 0.013191,
+      "time_total": 0.013195,
+      "size_download": 0,
+      "redirect_url": null,
+      "url_effective": "http://www.etnoselodukat.rs/",
+      "content_type": null,
+      "num_redirects": 0,
+      "http_version": "0"
+    },
+    "capturedAt": "2026-12-02T15:27:56.7022627+01:00"
+  }
+]

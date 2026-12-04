@@ -1,0 +1,5 @@
+{
+    "completedAt":  "2026-12-02T15:27:59.4988015+01:00",
+    "exitCode":  0,
+    "command":  "npm.cmd run test:gallery"
+}

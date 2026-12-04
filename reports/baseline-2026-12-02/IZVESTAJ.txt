@@ -1,0 +1,366 @@
+ETNO SELO DUKAT
+Početni T05 i CWV baseline
+Datum: 2. decembar 2026.
+Vremenska zona korisnika: Europe/Belgrade, UTC+1.
+Commit: 6b788ddbafeb7fcc3227379909973e6a4948c77f
+Arhitektura: postojeći Vue 3 + Vite; bez Nuxt migracije.
+
+1. REZULTAT I GRANICE PROVERE
+
+Sačuvan je uporediv referentni snimak lokalnog builda i produkcije pre SEO
+izmena. Build, samostalni verify-build i svih pet testova galerijske logike
+prolaze. Pet glavnih produkcijskih stranica vraća 200, testirana nepostojeća
+adresa pravi 404, a postojeća preusmeravanja rade u proverenom uzorku.
+
+Trenutni title, description, canonical i H1 identični su između lokalnog
+generisanog HTML-a i preuzetog produkcijskog HTML-a za svih pet stranica.
+Svaka ima jedan H1, main i prerender marker. Lokalni HTML svih sedam izlaza
+pre i posle ovog builda identičan je bajt po bajt.
+
+Browser smoke NIJE izvršen. Browser konektor prijavio je:
+"The browser access host is unavailable".
+Windows Chrome jeste evidentiran kao dostupan, ali je automatska bezbednosna
+provera odbila pristup postojećem prozoru pre čitanja njegovog sadržaja, jer
+je otvorena stranica nepovezana sa projektom i postoji rizik pristupa privatnom
+sadržaju. Odbijanje nije zaobiđeno. Za naknadnu proveru koristiti browser
+konektor kada bude dostupan ili namenski projektni Chrome prozor; pristup
+postojećem nepovezanom prozoru zahteva izričito odobrenje korisnika.
+
+Lighthouse NIJE izmeren. Lokalni lighthouse CLI i lighthouse/playwright/
+puppeteer paketi nisu pronađeni u projektu. Nove dependencije nisu instalirane.
+Bezbedna alternativa preko javnog PageSpeed Insights API-ja pokušavana je
+za početnu stranicu u mobile i desktop režimu. Oba odgovora su HTTP 429:
+RESOURCE_EXHAUSTED / RATE_LIMIT_EXCEEDED, dnevna kvota servisa nije raspoloživa.
+Nijedan odgovor nema lighthouseResult. Ostale stranice zato nisu slane u
+ponovljene neuspešne testove.
+
+LCP, INP, CLS, FCP i TBT: NEMA NOVOG MERENJA. Nema Lighthouse ocena,
+screenshota ili potvrde da nema hydration upozorenja. Prazne vrednosti u
+JSON-u znače da metrika nije izmerena, ne da je rezultat nula ili prolaz.
+Pojedinačni curl TTFB ispod nije field CWV i ne meri renderovanje pregledača.
+
+2. ŠTA JE SAČUVANO
+
+GitHub i lokalna arhiva
+
+Za GitHub su izdvojeni ovaj izveštaj, osnovni JSON inventari i rezultati,
+test logovi, browser/Lighthouse statusi, produkcijski sitemap i robots.txt.
+Lokalni .gitignore ograničava verzionisanje na taj skup.
+
+Generisani HTML, kopije JS/CSS bundle-ova i .gz/.br fajlovi, sirovi HTTP
+headeri/body odgovori, neuspešni PSI odgovori i puni početni hash inventar
+ostaju samo lokalno. Njihove putanje u donjem popisu opisuju lokalnu arhivu;
+ne očekuje se da svi ti fajlovi postoje u novom Git checkout-u.
+artifact-integrity.json proverava punu lokalnu arhivu i takođe se ne šalje.
+important-images.json je lokalni izdvojeni pogled; GitHub images.json već
+sadrži iste podatke i oznaku important, pa nije potreban njegov duplikat.
+Sirovi curl rezultati pre sažimanja ostaju lokalno u production/raw-*.json.
+Verzionisani HTTP sažeci zadržavaju URL, status, veličinu i timing, bez
+nepotrebnih mrežnih detalja o računaru sa kog je merenje izvršeno.
+
+Svi fajlovi ovog zadatka su unutar reports/baseline-2026-12-02/.
+
+IZVESTAJ.txt                  — ovaj čitljiv baseline izveštaj
+environment.json              — vreme, commit, Node/npm i dostupnost alata
+metadata.json                 — lokalni i produkcijski head/H1/H2/H3/JSON-LD
+bundles.json                  — 16 lokalnih JS/CSS fajlova: raw/gzip/br/SHA-256
+page-linked-bundles.json       — jedinstveni JS/CSS linkovi i zbir po stranici
+images.json                   — 62 izvora, sve manifest varijante, veličine/hash
+important-images.json          — izdvojeni važni izvori i njihove varijante
+original-menu-images.json      — originalni direktno povezani jelovnici
+static-checks.json             — HTML, lokalni linkovi, srcset i poređenja
+compression-checks.json        — gzip/Brotli dekodiranje svih lokalnih bundle-ova
+tracked-files-before.json      — SHA-256 početnog skupa od 559 praćenih fajlova
+tracked-files-verification.json— potvrda da postojeći fajlovi nisu menjani
+artifact-integrity.json        — SHA-256 indeks sačuvanih baseline artefakata
+
+local-before-build/            — HTML, sitemap, robots i redirects pre builda
+local/                         — konačni generisani HTML svih 7 izlaza, sitemap,
+                                 robots, redirects, 16 JS/CSS fajlova i njihove
+                                 postojeće .gz i .br kopije
+production/                    — sirovi HTTP body/header/stderr snimci, metrike,
+                                 sitemap.xml, robots.txt i JS/CSS resursi
+production/http-results.json   — URL, vreme, curl exit, status, redirect, timing
+production/assets/             — 14 JS/CSS resursa sa pet live stranica
+production/bundles.json        — stvarne veličine/hash/headeri tih resursa
+production/images-http-results.json — pet stvarnih GET transfera važnih slika
+logs/                         — build, verify-build, testovi i početno Git stanje
+browser/status.json            — precizan status neizvršenih browser provera
+lighthouse/                    — sirovi PSI odgovori i status neuspelih pokušaja
+
+Generisani HTML je sačuvan kao .html u local/ i local-before-build/.
+Sirovi produkcijski HTML čuva se kao home.body, restoran.body, smestaj.body,
+proslave.body i kontakt.body; sadržaj je dekompresovani originalni HTTP HTML,
+ne naknadno izmenjeni DOM iz pregledača.
+
+Slike nisu ponovo generisane niti menjane. Sačuvane su veličine i SHA-256
+otisci izvora/varijanti, a ne nova kopija cele slikovne biblioteke. Broj
+generisanih optimized varijanti u inventaru je 419. Precizni timestamp-i po
+zahtevima nalaze se u JSON-u, sa oznakom vremenske zone. Merenja su izvršena
+2. decembra 2026, a završna verifikacija ima svoj zaseban timestamp.
+
+3. TRENUTNI SEO METADATA I H1
+
+Sledeće vrednosti nisu predlozi, nego postojeći referentni podaci.
+Pismo i postojeći tekst nisu menjani. Potpuni head/JSON-LD i heading nizovi
+sačuvani su u metadata.json i HTML snimcima.
+
+POČETNA /
+Title:
+Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)
+Description:
+Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће
+кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.
+Canonical: https://etnoselodukat.rs/
+H1: Етно село Дукат. Мир природе.
+
+RESTORAN /restoran/
+Title:
+Restoran domaće kuhinje Obrenovac | Етно село Дукат
+Description:
+Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа
+кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.
+Canonical: https://etnoselodukat.rs/restoran/
+H1: Ресторан домаће кухиње код Обреновца.
+
+SMEŠTAJ /smestaj/
+Title:
+Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат
+Description:
+Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три
+традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.
+Canonical: https://etnoselodukat.rs/smestaj/
+H1: Смештај у магазама. Предах код Обреновца.
+
+PROSLAVE /proslave/
+Title:
+Sala za proslave Obrenovac i okolina | Етно село Дукат
+Description:
+Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда.
+Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.
+Canonical: https://etnoselodukat.rs/proslave/
+H1: Сала за прославе код Обреновца.
+
+KONTAKT /kontakt/
+Title:
+Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)
+Description:
+Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64
+005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.
+Canonical: https://etnoselodukat.rs/kontakt/
+H1: Контакт и локација у Мислођину.
+
+Za pet glavnih stranica robots je index, follow, max-image-preview:large;
+lang="sr". U JSON-LD-u su business, WebSite i odgovarajući WebPage/ContactPage;
+unutrašnje stranice imaju BreadcrumbList. Ovaj baseline proverava prisustvo
+i JSON parsiranje, ne predstavlja rezultat Google Rich Results Test-a.
+
+4. HTML I HTTP REFERENTNE VREDNOSTI
+
+Sve veličine u tabelama su tačni bajtovi. Transfer je curl size_download uz
+--compressed, dakle kompresovani body prenet mrežom bez veličine HTTP headera.
+HTML veličina je dekompresovani body sačuvan na disku. Uzorak je jedan zahtev
+po URL-u; nije medijana ili p75. Cache, mreža i dinamična Cloudflare email
+zaštita mogu promeniti nekoliko bajtova ili timing pri narednoj proveri.
+
+Stranica   | Lokalni HTML | Produkcijski HTML | Transfer | HTTP | TTFB ms
+Početna    | 49.563       | 49.791            | 9.657    | 200  | 157,288
+Restoran   | 41.534       | 41.764            | 7.675    | 200  | 113,663
+Smeštaj    | 33.701       | 33.931            | 6.634    | 200  | 96,458
+Proslave   | 26.960       | 27.190            | 6.628    | 200  | 110,788
+Kontakt    | 14.145       | 14.375            | 4.119    | 200  | 135,085
+
+Dodatni URL-ovi:
+/robots.txt                               200
+/sitemap.xml                              200
+/baseline-nepostojeca-stranica-20261202/  404
+/magaze                                   301 → https://etnoselodukat.rs/smestaj/
+/magaze.html                              301 → https://etnoselodukat.rs/smestaj/
+/restoran                                 308 → https://etnoselodukat.rs/restoran/
+/restoran/index.html                      308 → https://etnoselodukat.rs/restoran/
+http://etnoselodukat.rs/                   301 → https://etnoselodukat.rs/
+https://www.etnoselodukat.rs/              DNS neuspeh, curl exit 6
+http://www.etnoselodukat.rs/               DNS neuspeh, curl exit 6
+
+Za DNS neuspeh ne postoji HTTP odgovor. curl http_code=0 nije stvarni HTTP
+status sajta. Ovaj zadatak nije menjao DNS, hosting, redirects ili cache.
+Slash/index normalizacija proverena je na restoranu; ne treba tvrditi da su
+testirane sve moguće kombinacije putanja i alternativnih hostova.
+
+Robots:
+User-agent: *
+Allow: /
+Sitemap: https://etnoselodukat.rs/sitemap.xml
+
+Sitemap ima tačno pet URL-ova: /, /restoran/, /smestaj/, /proslave/, /kontakt/,
+sve na HTTPS non-www domenu sa postojećim trailing slash pravilom. Legacy i
+404 nisu u sitemap-u; lastmod nije prisutan. Sirovi sitemap i robots na
+produkciji su bajt po bajt jednaki lokalno generisanim fajlovima.
+
+Produkcija dodaje Cloudflare email obfuscation markup i decode skriptu.
+metadata.json beleži cloudflareEmailObfuscation=true. Zato live i lokalni
+HTML nisu identični, iako četiri ključne SEO vrednosti jesu. Hash-evi
+produkcijskih i lokalnih assets imena se razlikuju; ne tvrdimo da je deployed
+commit identičan lokalnom samo zato što se sadržaj/metapodaci podudaraju.
+Uticaj Cloudflare transformacije na hidrataciju ostaje NEPROVEREN.
+
+5. JS CSS I SLIKE
+
+5.1 Lokalni bundle-ovi
+
+Raw/gzip/Brotli veličine su sačuvani lokalni fajlovi posle postbuild faze.
+Vite konzolni gzip prikaz koristi sopstveni obračun i za neke fajlove se
+neznatno razlikuje; referentni inventar koristi tačne postbuild .gz/.br kopije.
+Dekompresija svih 16 gzip i Brotli parova daje originalni JS/CSS sadržaj.
+
+Fajl                            | Raw     | Gzip   | Brotli
+ContactSection-BR400wIe.js       | 1.938   | 810    | 699
+enhancements-BmLnNaKh.css        | 112.243 | 21.580 | 18.433
+enhancements-BQ88nrjP.js         | 157.081 | 44.639 | 38.638
+kontakt-2kdrexFS.js              | 1.155   | 753    | 617
+magaze-CSFhiNS2.js               | 5.853   | 2.360  | 1.978
+main-Bqffh0Hx.js                 | 7.219   | 2.894  | 2.419
+notFound-BLlqf9M1.js             | 1.779   | 866    | 700
+notFound-BOfcJOBa.css            | 1.720   | 588    | 467
+PhotoGallery-B_6VQnFA.css         | 7.639   | 2.147  | 1.813
+PhotoGallery-DMlpmnmv.js         | 9.963   | 3.823  | 3.345
+proslave-BdlM2Wt_.js             | 3.724   | 1.633  | 1.372
+restoran-BsdgGxF6.js             | 10.948  | 3.922  | 3.363
+restoran-Chqn2Iq_.css            | 4.429   | 1.275  | 1.040
+useScrollReveal-Dqk7MABR.js      | 4.794   | 2.340  | 1.963
+VenueImage-Ca_yDwrt.js           | 1.055   | 651    | 566
+WednesdayOffer-DJn-bXAe.js       | 1.209   | 745    | 625
+
+Svi fajlovi su pod local/assets/. Proizvodni fajlovi sa svojim stvarnim
+imenima, SHA-256 i veličinama čuvaju se u production/assets/ i
+production/bundles.json. Svih 14 JS/CSS resursa referenciranih sa pet glavnih
+live stranica vratilo je 200. 404-only bundle-ovi nisu u tom skupu od 14.
+Live resursi u ovom uzorku imaju Cache-Control:
+public, max-age=14400, must-revalidate.
+
+Zbir jedinstvenih direktno linkovanih script/modulepreload/stylesheet
+lokalnih resursa iz HTML-a, bez slika/fontova/HTML-a:
+
+Putanja    | Raw JS+CSS | Gzip   | Brotli
+/          | 303.141    | 79.629 | 68.501
+/restoran/ | 310.244    | 81.281 | 69.919
+/smestaj/  | 298.628    | 77.540 | 66.736
+/proslave/ | 297.382    | 76.972 | 66.263
+/kontakt/  | 277.211    | 70.122 | 60.350
+
+Ovo je statički zbir jedinstvenih HTML referenci, ne snimak Network panela,
+ukupan page weight, potrošena memorija ili dokaz da je svaki preload browser
+zaista preuzeo. Cloudflare skripta i Google Fonts nisu uključeni u taj zbir.
+Postbuild kompresija svih 27 obrađenih tekstualnih fajlova daje zbir:
+raw 539.352 B; Brotli 113.197 B; gzip 134.481 B.
+
+5.2 Važne slike
+
+Izvor / varijanta                        | Širina | Bajtovi
+Home banner                             | 640    | 185.722
+Home banner                             | 960    | 351.090
+Home banner                             | 1186   | 571.382
+Smeštaj hero                            | 640    | 239.618
+Smeštaj hero                            | 1024   | 467.714
+Plakat sredom                           | 320    | 217.874
+Plakat sredom                           | 640    | 743.436
+Plakat sredom                           | 1052   | 1.887.320
+Prva slika sale, contrast-v3             | 1086   | 300.158
+Logo, najveća generisana varijanta       | 240    | 71.758
+Celebration offer dekoracija             | 1024   | 2.025.188
+Restaurant homestead dekoracija          | 1440   | 1.648.210
+
+Pet GET zahteva za banner 1186, smeštaj hero 1024, poster 640, prvu salu 1086
+i logo 240 vratili su 200 i tačno navedene lokalne veličine. To potvrđuje
+veličine tih konkretnih produkcijskih fajlova, ali ne dokazuje da ih browser
+na svakom viewport-u bira. currentSrc, DPR, responsive sizes i eventualni
+dupli download nisu izmereni. Browser može za logo izabrati manju varijantu.
+
+Celokupni inventar širina, visina, encoding postavki, originalnih veličina
+i SHA-256 nalazi se u images.json. Ne tumačiti zbir svih responsive varijanti
+kao transfer jedne posete. AVIF/WebP, kvalitet i preload nisu menjani.
+
+6. TESTOVI I SMOKE MATRICA
+
+Komande i rezultati:
+
+npm.cmd run build -- --configLoader native
+PROLAZ, exit 0. Vite faza 2,48 s. Prerender 7 stranica; postbuild automatski
+izvršio verify-build i precompress. Kompletan log: logs/build.log.
+Native config loader je postojeća dokumentovana opcija za Windows sandbox;
+nije menjana Vite konfiguracija ili PowerShell execution policy.
+
+node scripts/verify-build.mjs
+PROLAZ, exit 0, zasebno ponovljen. Provereno šest pages konfiguracija uz
+dodatne 404 provere. Log: logs/verify-build.log.
+
+npm.cmd run test:gallery
+PROLAZ, exit 0, pet testova, nula padova/preskočenih testova:
+1. zadržava prikazanu sliku do spremnosti i priprema oba suseda;
+2. brzi klikovi i zatvaranje ne primenjuju zastarele rezultate;
+3. indikator čeka 250 ms, greška čuva prethodnu sliku;
+4. galerija sa jednom slikom ne duplira neighbor zahteve;
+5. responsive preloader čeka decode, ponovo koristi učitavanje i dozvoljava retry.
+Log: logs/gallery-tests.log.
+
+Npm ispisuje upozorenje o okolinskoj min-release-age konfiguraciji. PowerShell
+ga u preusmerenom logu može prikazati kao NativeCommandError zapis, ali
+sačuvani procesni exit code za build/test komande je 0. Nije menjana npm
+konfiguracija da bi se upozorenje uklonilo.
+
+Dodatne statičke provere, bez menjanja postojećih test skripti:
+- Pet strana ima jedan H1, main i prerender marker: PROLAZ.
+- Ključni SEO podaci lokalno/produkcija: POKLAPAJU SE.
+- Relativni/lokalni href/src, srcset i istostranični fragmenti u lokalnom
+  HTML-u: bez pronađenih nepostojećih ciljeva.
+- Gzip/Brotli dekodiranje 16 bundle parova: PROLAZ.
+- Produkcijski JS/CSS statusi: 14/14 vraća 200.
+- Sitemap/robots produkcija/lokalno: identični.
+- HTML pre/posle builda za sedam izlaza: identičan.
+
+Browser smoke matrica:
+
+Provera                           | Status       | Šta je ipak potvrđeno
+Hydration warnings/console        | NIJE IZVRŠENA| SSR izlaz i postojeća CF transformacija
+Navigacioni klikovi svih pet ruta  | NIJE IZVRŠENA| HTML linkovi postoje, ciljevi vraćaju 200
+Mobilni meni open/close/Escape     | NIJE IZVRŠENA| Bez novog runtime zaključka
+Galerija prethodna/sledeća         | NIJE IZVRŠENA| Pet helper testova prolazi
+Lightbox open/close/fokus/swipe    | NIJE IZVRŠENA| Helper test nije test native dialog-a
+Jelovnik tabovi/tastatura          | NIJE IZVRŠENA| Tekst/paneli i noscript fallback u HTML-u
+Bez JavaScripta vizuelni prikaz    | NIJE IZVRŠENA| Tekst i linkovi su u generisanom HTML-u
+Mobile/desktop layout/screenshots | NIJE IZVRŠENA| Nema novih screenshot referenci
+Lighthouse mobile/desktop         | NIJE IZMEREN | PSI pokušaji za / završili HTTP 429
+
+Statika ne potvrđuje click handler, ispravan fokus, vidljivost sadržaja u
+svakom CSS breakpoint-u niti odsustvo JS grešaka. Nije pozivan telefon,
+poslat upit, napravljena rezervacija ili promenjena produkcija.
+
+7. PROMENJENI FAJLOVI, KORIST I PREOSTALA OGRANIČENJA
+
+Novi su samo baseline izveštaj i njegovi dokazi u ovom reports poddirektorijumu.
+Nijedan postojeći praćeni fajl nije promenjen: provereno SHA-256 otiscima
+svih 559 početnih praćenih fajlova, uključujući postojeći audit i korisničke
+izvore. Početni git status bio je čist. Nema promene src/, scripts/, public/,
+HTML entry fajlova, package/lock, Vite ili site konfiguracije. Ignorisani
+dist/ je regenerisan postojećim buildom; prethodni HTML je prethodno sačuvan.
+Nema novih dependencija, commit-a, push-a, deploy-a ili Nuxt rada.
+
+Korist baseline-a je kasnije poređenje istih URL-ova, metapodataka, izlaznog
+HTML-a, veličina i testova sa tačno identifikovanom verzijom. Lokalni i
+produkcijski podaci su odvojeni, a nedostupna merenja eksplicitno označena.
+
+Preostalo za budući T05/CWV nastavak kada pristup bude dostupan:
+- stvarni mobile i desktop Lighthouse, uz zabeležene uređaj, CPU/network,
+  cache i verziju alata; ne porediti neuporedive režime;
+- runtime console/hydration na produkciji i lokalnom preview-u;
+- navigacija, mobilni meni, jelovnik i galerija/lightbox kroz stvarne klikove,
+  tastaturu i touch gde postoji podrška;
+- currentSrc/Network provera responsive slika, fontova i preloada;
+- stvarni field INP/LCP/CLS tek kada postoji odgovarajući RUM/CrUX uzorak.
+
+Postojeći www DNS neuspeh i Cloudflare transformacija su evidentirani bez
+popravke, u skladu sa obimom zadatka. Kratki TTFB uzorak, statički link check
+i unit testovi ne zamenjuju preostale browser i field provere.
+
+Ovaj zadatak je završen kao početni baseline sa jasno označenim ograničenjima.
+Sadržajne i tehničke SEO izmene nisu započete. Sledeći rad čeka novi zadatak.

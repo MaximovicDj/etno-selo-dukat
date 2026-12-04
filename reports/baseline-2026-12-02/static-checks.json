@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-02T14:30:00.406Z",
+  "pages": 5,
+  "brokenLinks": [],
+  "metadataConsistent": true,
+  "allPrerendered": true,
+  "allSingleH1": true,
+  "note": "Static HTML checks do not execute click handlers, rendering, hydration or accessibility interactions.",
+  "productionRobotsEqualsLocal": true,
+  "productionSitemapEqualsLocal": true,
+  "preBuildAndPostBuildHtmlSame": true,
+  "allBundleCompressionValid": true,
+  "productionAssetRequestsSuccessful": true,
+  "productionScriptWarningsNotObservableViaHttp": true
+}

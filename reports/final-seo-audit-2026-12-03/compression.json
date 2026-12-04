@@ -1,0 +1,31 @@
+{
+  "url": "https://etnoselodukat.rs/assets/main-DYl_Mxvl.js",
+  "capturedAt": "2026-12-03T19:57:54.837Z",
+  "responses": [
+    {
+      "encoding": "identity",
+      "actual": "identity",
+      "bytes": 7219,
+      "decodedBytes": 7219,
+      "vary": "accept-encoding",
+      "matchesIdentity": true
+    },
+    {
+      "encoding": "gzip",
+      "actual": "gzip",
+      "bytes": 2866,
+      "decodedBytes": 7219,
+      "vary": "accept-encoding",
+      "matchesIdentity": true
+    },
+    {
+      "encoding": "br",
+      "actual": "br",
+      "bytes": 2979,
+      "decodedBytes": 7219,
+      "vary": "accept-encoding",
+      "matchesIdentity": true
+    }
+  ],
+  "note": "Confirms wire content encoding; does not prove that hosting reads build sidecars."
+}

@@ -1,0 +1,2 @@
+# Preserve exact baseline bytes so recorded SHA-256 checks survive checkout.
+* -text

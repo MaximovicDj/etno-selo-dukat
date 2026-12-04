@@ -1,4 +1,4 @@
-import manifest from './image-manifest.json';
+import manifest from './image-manifest.json?runtime';
 
 const variants = (source) => manifest[source?.replace(/^\//, '')];
 export function imageDimensions(source) {

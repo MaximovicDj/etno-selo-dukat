@@ -1,0 +1,3788 @@
+[
+  {
+    "source": "images/animal-cats-real.jpg",
+    "important": false,
+    "originalBytes": 405726,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/animal-cats-real-b302bca704-160.webp",
+        "encoding": "q80",
+        "bytes": 6382,
+        "sha256": "1e9af22ec8b21b22a2ded999c109884293ddbe30a3a547aa083463846f9b2663"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/animal-cats-real-b302bca704-320.webp",
+        "encoding": "q80",
+        "bytes": 21452,
+        "sha256": "da242c1e946a91faa98af03224648738023c6bc3eb228dee740392f6632f8822"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/animal-cats-real-b302bca704-480.webp",
+        "encoding": "q80",
+        "bytes": 43634,
+        "sha256": "e762a8075663ce48c0196a4fa0af1c6953780d43f3ffd9ee47b4d733939e3fa8"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/animal-cats-real-b302bca704-640.webp",
+        "encoding": "q80",
+        "bytes": 74176,
+        "sha256": "f24bf01ba37e6509fd4d6055935183be8543d6777389113b1c821f6a0cc20d44"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/animal-cats-real-b302bca704-768.webp",
+        "encoding": "q80",
+        "bytes": 100986,
+        "sha256": "93be9ff8d1f53226805cd54a50e6b1a9e96c7abb3764a2b28261163812f35a83"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/animal-cats-real-b302bca704-960.webp",
+        "encoding": "q80",
+        "bytes": 147564,
+        "sha256": "4c3222b093567e56178a30e20145675840cf1161bf2756bef5e47e796e14dc1d"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/animal-cats-real-b302bca704-1280.webp",
+        "encoding": "q80",
+        "bytes": 228424,
+        "sha256": "a78a737d0d39b27a42680d8c649c12bf2a43579d6bcf2204acb7253f9b35777f"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/animal-cats-real-b302bca704-1440.webp",
+        "encoding": "q80",
+        "bytes": 270798,
+        "sha256": "2f65dfdbb53194b0ae995e1d503fca183f09babae092012035975e2fec242034"
+      }
+    ]
+  },
+  {
+    "source": "images/animal-duka.png",
+    "important": false,
+    "originalBytes": 3345214,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-160.webp",
+        "encoding": "q80",
+        "bytes": 13920,
+        "sha256": "8340f17c53089e4f95dc6912998648ea3be04c4920fab6d75e0dff0d0c093590"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-320.webp",
+        "encoding": "q80",
+        "bytes": 51724,
+        "sha256": "7c7e3494ff09f2e42dbebe7602645c321148bb70ba2ac14c03e62c66c930e3d3"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-480.webp",
+        "encoding": "q80",
+        "bytes": 105278,
+        "sha256": "f13e396083e099eaa53600858c8feb6af4f97eaae0b0c2ae004b292f2e6eae7f"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-640.webp",
+        "encoding": "q80",
+        "bytes": 169300,
+        "sha256": "b2fa174955f94c498051d3a03c98acf8ef31749407727a8d105e85df624c8697"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-768.webp",
+        "encoding": "q80",
+        "bytes": 221764,
+        "sha256": "f8e3dd2e3f87d88140dae90059b6bb56960872e50cfaca6d9ff5f1767eb88dfe"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-960.webp",
+        "encoding": "q80",
+        "bytes": 299920,
+        "sha256": "07a68fe52a08829a9cb40ccc392313bd42a48a44d955389517e7bc478f25e54c"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/animal-duka-2fa2c71d4a-1086.webp",
+        "encoding": "q80",
+        "bytes": 353512,
+        "sha256": "669cc4aa0099a92314e8f53456f7625ee34426b76fb82dc407806fa208acfda9"
+      }
+    ]
+  },
+  {
+    "source": "images/animal-goats-real.jpg",
+    "important": false,
+    "originalBytes": 322643,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/animal-goats-real-73d242fac8-160.webp",
+        "encoding": "q80",
+        "bytes": 8894,
+        "sha256": "f5deb0d965893749d16dfb123ffa1411228c72492369b895966174469c0c5e15"
+      },
+      {
+        "width": 320,
+        "height": 481,
+        "src": "images/optimized/animal-goats-real-73d242fac8-320.webp",
+        "encoding": "q80",
+        "bytes": 31804,
+        "sha256": "407936a9c62b76c02840c2901bf0f526d16071836be166272c4ead4b64b7c660"
+      },
+      {
+        "width": 480,
+        "height": 721,
+        "src": "images/optimized/animal-goats-real-73d242fac8-480.webp",
+        "encoding": "q80",
+        "bytes": 62086,
+        "sha256": "7b78e87a53f83299c1c96ae9d040523c19fb725ff59df6e701cd59c8fbdf9501"
+      },
+      {
+        "width": 640,
+        "height": 961,
+        "src": "images/optimized/animal-goats-real-73d242fac8-640.webp",
+        "encoding": "q80",
+        "bytes": 91418,
+        "sha256": "97f4f7dac80eef4876c436cb4f68536fa7febdd3dc820b55775092067d35217d"
+      },
+      {
+        "width": 768,
+        "height": 1153,
+        "src": "images/optimized/animal-goats-real-73d242fac8-768.webp",
+        "encoding": "q80",
+        "bytes": 116192,
+        "sha256": "0356c67fb0e11bde7cd7d63e3adc52f778d1ef3f7f51807d41ec5bd33323bb4d"
+      },
+      {
+        "width": 959,
+        "height": 1440,
+        "src": "images/optimized/animal-goats-real-73d242fac8-959.webp",
+        "encoding": "q80",
+        "bytes": 156808,
+        "sha256": "af8314ae68e044f1ac17caf76a9510b457e6e19ce6931c9972c36ef00473c37a"
+      }
+    ]
+  },
+  {
+    "source": "images/animal-pigeon-real-1.jpg",
+    "important": false,
+    "originalBytes": 344292,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-160.webp",
+        "encoding": "q80",
+        "bytes": 14376,
+        "sha256": "f4f17db0411a344c530244bea7a667a004665b1ae83c55dba02ac1b3c3284a6f"
+      },
+      {
+        "width": 320,
+        "height": 481,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-320.webp",
+        "encoding": "q80",
+        "bytes": 51538,
+        "sha256": "2105d7b64e8af4071cdeb9f4d9f59c793a8d8a8b9a365390fb8de93bb27801c8"
+      },
+      {
+        "width": 480,
+        "height": 721,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-480.webp",
+        "encoding": "q80",
+        "bytes": 92828,
+        "sha256": "107b58d1f838761544e1a439c81906b76a328c3afb6287464642926cef55f6fb"
+      },
+      {
+        "width": 640,
+        "height": 962,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-640.webp",
+        "encoding": "q80",
+        "bytes": 134302,
+        "sha256": "b5f93420be02b0e5bbb14cd94db5f8278629104e161deabf5ad414a9b16f0704"
+      },
+      {
+        "width": 768,
+        "height": 1154,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-768.webp",
+        "encoding": "q80",
+        "bytes": 164920,
+        "sha256": "c9ef6ef078a5c2af234ac3114bced4583421cbac204a03d32cf78c5d01e9d1be"
+      },
+      {
+        "width": 852,
+        "height": 1280,
+        "src": "images/optimized/animal-pigeon-real-1-531e80d7f5-852.webp",
+        "encoding": "q80",
+        "bytes": 182744,
+        "sha256": "5131bfcb7059ceaa9e0dbe6f3cd234671d46d72b4ea8db1add5a5beb3935d19e"
+      }
+    ]
+  },
+  {
+    "source": "images/animal-pigeon-real-2.jpg",
+    "important": false,
+    "originalBytes": 312625,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-160.webp",
+        "encoding": "q80",
+        "bytes": 10502,
+        "sha256": "0bcfdf82db636b433762741430cbbe7535f5df3569f358fa143e3391f156e382"
+      },
+      {
+        "width": 320,
+        "height": 481,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-320.webp",
+        "encoding": "q80",
+        "bytes": 34592,
+        "sha256": "34e9b95b1ab8a7fba7b1ecc67fd5e4fd92caeaffb47330128f70445f0d8e64cc"
+      },
+      {
+        "width": 480,
+        "height": 721,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-480.webp",
+        "encoding": "q80",
+        "bytes": 64170,
+        "sha256": "c68cfde3ed2f557632be3271b064daa1dd65863794c0f6ec19436d554da6a5cf"
+      },
+      {
+        "width": 640,
+        "height": 961,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-640.webp",
+        "encoding": "q80",
+        "bytes": 90584,
+        "sha256": "0b98ed65386e60fa16b1f98e21148159b85a9b944f614094e2dacfac72e55041"
+      },
+      {
+        "width": 768,
+        "height": 1153,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-768.webp",
+        "encoding": "q80",
+        "bytes": 112116,
+        "sha256": "023273429513d3d83e4a4a6e514e330e18e9bd4269380f5c2ef403514b9210f9"
+      },
+      {
+        "width": 959,
+        "height": 1440,
+        "src": "images/optimized/animal-pigeon-real-2-ea24a17d44-959.webp",
+        "encoding": "q80",
+        "bytes": 145994,
+        "sha256": "86d0939827c91f1a54a771ac214cb2c714d269e52d2d7f86028b5e9d6ce5e4c6"
+      }
+    ]
+  },
+  {
+    "source": "images/animal-pony-reference-crop.png",
+    "important": false,
+    "originalBytes": 271783,
+    "variants": [
+      {
+        "width": 160,
+        "height": 113,
+        "src": "images/optimized/animal-pony-reference-crop-84a126abda-160.webp",
+        "encoding": "lossless",
+        "bytes": 30740,
+        "sha256": "c0b8901263e57b8eac22eb22178b0d67701189127f61437465763309811453d3"
+      },
+      {
+        "width": 320,
+        "height": 225,
+        "src": "images/optimized/animal-pony-reference-crop-84a126abda-320.webp",
+        "encoding": "lossless",
+        "bytes": 101140,
+        "sha256": "62cc5c3e8ae6728b5f974176dc89fe26e68edf28ac884ca2e7a1442463ee3c6a"
+      },
+      {
+        "width": 355,
+        "height": 250,
+        "src": "images/optimized/animal-pony-reference-crop-84a126abda-355.webp",
+        "encoding": "lossless",
+        "bytes": 119484,
+        "sha256": "5160a13d804f51b1322f550a92005af23d328904891502d6032fa9dc8aebb14e"
+      }
+    ]
+  },
+  {
+    "source": "images/celebration-hall-wide.jpg",
+    "important": true,
+    "originalBytes": 432970,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-160.webp",
+        "encoding": "q80",
+        "bytes": 12252,
+        "sha256": "a677a190e561aedab32b87cad1d312f1e0b5647bc026b7887be7348b30316751"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-320.webp",
+        "encoding": "q80",
+        "bytes": 38144,
+        "sha256": "a7301172e159b38e35e1a0173aafa51021549ec8dd11f7bba59469f175b7bfa9"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-480.webp",
+        "encoding": "q80",
+        "bytes": 76962,
+        "sha256": "4c3763b04508d2bfbb27b3cc3b07a0f09cbb1fad6d70efb5219c054432b2c8a3"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-640.webp",
+        "encoding": "q80",
+        "bytes": 125904,
+        "sha256": "18e1b35ca99d2b8295c7af7c27b2c449c3ad3342d41d51e268fb282d86a2b560"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-768.webp",
+        "encoding": "q80",
+        "bytes": 168206,
+        "sha256": "cf8f69d32af0510bec8a8774ccb02d7c33c1941d48ad540952fd6b6b1892351b"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-960.webp",
+        "encoding": "q80",
+        "bytes": 235260,
+        "sha256": "0c6d6d6967c2bdfd2344930d16fb9dd957a52cf3c5094525b7c1c32456d19195"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+        "encoding": "q80",
+        "bytes": 279664,
+        "sha256": "7d91f35b822edeb3bd5820dc6b97bba600a3cc461021e02cca85af157ead7824"
+      }
+    ]
+  },
+  {
+    "source": "images/celebration-offer.jpg",
+    "important": true,
+    "originalBytes": 538473,
+    "variants": [
+      {
+        "width": 1024,
+        "height": 1536,
+        "src": "images/optimized/celebration-offer-38fe9c12c0-1024.webp",
+        "encoding": "lossless",
+        "bytes": 2025188,
+        "sha256": "ec6dd128bc3b039dfc835bccc12de2248d132b25eb9efd6896f44d8693645575"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-interior-01-natural.png",
+    "important": false,
+    "originalBytes": 6636794,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-160.webp",
+        "encoding": "q80",
+        "bytes": 10718,
+        "sha256": "97b52167e148b36f64f30e8e62a137804bf63c559f50e08bdeb0c6fe6a349d32"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-320.webp",
+        "encoding": "q80",
+        "bytes": 36174,
+        "sha256": "db5603cf1bf819ab2d8c5de8612a23375aa8dc518108ff20dfe3a506d7a238f9"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-480.webp",
+        "encoding": "q80",
+        "bytes": 69362,
+        "sha256": "39d55c4d6094d915a29a95c3645ac4eb3bf4b4e07f7465ad06135354c36e1fbe"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-640.webp",
+        "encoding": "q80",
+        "bytes": 109622,
+        "sha256": "c6b49601c4865e2e138abe632a4e80a90c2e636d93a35c71813778c1efc5785f"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-768.webp",
+        "encoding": "q80",
+        "bytes": 145736,
+        "sha256": "e4f3cdc7e03b67146b8f587320251f5ce4c3ff39277e3013f0da7703700ed816"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-960.webp",
+        "encoding": "q80",
+        "bytes": 201466,
+        "sha256": "66aa98e16f7f2b3f6d6f3575f161c5e3a73baaa4cd711b5815815f0e74996c2c"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-1280.webp",
+        "encoding": "q80",
+        "bytes": 299634,
+        "sha256": "e2e3e5765c29c207e8b7d057bff511fa06f5aa6181c9836e6a6aa9ba931b177d"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/celebration-interior-01-natural-cc3be0d48f-1440.webp",
+        "encoding": "q80",
+        "bytes": 352282,
+        "sha256": "c607fdb1490ef2ab386e6790d5147c6177fdea60d6503e8820aae295c0e40e08"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-interior-02-natural.png",
+    "important": false,
+    "originalBytes": 7156161,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-160.webp",
+        "encoding": "q80",
+        "bytes": 6918,
+        "sha256": "f0bd7f577ae55cc1b6906df7c076675bf5ada1147c4bef108579844b06596afd"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-320.webp",
+        "encoding": "q80",
+        "bytes": 23038,
+        "sha256": "c591b11c7a065a9dc7fcb923dfff3b47afbe9a1b21af38694e3bc7733e4f55b7"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-480.webp",
+        "encoding": "q80",
+        "bytes": 46392,
+        "sha256": "7f2b3677a409af4b254953f5292a1dda2c6df5784f5bbdde31e485636f67e103"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-640.webp",
+        "encoding": "q80",
+        "bytes": 78306,
+        "sha256": "4436eed78affbbf43933bd513b61f4bb1d8c33fcbf51184015683da415073f89"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-768.webp",
+        "encoding": "q80",
+        "bytes": 106268,
+        "sha256": "94e3377f37e27e365a8829cacebd08f36701b10b7ce414c5f64f7b89c14d370a"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-960.webp",
+        "encoding": "q80",
+        "bytes": 151684,
+        "sha256": "2ee1d3dd321d3576ea64a3859b9687a58df1644acae03b003706e074d0db3f38"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-1280.webp",
+        "encoding": "q80",
+        "bytes": 240240,
+        "sha256": "9facf7eb761398ab3536792cd81102a3bd8dc31427f82c11df2c256ee827f3a9"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-interior-02-natural-15f9315e84-1440.webp",
+        "encoding": "q80",
+        "bytes": 286992,
+        "sha256": "9371f50c2b44f8676aa7137b46cf6732a8a2db1b1aa10806513bb4076a88ce12"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-interior-03-natural.png",
+    "important": false,
+    "originalBytes": 7035593,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-160.webp",
+        "encoding": "q80",
+        "bytes": 7334,
+        "sha256": "208baf68c7efd46ebb52ece8ade7d48a927483d0d2875d4ef07112235486eb97"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-320.webp",
+        "encoding": "q80",
+        "bytes": 23912,
+        "sha256": "74b63216124638ac21716153e89d00e8934fbabfdfb37d23c28541879f4b307b"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-480.webp",
+        "encoding": "q80",
+        "bytes": 48416,
+        "sha256": "265b72b2fad7b907ec3fec0411365f91c6ae74c1542ad061f299d9fa2a836e4f"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-640.webp",
+        "encoding": "q80",
+        "bytes": 79234,
+        "sha256": "0bd130d957c271acb3c4a8432fec159e4f44d86540a3f3134a12a93176e81ab6"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-768.webp",
+        "encoding": "q80",
+        "bytes": 106600,
+        "sha256": "7bb37eccc4ce6936aacd1edc8255f2aaabd574dc4a66327647c00ea6b91bbc27"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-960.webp",
+        "encoding": "q80",
+        "bytes": 154876,
+        "sha256": "f464596b101d090e11e382a894f7e699cce84ec243b19c4e5dc35da4e2e9c8b6"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-1280.webp",
+        "encoding": "q80",
+        "bytes": 241146,
+        "sha256": "c13f4e60f773b34b10c371cc458854691c0dabc31447863b22b9ffe17fa43bb8"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-interior-03-natural-7394eea05d-1440.webp",
+        "encoding": "q80",
+        "bytes": 283204,
+        "sha256": "a069997bb076ffa4faf8eb45c50a642ca24375a5d2150767a41014b38591ba72"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-interior-04-natural.png",
+    "important": false,
+    "originalBytes": 7151812,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-160.webp",
+        "encoding": "q80",
+        "bytes": 6972,
+        "sha256": "7233709614a85f41c93cb5ad7a3628266cc9ce421c4d24eb800b72687022b90f"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-320.webp",
+        "encoding": "q80",
+        "bytes": 22454,
+        "sha256": "3e601f7c4a6141b1beffc512730f4edf81f1c8c9041149e36debac3892d8ab38"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-480.webp",
+        "encoding": "q80",
+        "bytes": 47226,
+        "sha256": "66336445f11c3de2076c5e8b8c5bd69b0e572dde6b512d8d081bd3373388b020"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-640.webp",
+        "encoding": "q80",
+        "bytes": 80400,
+        "sha256": "a2c025ea436cdc3fe3c0fb35f7eef654961d33f72adf045d8adf1e13fd3b6c27"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-768.webp",
+        "encoding": "q80",
+        "bytes": 111834,
+        "sha256": "76983361f8db6ddd97d89624b43dd8c62a74b42d7a583c793177df08f9956330"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-960.webp",
+        "encoding": "q80",
+        "bytes": 165620,
+        "sha256": "4bb43a91aa10b9858ca2110da66c9142539988da6e869e209b7e8dd3c5492a15"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-1280.webp",
+        "encoding": "q80",
+        "bytes": 266320,
+        "sha256": "76795290d42439e24693e85a33307a03815e5aa9cf2db52ad7ff50e9218c1b6a"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-interior-04-natural-87ef7016d3-1440.webp",
+        "encoding": "q80",
+        "bytes": 322482,
+        "sha256": "a8148259f886ae6d041e8d8c032053d8dad244a57f9ef3f211c24e2a5faa6605"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-owner-01-natural.png",
+    "important": false,
+    "originalBytes": 3881682,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-160.webp",
+        "encoding": "q80",
+        "bytes": 8008,
+        "sha256": "c72d4747281954dcc28013636b52033862468e3fd7aaebd26351f01f6eee97f4"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-320.webp",
+        "encoding": "q80",
+        "bytes": 24320,
+        "sha256": "b07556d78b734f6c619ae7016820ab91979225761aab04938f10849ee5968ffd"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-480.webp",
+        "encoding": "q80",
+        "bytes": 48050,
+        "sha256": "74e728e4bb3e08bc787e0ec8a67201aa423f3523beda2ed346fcddb4d716622d"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-640.webp",
+        "encoding": "q80",
+        "bytes": 75956,
+        "sha256": "c3ca33c4b8dae15364114bdff723ccf517ad1fefa936aecf7652cf55386d8795"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-768.webp",
+        "encoding": "q80",
+        "bytes": 104214,
+        "sha256": "b89bd7236a6a3f8f6e0fe87e5ce9b302709f72ca7e5f2c17eac43c471137fdbd"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-960.webp",
+        "encoding": "q80",
+        "bytes": 146478,
+        "sha256": "7fc11d462b20f2d1cc6bc6674dfb4bc032c10cdf52185f3802e1d2dd5b1ad8e3"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-1280.webp",
+        "encoding": "q80",
+        "bytes": 218256,
+        "sha256": "5f7d0775e71d17798d7714000c43a9986ffd5d437731c0c9c0ef4b2609b29bbc"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-owner-01-natural-4ba206ed63-1440.webp",
+        "encoding": "q80",
+        "bytes": 256440,
+        "sha256": "3a6f71a2b7882dcb285bd883977f0c3eb2f98406925f5414164bdb3db531753c"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-owner-03-natural.png",
+    "important": false,
+    "originalBytes": 3914404,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-160.webp",
+        "encoding": "q80",
+        "bytes": 7334,
+        "sha256": "074731c4e91f22f71e0305e53ab8286445b69dc798faae351158bae7a8765811"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-320.webp",
+        "encoding": "q80",
+        "bytes": 24304,
+        "sha256": "e53803b7ee895e4a6529140d211c505318684322ce2b286708df2f393c6c2b9b"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-480.webp",
+        "encoding": "q80",
+        "bytes": 50614,
+        "sha256": "5d137a5034c43e6d2e33080cb5b3d22ff46edd72f8193bb13f379101125f08c2"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-640.webp",
+        "encoding": "q80",
+        "bytes": 84632,
+        "sha256": "30a73d85f4018468eebc90a56c5e0e51573de82920f63881bb5ab59ed0fd178b"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-768.webp",
+        "encoding": "q80",
+        "bytes": 117440,
+        "sha256": "b8f9166ba44cd722afa58d47b25bec7a03742e65fc3e2751eaddd3b5f6e25d63"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-960.webp",
+        "encoding": "q80",
+        "bytes": 176948,
+        "sha256": "6315721244b3275eb2e80fda9cb5a0f87a02faeb8ef8a7e522a95fe6b10a1ff6"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-1280.webp",
+        "encoding": "q80",
+        "bytes": 285248,
+        "sha256": "6d1250cc1287fa5a350a43f4d57b2aeac66cdfa169f45f227c2027f7bb4bd7c8"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-owner-03-natural-b9d54d5adb-1440.webp",
+        "encoding": "q80",
+        "bytes": 341788,
+        "sha256": "791fbf6694887b9bcce9672c988c404ae0d31187b4dfc3431687201be31e49c7"
+      }
+    ]
+  },
+  {
+    "source": "images/celebrations/celebration-owner-04-natural.png",
+    "important": false,
+    "originalBytes": 3670914,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-160.webp",
+        "encoding": "q80",
+        "bytes": 6638,
+        "sha256": "96e6465a0d0542ba6663b7a9f819b0fcd234181d8dd337c759987f5020b3720c"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-320.webp",
+        "encoding": "q80",
+        "bytes": 20720,
+        "sha256": "8c9364aada47ebf4820b185ae35f9e8d028227a2540f655bca506a40eb596c37"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-480.webp",
+        "encoding": "q80",
+        "bytes": 43160,
+        "sha256": "9cc9241c3cbbbaf9907ed50f9089cf15bd095c3e571d39e7367dc56aa6810cf0"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-640.webp",
+        "encoding": "q80",
+        "bytes": 73526,
+        "sha256": "8f9647d7bee1f835513d97677268283120e5cfaee2014e47f040f18b7f76535b"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-768.webp",
+        "encoding": "q80",
+        "bytes": 105868,
+        "sha256": "a46052b18b7cbbaf865147a104cd9c39dd8386a3237e8f76a9154a7954d852b2"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-960.webp",
+        "encoding": "q80",
+        "bytes": 163592,
+        "sha256": "b24b58677a07bfcc2332c6669548eb3144f67ec14876e09d6869fa53d8e42a28"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-1280.webp",
+        "encoding": "q80",
+        "bytes": 268110,
+        "sha256": "ce318cc397cdd05af83672755cab07d9482ba093fc544acbf2d467f884883240"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/celebration-owner-04-natural-625850e071-1440.webp",
+        "encoding": "q80",
+        "bytes": 314758,
+        "sha256": "586c03ccbb8754d45c86def86165df5b39c54b66a028af3dfe1a34a63b6d3698"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-banner-optimized.webp",
+    "important": true,
+    "originalBytes": 678028,
+    "variants": [
+      {
+        "width": 160,
+        "height": 179,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-160.webp",
+        "encoding": "q80",
+        "bytes": 13346,
+        "sha256": "68d491c165b535f3334fdde17b6d03ba61eba9d43590da667e9bd03031a64d11"
+      },
+      {
+        "width": 320,
+        "height": 358,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-320.webp",
+        "encoding": "q80",
+        "bytes": 51084,
+        "sha256": "584887ebb59059170f9fe51bc349ba317281c78a9b76c1bb27fd8020bb3808d9"
+      },
+      {
+        "width": 480,
+        "height": 537,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-480.webp",
+        "encoding": "q80",
+        "bytes": 111382,
+        "sha256": "6ba2feee579ce86b6292846717772d3bc4388f2daf63cb26f10acde80b030b6a"
+      },
+      {
+        "width": 640,
+        "height": 716,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-640.webp",
+        "encoding": "q80",
+        "bytes": 185722,
+        "sha256": "061233aebcf31cf95ee2f3a8dfd6b0c75df7f21c287480d79d7f439103109e38"
+      },
+      {
+        "width": 768,
+        "height": 859,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-768.webp",
+        "encoding": "q80",
+        "bytes": 252726,
+        "sha256": "de4e0acafe7229eac0f6faa245263e49d03953cf37c6bc970adfc0732d710b2f"
+      },
+      {
+        "width": 960,
+        "height": 1073,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-960.webp",
+        "encoding": "q80",
+        "bytes": 351090,
+        "sha256": "c5e800af263044dd77ac58e7aa177fa6f7aa4335a385fb7cf08222266697de39"
+      },
+      {
+        "width": 1186,
+        "height": 1326,
+        "src": "images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+        "encoding": "q80",
+        "bytes": 571382,
+        "sha256": "fcd7b517d253b8d6b58cfb3fe993bc94dc5b55368d81922658bf87386ccedcbc"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-fotografija-01.jpg",
+    "important": false,
+    "originalBytes": 1079164,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-160.webp",
+        "encoding": "q80",
+        "bytes": 10682,
+        "sha256": "b8ef3673582a2f304a919c4af1fe6e6099b3ec4b8a90f8ad3b6d2e1d328892d2"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-320.webp",
+        "encoding": "q80",
+        "bytes": 41282,
+        "sha256": "8e05c90704f446d3fb4514cf85d7ebe53292c1518c49d03aa878451b23c643a6"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-480.webp",
+        "encoding": "q80",
+        "bytes": 84708,
+        "sha256": "cf1a52e6aec1d7b07e6958caf3f2d37b9aac47db7175ce70c66544a76b86dbd3"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-640.webp",
+        "encoding": "q80",
+        "bytes": 146000,
+        "sha256": "419d59b05065f7dc38865d300cb6bd5ef26559b95376d2736b318518e83e91c2"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-768.webp",
+        "encoding": "q80",
+        "bytes": 199418,
+        "sha256": "49287bfd49f826fb75e28ff540e4154167b897307f950f69cd0523d004cb3ede"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-960.webp",
+        "encoding": "q80",
+        "bytes": 286926,
+        "sha256": "9153a249a51201c455bea85b114051dc7a0753b997a5e9eb94a797c189390faf"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-1280.webp",
+        "encoding": "q80",
+        "bytes": 437628,
+        "sha256": "f40a60d31eab32693f680a3c26820f737f153fb2a4c47aca089f67ba07c70195"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/dukat-fotografija-01-ff455772a0-1440.webp",
+        "encoding": "q80",
+        "bytes": 522030,
+        "sha256": "4ea1cb707d25238fa62603965cd906e9c531faab0e3bf911987dd5718f947345"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-fotografija-02.jpg",
+    "important": false,
+    "originalBytes": 1737808,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-160.webp",
+        "encoding": "q80",
+        "bytes": 11430,
+        "sha256": "60d63b8a7a700c269000edc71737438f7b7cd97d7032c9a85cf9e0c4bca9df1c"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-320.webp",
+        "encoding": "q80",
+        "bytes": 49062,
+        "sha256": "c3414bdb65de0ada5bfb667c6a8d62ccb092ca50f9c7875e84b2403745e897b7"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-480.webp",
+        "encoding": "q80",
+        "bytes": 111930,
+        "sha256": "3156ed5ec08ae77f92240e81952d15920222df8535692a1edde67f33820d246c"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-640.webp",
+        "encoding": "q80",
+        "bytes": 202132,
+        "sha256": "5784a7b734af97a085e3286e583ccba9ebd2a0fd46a307366b02962ed6297df2"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-768.webp",
+        "encoding": "q80",
+        "bytes": 299752,
+        "sha256": "25a25685fd43f6f2683fc8b65017a74c44a961274a5767f8104116ff59278679"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-960.webp",
+        "encoding": "q80",
+        "bytes": 457694,
+        "sha256": "9bb14b756f7cc5aba7dd3414f36eb01ea3660cc3db26f86b12f4d4d911e06aa9"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-1280.webp",
+        "encoding": "q80",
+        "bytes": 772878,
+        "sha256": "2f89bb5cfb24f0040426051fd96e18a4c1d8b35ff9ee0084fdf4fa7a36d01fee"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/dukat-fotografija-02-283e29d68b-1440.webp",
+        "encoding": "q80",
+        "bytes": 960068,
+        "sha256": "3a3c5a4b2d88588f0210ffc9626fba7dc6b3332406755f4234f628b6e1fe0401"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-fotografija-05.jpg",
+    "important": false,
+    "originalBytes": 1374834,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-160.webp",
+        "encoding": "q80",
+        "bytes": 13224,
+        "sha256": "167c9787cb0dd6b4901d9d6e835e72bef20e2914dcc3cc78e4140c4e774b2b75"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-320.webp",
+        "encoding": "q80",
+        "bytes": 51832,
+        "sha256": "0040ccecbade0f96f2d2b60923a3ba20baa0aa774ddea4b09c98774fb386c1c7"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-480.webp",
+        "encoding": "q80",
+        "bytes": 106454,
+        "sha256": "173e0ed5cd3bd8b2f823fd18a930e331d5af70429a7e0e59bd6c699c2e966489"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-640.webp",
+        "encoding": "q80",
+        "bytes": 181890,
+        "sha256": "39a598d2ee9af388a9e5a04caa0c1453d3a44466e63affee971e5e09debf1134"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-768.webp",
+        "encoding": "q80",
+        "bytes": 250514,
+        "sha256": "4d3099473d7b4dcf56e89eab60cf91cb35aa51a14fa72c40f4a571f3aa6593ff"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-960.webp",
+        "encoding": "q80",
+        "bytes": 360120,
+        "sha256": "8a834b1f888f4d4b19c9e68bbc35a51525bf90587f2054184b1b0adad5e2d791"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-1280.webp",
+        "encoding": "q80",
+        "bytes": 547610,
+        "sha256": "983d1ce55092709314c92c890faafb60dc04e1ed5e3f26be55a226cbcb6d6528"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/dukat-fotografija-05-e9cd5e4586-1440.webp",
+        "encoding": "q80",
+        "bytes": 648562,
+        "sha256": "b8b01a387bb22d54bf89e6d4bd599b4eae4571038271560c6228cf2156f865ca"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-fotografija-07.jpg",
+    "important": false,
+    "originalBytes": 1701072,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-160.webp",
+        "encoding": "q80",
+        "bytes": 12232,
+        "sha256": "b94bf8e707d4f142f6ab1028d0f026b01991d6cb0ed855bf5e42f7bf9054300e"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-320.webp",
+        "encoding": "q80",
+        "bytes": 49598,
+        "sha256": "ef4e4af2e212476c9c40993378c583278bcbea4c4c394e9ab4895f4849701c34"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-480.webp",
+        "encoding": "q80",
+        "bytes": 107118,
+        "sha256": "eb063bf586644eaff3f907a25e21b50362ff6ed080b1e57126a0a99c8d627930"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-640.webp",
+        "encoding": "q80",
+        "bytes": 195296,
+        "sha256": "9403c48ba81d450608180220c6a6c5025cfa76996762cb1421203baac547342a"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-768.webp",
+        "encoding": "q80",
+        "bytes": 278374,
+        "sha256": "50a9330d6bf7acbe62131e87ea0f66ac82320d8ab9cf81fe747cf86337c16dcd"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-960.webp",
+        "encoding": "q80",
+        "bytes": 422606,
+        "sha256": "de8730e8a38b023e29804cb80bf0027e96ebc60377e2c94e51071484ef19d379"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-1280.webp",
+        "encoding": "q80",
+        "bytes": 715912,
+        "sha256": "980eca8e5af62941c9f081cae58526c7a9d52f7f1e0dd3f6c059b92a1eedd505"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/dukat-fotografija-07-289d0abcb7-1440.webp",
+        "encoding": "q80",
+        "bytes": 884276,
+        "sha256": "1da6996e599b007237163d53de0dfed90cf1531f0ca5042e5903161b4a032fc7"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-fotografija-08.jpg",
+    "important": false,
+    "originalBytes": 916033,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-160.webp",
+        "encoding": "q80",
+        "bytes": 8948,
+        "sha256": "44e0af6e60f73a4ff9d367dc8213cacc4ffdab2a6017cb05c86e319662d2bffb"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-320.webp",
+        "encoding": "q80",
+        "bytes": 34888,
+        "sha256": "c3b6504cdf0f666816ae9e9e611e50fd10bb2553cdbc3833165d4cd0c56cb35c"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-480.webp",
+        "encoding": "q80",
+        "bytes": 72478,
+        "sha256": "43fe743618d03e1ec4cf20466e289c89114eab0528685f29f477309f9ba0171f"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-640.webp",
+        "encoding": "q80",
+        "bytes": 124912,
+        "sha256": "8bc6f5b84bcf95c86ab6f28be04799caa3c206dc746a7df40688681fd6bb1ca1"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-768.webp",
+        "encoding": "q80",
+        "bytes": 171436,
+        "sha256": "1dfac906d6a91e4b742b3ba029761a5894fcfc87f8a6da48a13ce9eab9263dc0"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-960.webp",
+        "encoding": "q80",
+        "bytes": 242690,
+        "sha256": "0c71545a851f34dc2ad93a987bb58dac6739734421c3879d71dfccdbc5c1acd1"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-1280.webp",
+        "encoding": "q80",
+        "bytes": 373402,
+        "sha256": "fb8d2519234ac2a8b117f4909324fa8f01f4329f8f928ac806266b05da001aab"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/dukat-fotografija-08-f2e06ba400-1440.webp",
+        "encoding": "q80",
+        "bytes": 440192,
+        "sha256": "ac528a6a3b6e8d7bc99117ee86f1a71f863944e7468d6b54e6243993388c6467"
+      }
+    ]
+  },
+  {
+    "source": "images/dukat-logo-enhanced.png",
+    "important": true,
+    "originalBytes": 2623681,
+    "variants": [
+      {
+        "width": 80,
+        "height": 80,
+        "src": "images/optimized/dukat-logo-enhanced-a5a4b90b3a-80.webp",
+        "encoding": "lossless",
+        "bytes": 9620,
+        "sha256": "377dd79a2bd1bc9433179f3205ed717f2d611ec17410dd3aa0a093cad313d744"
+      },
+      {
+        "width": 160,
+        "height": 160,
+        "src": "images/optimized/dukat-logo-enhanced-a5a4b90b3a-160.webp",
+        "encoding": "lossless",
+        "bytes": 34046,
+        "sha256": "b8f13f05ad9a55a000ee7cf137440f5c29f5080fd0112ceccc737e029350c16f"
+      },
+      {
+        "width": 240,
+        "height": 240,
+        "src": "images/optimized/dukat-logo-enhanced-a5a4b90b3a-240.webp",
+        "encoding": "lossless",
+        "bytes": 71758,
+        "sha256": "287ef3c37b27bed35670f9d673dfa6d5bdd93e226f2f02d1207b82720e0f0b6a"
+      }
+    ]
+  },
+  {
+    "source": "images/food/breakfast-platter.png",
+    "important": false,
+    "originalBytes": 3010962,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/breakfast-platter-cc512519f0-160.webp",
+        "encoding": "q80",
+        "bytes": 6196,
+        "sha256": "0b304e2e8369d0dedbf923fad20dd8def85e0c0c3abea79bb4ef80176d655502"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/breakfast-platter-cc512519f0-320.webp",
+        "encoding": "q80",
+        "bytes": 18742,
+        "sha256": "c50aa7ec363426118537fc964cc27f206f4b68c74299cd5f999038e784251935"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/breakfast-platter-cc512519f0-480.webp",
+        "encoding": "q80",
+        "bytes": 41032,
+        "sha256": "aef5cd2ae230b7cf120f3f0363ca669ab6970443ab620446007f29bf8278133e"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/breakfast-platter-cc512519f0-640.webp",
+        "encoding": "q80",
+        "bytes": 69664,
+        "sha256": "14c0e6e6672b00d0df201ae47c2b3da27f8d90e6a4b858a778d411bdc61f8c94"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/breakfast-platter-cc512519f0-768.webp",
+        "encoding": "q80",
+        "bytes": 97284,
+        "sha256": "b8201e388cc69a4da811339130d02c13a7b7d5838ce68d3c79d352b49bd4a45b"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/breakfast-platter-cc512519f0-960.webp",
+        "encoding": "q80",
+        "bytes": 141072,
+        "sha256": "db4b1304eb29851fe66cc6a7221974416eeebb565718043d8a9439222e4a0c63"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/breakfast-platter-cc512519f0-1280.webp",
+        "encoding": "q80",
+        "bytes": 214924,
+        "sha256": "6fbacd0265b77c98f850941e530139ad478aa75ca5946c9784d11b7742ca9cdb"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/breakfast-platter-cc512519f0-1440.webp",
+        "encoding": "q80",
+        "bytes": 254836,
+        "sha256": "d973525afd597e48ca77739ab5c480b79c532670c0495c1f81e928c316f8160b"
+      }
+    ]
+  },
+  {
+    "source": "images/food/burger-plates.png",
+    "important": false,
+    "originalBytes": 3269979,
+    "variants": [
+      {
+        "width": 160,
+        "height": 90,
+        "src": "images/optimized/burger-plates-e56f0f2897-160.webp",
+        "encoding": "q80",
+        "bytes": 5092,
+        "sha256": "9825c01c3a8d238ff9681ba6c238399dfa639efc3e8bb58ab29426720efa6812"
+      },
+      {
+        "width": 320,
+        "height": 180,
+        "src": "images/optimized/burger-plates-e56f0f2897-320.webp",
+        "encoding": "q80",
+        "bytes": 17286,
+        "sha256": "2e03023b18f0199b08cea2c1b570405ef0f9db8fb371c285b91038d9414be230"
+      },
+      {
+        "width": 480,
+        "height": 270,
+        "src": "images/optimized/burger-plates-e56f0f2897-480.webp",
+        "encoding": "q80",
+        "bytes": 37192,
+        "sha256": "e58834204b0091abf4a062ec49e8004fed6b4f2ed14443f976aaec27ba9819dc"
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "src": "images/optimized/burger-plates-e56f0f2897-640.webp",
+        "encoding": "q80",
+        "bytes": 62992,
+        "sha256": "8be241ae7a91b6c13996b7cc205169d56ad4d83aced0fad58f7b27a837bdb0f3"
+      },
+      {
+        "width": 768,
+        "height": 432,
+        "src": "images/optimized/burger-plates-e56f0f2897-768.webp",
+        "encoding": "q80",
+        "bytes": 89746,
+        "sha256": "551d19b60e4f172f4cbe7eeefa0579b94ad8a5bb5298f63f0ce75e8aa5dba8e7"
+      },
+      {
+        "width": 960,
+        "height": 540,
+        "src": "images/optimized/burger-plates-e56f0f2897-960.webp",
+        "encoding": "q80",
+        "bytes": 135456,
+        "sha256": "85ce7f4d62506bd8906faf3def2e54c12fdd014bdcc2666b1e7b1a9e98729b7c"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "src": "images/optimized/burger-plates-e56f0f2897-1280.webp",
+        "encoding": "q80",
+        "bytes": 220944,
+        "sha256": "e374a61d1ca091768754e80b03aa353e0ced5c4687141958aed9795fd346d730"
+      },
+      {
+        "width": 1440,
+        "height": 810,
+        "src": "images/optimized/burger-plates-e56f0f2897-1440.webp",
+        "encoding": "q80",
+        "bytes": 261658,
+        "sha256": "5b8ac25240b8e802cd2783d87250845287ede02431cbdcfff37bdb4e68354a90"
+      }
+    ]
+  },
+  {
+    "source": "images/food/cevapi-garden.png",
+    "important": false,
+    "originalBytes": 2816601,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-160.webp",
+        "encoding": "q80",
+        "bytes": 12334,
+        "sha256": "1ae1a9426e415307f91bcf10b38a4bb179d98784a18a7a816169969411734286"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-320.webp",
+        "encoding": "q80",
+        "bytes": 40002,
+        "sha256": "f9faa6fc18eb8448e98b90829826e95f5dffa816b2b5c5c40e7419a769f25ecd"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-480.webp",
+        "encoding": "q80",
+        "bytes": 75696,
+        "sha256": "f8ca0d95a388e9bef983e0a650657dbe8b5ac216eb5340c12fe546e09b56c93e"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-640.webp",
+        "encoding": "q80",
+        "bytes": 114520,
+        "sha256": "545ba33f830a10835715280d158298b9b02a243d0a6fdb91f858d9a478813046"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-768.webp",
+        "encoding": "q80",
+        "bytes": 146018,
+        "sha256": "b9162579688cb0ef226f1f2ec8292165d6763b021e04fe19e4ae6f7d54bae497"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-960.webp",
+        "encoding": "q80",
+        "bytes": 195034,
+        "sha256": "c44b714c0d4620a849ff2f104bf46bb1f57903433f7cf4357a0b3f64d78f4f02"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/cevapi-garden-2a33dc5480-1086.webp",
+        "encoding": "q80",
+        "bytes": 224752,
+        "sha256": "87c82f20fd5a25e4ed7037f9667b6fa2e35a7b86d945a03e2c0772dac6fa871e"
+      }
+    ]
+  },
+  {
+    "source": "images/food/charcuterie-platter.png",
+    "important": true,
+    "originalBytes": 2562752,
+    "variants": [
+      {
+        "width": 160,
+        "height": 107,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-160.webp",
+        "encoding": "q80",
+        "bytes": 7540,
+        "sha256": "dae939d8ae3caeb66f911c544aa85552d3f80471dbad8a75e2c74c1aa4a6cd85"
+      },
+      {
+        "width": 320,
+        "height": 213,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-320.webp",
+        "encoding": "q80",
+        "bytes": 20500,
+        "sha256": "4e285a40f3e3ba40d42b75607d81a07f1f6888e9d67bab7881ba5d78c6d38445"
+      },
+      {
+        "width": 480,
+        "height": 320,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-480.webp",
+        "encoding": "q80",
+        "bytes": 36094,
+        "sha256": "a48b2b0e82bf0d53f99e3e14d3e9314a221eae2b4cb3dd9d71c92bc3f5da84b8"
+      },
+      {
+        "width": 640,
+        "height": 427,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-640.webp",
+        "encoding": "q80",
+        "bytes": 55100,
+        "sha256": "72aaf465d7e4abdc7f005c96afd33316d850284819a1b473b832a7c4756419fa"
+      },
+      {
+        "width": 768,
+        "height": 512,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-768.webp",
+        "encoding": "q80",
+        "bytes": 70296,
+        "sha256": "995028b423d0500f3808704b8196a0c14289c01cdbfa77453faff56184926f5b"
+      },
+      {
+        "width": 960,
+        "height": 640,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-960.webp",
+        "encoding": "q80",
+        "bytes": 94908,
+        "sha256": "f59f62e6f0d79f8240b24e389246b0c430e0781c8b9615437431cd640b8c3812"
+      },
+      {
+        "width": 1280,
+        "height": 854,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-1280.webp",
+        "encoding": "q80",
+        "bytes": 139002,
+        "sha256": "e4a331d43d3aba246cd027b2844bc78dea4ad1b4fd5f8418ecb17f0530348c31"
+      },
+      {
+        "width": 1440,
+        "height": 961,
+        "src": "images/optimized/charcuterie-platter-da15fd2c57-1440.webp",
+        "encoding": "q80",
+        "bytes": 161242,
+        "sha256": "5ce63a6f23c61318c793a63d92a43e37e29d8568fffc102181bbee705d8a9f37"
+      }
+    ]
+  },
+  {
+    "source": "images/food/creamy-rice.png",
+    "important": false,
+    "originalBytes": 3078715,
+    "variants": [
+      {
+        "width": 160,
+        "height": 90,
+        "src": "images/optimized/creamy-rice-68299b001e-160.webp",
+        "encoding": "q80",
+        "bytes": 5808,
+        "sha256": "6463c9b936d8472b11929fb391212fd89d21d3e131a8127f938201f82cbcf84e"
+      },
+      {
+        "width": 320,
+        "height": 180,
+        "src": "images/optimized/creamy-rice-68299b001e-320.webp",
+        "encoding": "q80",
+        "bytes": 19770,
+        "sha256": "1851b04c2ce0af8b92a869954cbdb9b82af77d5a9e27b19d6545a67630851511"
+      },
+      {
+        "width": 480,
+        "height": 270,
+        "src": "images/optimized/creamy-rice-68299b001e-480.webp",
+        "encoding": "q80",
+        "bytes": 40930,
+        "sha256": "6b82a7ba6c0606479b0fd32fa46edb18887ef6c31adc88be3e8cba67b666472c"
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "src": "images/optimized/creamy-rice-68299b001e-640.webp",
+        "encoding": "q80",
+        "bytes": 68390,
+        "sha256": "a63f29be195802f3774b6308d357ad0f896a32b1bb0b61831a98bce3a1d95032"
+      },
+      {
+        "width": 768,
+        "height": 432,
+        "src": "images/optimized/creamy-rice-68299b001e-768.webp",
+        "encoding": "q80",
+        "bytes": 91800,
+        "sha256": "3b95577b7a73eb1796fdd46f33413b57ce06e02d48eebfeafa9760ef6ee3c17f"
+      },
+      {
+        "width": 960,
+        "height": 541,
+        "src": "images/optimized/creamy-rice-68299b001e-960.webp",
+        "encoding": "q80",
+        "bytes": 135430,
+        "sha256": "41f2aeb79e536158639310dcd57fef3871e4581bb37b562503d4e0a016c9d6fc"
+      },
+      {
+        "width": 1280,
+        "height": 721,
+        "src": "images/optimized/creamy-rice-68299b001e-1280.webp",
+        "encoding": "q80",
+        "bytes": 208430,
+        "sha256": "e106490913812f4899eae931bb829be1be710adf8794ad28cf9b41e2a24ab217"
+      },
+      {
+        "width": 1440,
+        "height": 811,
+        "src": "images/optimized/creamy-rice-68299b001e-1440.webp",
+        "encoding": "q80",
+        "bytes": 245458,
+        "sha256": "ab1ff2c9f7f588d0428f28e3ff656c2301ce5951aa9520a75decce88097bb79d"
+      }
+    ]
+  },
+  {
+    "source": "images/food/croquette-platter.png",
+    "important": false,
+    "originalBytes": 3150909,
+    "variants": [
+      {
+        "width": 160,
+        "height": 72,
+        "src": "images/optimized/croquette-platter-69da91e2e2-160.webp",
+        "encoding": "q80",
+        "bytes": 4020,
+        "sha256": "69b1a37dfba2aeead27bacb73b17c5edb0faac0576b1ad383190286fbfb01851"
+      },
+      {
+        "width": 320,
+        "height": 144,
+        "src": "images/optimized/croquette-platter-69da91e2e2-320.webp",
+        "encoding": "q80",
+        "bytes": 13976,
+        "sha256": "85e355ebba7cdb0317d55905acd580e73ba37dde32d694bd560adf0ddfc17bc9"
+      },
+      {
+        "width": 480,
+        "height": 216,
+        "src": "images/optimized/croquette-platter-69da91e2e2-480.webp",
+        "encoding": "q80",
+        "bytes": 31920,
+        "sha256": "c28e47bfaf7c0d70927c53d6694dd36e2c915397ffcab5ec7896c7bb064f42a9"
+      },
+      {
+        "width": 640,
+        "height": 288,
+        "src": "images/optimized/croquette-platter-69da91e2e2-640.webp",
+        "encoding": "q80",
+        "bytes": 55438,
+        "sha256": "2ce04d7f50a77017cd5f19410514d836be622b7f3d6eb1848f8ba255e4d753d2"
+      },
+      {
+        "width": 768,
+        "height": 345,
+        "src": "images/optimized/croquette-platter-69da91e2e2-768.webp",
+        "encoding": "q80",
+        "bytes": 78132,
+        "sha256": "9b44281e6ccb7edef941d3d55a51fab43ccc804850ce58f49746115ca6f75001"
+      },
+      {
+        "width": 960,
+        "height": 432,
+        "src": "images/optimized/croquette-platter-69da91e2e2-960.webp",
+        "encoding": "q80",
+        "bytes": 114334,
+        "sha256": "10c5282771035c261f41c130a0b6ec72f56c55489fa07cff1904df9e0d4d6f52"
+      },
+      {
+        "width": 1280,
+        "height": 576,
+        "src": "images/optimized/croquette-platter-69da91e2e2-1280.webp",
+        "encoding": "q80",
+        "bytes": 181806,
+        "sha256": "581b40251b818cd37f9e323d2080f00624693d22c0e3dbaed70f847364cb5c80"
+      },
+      {
+        "width": 1440,
+        "height": 648,
+        "src": "images/optimized/croquette-platter-69da91e2e2-1440.webp",
+        "encoding": "q80",
+        "bytes": 214012,
+        "sha256": "07f7eadc18c051a6d0366df7ddb77deec3781285ef6f307dda8bfc300734d415"
+      }
+    ]
+  },
+  {
+    "source": "images/food/garden-salads.png",
+    "important": false,
+    "originalBytes": 3046731,
+    "variants": [
+      {
+        "width": 160,
+        "height": 74,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-160.webp",
+        "encoding": "q80",
+        "bytes": 4208,
+        "sha256": "4339d400060580a3d7684fec023f5ce73fc06f74a4e699673cef60e017aada72"
+      },
+      {
+        "width": 320,
+        "height": 148,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-320.webp",
+        "encoding": "q80",
+        "bytes": 14054,
+        "sha256": "81c69a88c30ffbb243648f134ab5643f87050c6af3309bdba729e8deb7c6d14c"
+      },
+      {
+        "width": 480,
+        "height": 222,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-480.webp",
+        "encoding": "q80",
+        "bytes": 28802,
+        "sha256": "c4722a19cd3d4cb4add4e51c1cd8e066bc385dd446576d437c9abab259139be0"
+      },
+      {
+        "width": 640,
+        "height": 295,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-640.webp",
+        "encoding": "q80",
+        "bytes": 46816,
+        "sha256": "7be525146dd6943b437f245cd77d0bfc2b62dbaaeca7be40d4005c5d1d905dd5"
+      },
+      {
+        "width": 768,
+        "height": 354,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-768.webp",
+        "encoding": "q80",
+        "bytes": 62866,
+        "sha256": "5d227bd57bbb724d40757644582916b54d7b9f5a4a14c7ed827181698318b094"
+      },
+      {
+        "width": 960,
+        "height": 443,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-960.webp",
+        "encoding": "q80",
+        "bytes": 92332,
+        "sha256": "6dee915c333ccadd2ae2f8d8f0b367ee47cbe444a406ebcd6ebd93398524a5b2"
+      },
+      {
+        "width": 1280,
+        "height": 591,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-1280.webp",
+        "encoding": "q80",
+        "bytes": 146418,
+        "sha256": "69fd0dcc64a0f06683dc76a2d22b0442bb91931941b1867ac4735bca6b12da2c"
+      },
+      {
+        "width": 1440,
+        "height": 665,
+        "src": "images/optimized/garden-salads-ae7a6c0b0d-1440.webp",
+        "encoding": "q80",
+        "bytes": 169388,
+        "sha256": "cf20c94611f3eca814ccc91c4e377cb6a8bc38201b12d3ec28300d1ddae7c2fa"
+      }
+    ]
+  },
+  {
+    "source": "images/food/glazed-ribs-pickles.png",
+    "important": false,
+    "originalBytes": 3061950,
+    "variants": [
+      {
+        "width": 160,
+        "height": 90,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-160.webp",
+        "encoding": "q80",
+        "bytes": 5930,
+        "sha256": "6bacd5b626290bf89e5cf9e9ea349f8a5aefce9c1a0ec8413809600367d2e15b"
+      },
+      {
+        "width": 320,
+        "height": 180,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-320.webp",
+        "encoding": "q80",
+        "bytes": 19982,
+        "sha256": "4ad7df9995632527e03bbb6cab20911ef00b1ece24d2fc17ce8b94f2755d8848"
+      },
+      {
+        "width": 480,
+        "height": 270,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-480.webp",
+        "encoding": "q80",
+        "bytes": 40822,
+        "sha256": "f936771f0be3f2a8c56ebd83ef77c2355e7d77f596acb860e43fd804e56cc300"
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-640.webp",
+        "encoding": "q80",
+        "bytes": 65834,
+        "sha256": "0901a1f27f17bca4219f8f7aef91de5ca24ccc18fdc5e8708fbf50d1e920e4d5"
+      },
+      {
+        "width": 768,
+        "height": 432,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-768.webp",
+        "encoding": "q80",
+        "bytes": 89474,
+        "sha256": "ed0733998187b8669d027505d239e316c99805ca04b7258150719808e41317aa"
+      },
+      {
+        "width": 960,
+        "height": 540,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-960.webp",
+        "encoding": "q80",
+        "bytes": 130342,
+        "sha256": "28423f99ee9c344064f00932e0ccd5f8f7c841f064a86410f1f859deeff9da7f"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-1280.webp",
+        "encoding": "q80",
+        "bytes": 204820,
+        "sha256": "252d3860b5641f4cc0860891df374ac34fd518a4783e309c774abbed1a531b5a"
+      },
+      {
+        "width": 1440,
+        "height": 810,
+        "src": "images/optimized/glazed-ribs-pickles-a167a69ba8-1440.webp",
+        "encoding": "q80",
+        "bytes": 245844,
+        "sha256": "a014b3b988cac697f4183cd5f4dbd39951cefb33baccaa8ba80e505a2f77dc1a"
+      }
+    ]
+  },
+  {
+    "source": "images/food/glazed-ribs-slaw.png",
+    "important": false,
+    "originalBytes": 2916829,
+    "variants": [
+      {
+        "width": 160,
+        "height": 72,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-160.webp",
+        "encoding": "q80",
+        "bytes": 4304,
+        "sha256": "8703d6f54bd8136a6b1e4ce4b6a72688ef9942e9a73dfa614617b868ce1e221c"
+      },
+      {
+        "width": 320,
+        "height": 144,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-320.webp",
+        "encoding": "q80",
+        "bytes": 13490,
+        "sha256": "9ea89080cbe1a3ec55727ce552cb406b29f676cbcb86b352fb5ad0469e571c74"
+      },
+      {
+        "width": 480,
+        "height": 216,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-480.webp",
+        "encoding": "q80",
+        "bytes": 27756,
+        "sha256": "b8f2a92afa1c7613c26dab976500415a7d6af00bf0a40857d9ab091c4a09f257"
+      },
+      {
+        "width": 640,
+        "height": 288,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-640.webp",
+        "encoding": "q80",
+        "bytes": 45612,
+        "sha256": "a1e6558190d0630f44fb167858bfdcd1c9c47b93d2baaaf2bcb92761f128780c"
+      },
+      {
+        "width": 768,
+        "height": 345,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-768.webp",
+        "encoding": "q80",
+        "bytes": 64996,
+        "sha256": "8cbbd98787dab30eecd1f18043c34ac2b478b7f425d2bc03675af36ee1669b52"
+      },
+      {
+        "width": 960,
+        "height": 432,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-960.webp",
+        "encoding": "q80",
+        "bytes": 93872,
+        "sha256": "a531bd0153c67c137c55f1e9e21ae0f2b2bbb37f7ed2f9195146cb3fc23f8def"
+      },
+      {
+        "width": 1280,
+        "height": 576,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-1280.webp",
+        "encoding": "q80",
+        "bytes": 148334,
+        "sha256": "6b42b7ed2d696a8b4199536e6c0df3cf7a9ce1e00c4cf4887e46a165f4f6a608"
+      },
+      {
+        "width": 1440,
+        "height": 648,
+        "src": "images/optimized/glazed-ribs-slaw-269723dab6-1440.webp",
+        "encoding": "q80",
+        "bytes": 176064,
+        "sha256": "e81fec06fce8b513f5869779cde07151e238797e18ee5a309f2fdcb7e137e5e4"
+      }
+    ]
+  },
+  {
+    "source": "images/food/grilled-fish.png",
+    "important": false,
+    "originalBytes": 3239387,
+    "variants": [
+      {
+        "width": 160,
+        "height": 90,
+        "src": "images/optimized/grilled-fish-7bc5794386-160.webp",
+        "encoding": "q80",
+        "bytes": 5930,
+        "sha256": "d2dcf7ff476e038172d314b9cf03a11808666f9630108732b2421b1288545112"
+      },
+      {
+        "width": 320,
+        "height": 180,
+        "src": "images/optimized/grilled-fish-7bc5794386-320.webp",
+        "encoding": "q80",
+        "bytes": 20336,
+        "sha256": "ca7eff147ebf6d59e362b925a175b1e7863eb04ef376e974a8d8a30192685e65"
+      },
+      {
+        "width": 480,
+        "height": 270,
+        "src": "images/optimized/grilled-fish-7bc5794386-480.webp",
+        "encoding": "q80",
+        "bytes": 42832,
+        "sha256": "e4e8e563951b8edd52f92190310804e885a705ad7e5d90ec7eee9cc4a8edfc49"
+      },
+      {
+        "width": 640,
+        "height": 361,
+        "src": "images/optimized/grilled-fish-7bc5794386-640.webp",
+        "encoding": "q80",
+        "bytes": 71402,
+        "sha256": "939b9b15fc8840785b25b4fa8a47d37cfefd0185b04bcf89b17376112a7cebf5"
+      },
+      {
+        "width": 768,
+        "height": 433,
+        "src": "images/optimized/grilled-fish-7bc5794386-768.webp",
+        "encoding": "q80",
+        "bytes": 98576,
+        "sha256": "cff8ced8422ce4ace8cea2ffad6a622cbe7bc940d40fb23ede072fec17e7a732"
+      },
+      {
+        "width": 960,
+        "height": 541,
+        "src": "images/optimized/grilled-fish-7bc5794386-960.webp",
+        "encoding": "q80",
+        "bytes": 142068,
+        "sha256": "deef7949da09354014dad63b2e8cd408e9f59d35a377da47c378de62228e978c"
+      },
+      {
+        "width": 1280,
+        "height": 721,
+        "src": "images/optimized/grilled-fish-7bc5794386-1280.webp",
+        "encoding": "q80",
+        "bytes": 224546,
+        "sha256": "0482021b07e01be003fbd81f9f7445d5df4063926d18c5f504b5eea443d660ac"
+      },
+      {
+        "width": 1440,
+        "height": 811,
+        "src": "images/optimized/grilled-fish-7bc5794386-1440.webp",
+        "encoding": "q80",
+        "bytes": 264638,
+        "sha256": "8de5f75ac381e3fb4af6ee9b9c590add5765fb8f5eb249284a5b6cb20a3bbf1a"
+      }
+    ]
+  },
+  {
+    "source": "images/food/grilled-sandwich.png",
+    "important": false,
+    "originalBytes": 3448823,
+    "variants": [
+      {
+        "width": 160,
+        "height": 72,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-160.webp",
+        "encoding": "q80",
+        "bytes": 4204,
+        "sha256": "60bc5f5d111cfb9aef5128dff4eab664b71aae1c6d410263342d6799ef726144"
+      },
+      {
+        "width": 320,
+        "height": 144,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-320.webp",
+        "encoding": "q80",
+        "bytes": 13646,
+        "sha256": "73a38a8239705f166ea388b31614987a22678f6599a908129a60a3c916cc13e9"
+      },
+      {
+        "width": 480,
+        "height": 216,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-480.webp",
+        "encoding": "q80",
+        "bytes": 30816,
+        "sha256": "fd80764d9ac5e87d426fab2d3181815297ef9c8655c49415067cc1770a827808"
+      },
+      {
+        "width": 640,
+        "height": 288,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-640.webp",
+        "encoding": "q80",
+        "bytes": 54216,
+        "sha256": "f9f053a52e60bae6c98bb4b73058b6a2fdb081f5af6337ee3eb85367b3b6e04b"
+      },
+      {
+        "width": 768,
+        "height": 345,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-768.webp",
+        "encoding": "q80",
+        "bytes": 78624,
+        "sha256": "a0ad70187eace933a16491b3a72a6d7ea4ad78a88c7ad3158d2e15359f4b3f59"
+      },
+      {
+        "width": 960,
+        "height": 432,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-960.webp",
+        "encoding": "q80",
+        "bytes": 119438,
+        "sha256": "a415fc8b5d5d18f8ebd6ef4ea6ed62ea2fc014d64b7831f08dd6e124723c435b"
+      },
+      {
+        "width": 1280,
+        "height": 576,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-1280.webp",
+        "encoding": "q80",
+        "bytes": 197368,
+        "sha256": "95f43bdc00b1ba556590c5ba3837b13b71f35138a39007dbc960732d0f12bb01"
+      },
+      {
+        "width": 1440,
+        "height": 648,
+        "src": "images/optimized/grilled-sandwich-cd60b58f28-1440.webp",
+        "encoding": "q80",
+        "bytes": 239546,
+        "sha256": "427f1244a3cdd74e42651e6b250b69cba08ccaa9574f681d46cf4070b3b4362b"
+      }
+    ]
+  },
+  {
+    "source": "images/food/lamb-ribs.png",
+    "important": false,
+    "originalBytes": 3173937,
+    "variants": [
+      {
+        "width": 160,
+        "height": 72,
+        "src": "images/optimized/lamb-ribs-70075d24b8-160.webp",
+        "encoding": "q80",
+        "bytes": 5116,
+        "sha256": "837f72ad01f88006dda3695822b1cfe2aae9ee183b7040a4f191a543b367b74c"
+      },
+      {
+        "width": 320,
+        "height": 144,
+        "src": "images/optimized/lamb-ribs-70075d24b8-320.webp",
+        "encoding": "q80",
+        "bytes": 17262,
+        "sha256": "dc130507ba13e2beb6fb1bf5e82fc5103a5b0ca731e7560583ca3b6e7c98d46f"
+      },
+      {
+        "width": 480,
+        "height": 216,
+        "src": "images/optimized/lamb-ribs-70075d24b8-480.webp",
+        "encoding": "q80",
+        "bytes": 36306,
+        "sha256": "37be0058a4678c2bc6d6c8bfeab4ecaa46dd5fd59620c7ec030d327abf2fe480"
+      },
+      {
+        "width": 640,
+        "height": 288,
+        "src": "images/optimized/lamb-ribs-70075d24b8-640.webp",
+        "encoding": "q80",
+        "bytes": 60620,
+        "sha256": "61407b6396f0ef5bb83c00bc08bff121449e18d17d50c4ecb2079b4b5f8df3de"
+      },
+      {
+        "width": 768,
+        "height": 346,
+        "src": "images/optimized/lamb-ribs-70075d24b8-768.webp",
+        "encoding": "q80",
+        "bytes": 84306,
+        "sha256": "1322e1e310cd050752e384229b3dd3455fad65210b446e2f6855acc343a627cf"
+      },
+      {
+        "width": 960,
+        "height": 432,
+        "src": "images/optimized/lamb-ribs-70075d24b8-960.webp",
+        "encoding": "q80",
+        "bytes": 124534,
+        "sha256": "b7c709892bf3cc4282752457ac8de9810bd6e937521a871fc038a03a4b98bfe2"
+      },
+      {
+        "width": 1280,
+        "height": 577,
+        "src": "images/optimized/lamb-ribs-70075d24b8-1280.webp",
+        "encoding": "q80",
+        "bytes": 197452,
+        "sha256": "b48c92259383d5e5fa9a6a2d62f5b5c57c6359f715adeea19d1fdebbb8677ca9"
+      },
+      {
+        "width": 1440,
+        "height": 649,
+        "src": "images/optimized/lamb-ribs-70075d24b8-1440.webp",
+        "encoding": "q80",
+        "bytes": 234890,
+        "sha256": "6f23a284805d31b9cbfc833120963388d90a5480514993267998d1a62ee0380d"
+      }
+    ]
+  },
+  {
+    "source": "images/food/lettuce-salad.png",
+    "important": false,
+    "originalBytes": 2944526,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/lettuce-salad-592c104b3d-160.webp",
+        "encoding": "q80",
+        "bytes": 6238,
+        "sha256": "f880c93e6671c663f5d0d0057cfe9a44179e2a8a300d15cdd483824ec405dc39"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/lettuce-salad-592c104b3d-320.webp",
+        "encoding": "q80",
+        "bytes": 21188,
+        "sha256": "688d2ed44ed7bc91d50336ee677e110f187524264960b273b50dbf0370c91047"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/lettuce-salad-592c104b3d-480.webp",
+        "encoding": "q80",
+        "bytes": 44492,
+        "sha256": "b104c05c0cfb64953f8c6d3307b3d01620cce2b8030cabd22d90018c4e6ae8d1"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/lettuce-salad-592c104b3d-640.webp",
+        "encoding": "q80",
+        "bytes": 72428,
+        "sha256": "d41e669b927095c5c7cdcdb9b938d35e63fe2d86ebfc55c723f01399bee33d47"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/lettuce-salad-592c104b3d-768.webp",
+        "encoding": "q80",
+        "bytes": 98486,
+        "sha256": "f338ad560814f7ba5a567eea8d5864f2435440cb65b47639f20a09d05ce526fa"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/lettuce-salad-592c104b3d-960.webp",
+        "encoding": "q80",
+        "bytes": 136788,
+        "sha256": "7706f4f4c5d9a50fe136e62a22aed7957db40e983ec011cea153036a26eed610"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/lettuce-salad-592c104b3d-1280.webp",
+        "encoding": "q80",
+        "bytes": 200352,
+        "sha256": "a91e81577894f6c200311f51303fe690fea943c789069663616f39d28d9ee1f6"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/lettuce-salad-592c104b3d-1440.webp",
+        "encoding": "q80",
+        "bytes": 233498,
+        "sha256": "76a2b31ae79731f136ccf7bb56078a6ca36693bc978ee0afad5c10e955513519"
+      }
+    ]
+  },
+  {
+    "source": "images/food/tomato-risotto.png",
+    "important": false,
+    "originalBytes": 2658236,
+    "variants": [
+      {
+        "width": 160,
+        "height": 107,
+        "src": "images/optimized/tomato-risotto-40f316facd-160.webp",
+        "encoding": "q80",
+        "bytes": 5768,
+        "sha256": "bf0ac87577eba23468f79dc2b449214fe0f7d0f7bdfa2d9ae7baec785edf81f3"
+      },
+      {
+        "width": 320,
+        "height": 213,
+        "src": "images/optimized/tomato-risotto-40f316facd-320.webp",
+        "encoding": "q80",
+        "bytes": 18006,
+        "sha256": "3ef1817f9257861741552bb07eb3fbcdde52778450d13d2236750797e1630604"
+      },
+      {
+        "width": 480,
+        "height": 320,
+        "src": "images/optimized/tomato-risotto-40f316facd-480.webp",
+        "encoding": "q80",
+        "bytes": 34430,
+        "sha256": "057323896085ec86543936231212f604d710e905efac4e2a6e24b167e4cb8c09"
+      },
+      {
+        "width": 640,
+        "height": 427,
+        "src": "images/optimized/tomato-risotto-40f316facd-640.webp",
+        "encoding": "q80",
+        "bytes": 54222,
+        "sha256": "e71b06a5334bda0da53da8dbb722e388a68d1f835394ed70253cfb8f61d27817"
+      },
+      {
+        "width": 768,
+        "height": 512,
+        "src": "images/optimized/tomato-risotto-40f316facd-768.webp",
+        "encoding": "q80",
+        "bytes": 70480,
+        "sha256": "a28a33a8fa209d1193387caa08c9f6d93babcc2cc8250eb5a9c9f3729cfb2d7a"
+      },
+      {
+        "width": 960,
+        "height": 640,
+        "src": "images/optimized/tomato-risotto-40f316facd-960.webp",
+        "encoding": "q80",
+        "bytes": 97090,
+        "sha256": "7d85b9a0c7f7acdff558801b921d6c715c00ca638d71be69da5c01dc8ff85ac1"
+      },
+      {
+        "width": 1280,
+        "height": 853,
+        "src": "images/optimized/tomato-risotto-40f316facd-1280.webp",
+        "encoding": "q80",
+        "bytes": 144778,
+        "sha256": "a7f222651075fc0748827ae3075df4dbd838715c0a649b5e51265ce851287949"
+      },
+      {
+        "width": 1440,
+        "height": 960,
+        "src": "images/optimized/tomato-risotto-40f316facd-1440.webp",
+        "encoding": "q80",
+        "bytes": 169980,
+        "sha256": "8b88151c3b4fbb001999ad498677a2c627de7917bf7dd12ea8257e7e7727b526"
+      }
+    ]
+  },
+  {
+    "source": "images/gallery-village-1.jpg",
+    "important": true,
+    "originalBytes": 370157,
+    "variants": [
+      {
+        "width": 852,
+        "height": 1280,
+        "src": "images/optimized/gallery-village-1-cb9e5b9f07-852.webp",
+        "encoding": "q80",
+        "bytes": 206984,
+        "sha256": "2246ce6cec4b0fe9d5025b09c8c7b7588cf511bd55b88319f937bc6dd721bace"
+      }
+    ]
+  },
+  {
+    "source": "images/home-highlights-ethno-watermark.png",
+    "important": true,
+    "originalBytes": 1776815,
+    "variants": [
+      {
+        "width": 1440,
+        "height": 960,
+        "src": "images/optimized/home-highlights-ethno-watermark-2f15cb5006-1440.webp",
+        "encoding": "lossless",
+        "bytes": 755648,
+        "sha256": "ef63947af76ba6b4473867e3fedd1e16bc8a520fcf079f00a4bc71bed9d1522a"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-1-interior-1.png",
+    "important": false,
+    "originalBytes": 2954423,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-160.webp",
+        "encoding": "q80",
+        "bytes": 11758,
+        "sha256": "35d2760072ee746c26dd8b5038c3320f19e971b795683e177021b25eb5661167"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-320.webp",
+        "encoding": "q80",
+        "bytes": 36780,
+        "sha256": "46be5773538289e95ea7082e9676e1bfe04d0be1d492fbd557f81824dfe2e280"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-480.webp",
+        "encoding": "q80",
+        "bytes": 70744,
+        "sha256": "be23735d5503b9af750f7c57ded5da1253e0938cda2da1e75d98d64a80be3fc2"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-640.webp",
+        "encoding": "q80",
+        "bytes": 118028,
+        "sha256": "516901cf3973b096cd2b83051e1038fe18677c053edb8055517936a449bf7812"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-768.webp",
+        "encoding": "q80",
+        "bytes": 160658,
+        "sha256": "42b412eff9792060ebe099ed050ec9e1cdb0e0a3590af482471531e4c47bf39e"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-960.webp",
+        "encoding": "q80",
+        "bytes": 232220,
+        "sha256": "38a600d5af3f2669f3074914a0bcdcbb5f66d12c270a82c517c32b1971f6685b"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/magaza-1-interior-1-8e5bbb696f-1086.webp",
+        "encoding": "q80",
+        "bytes": 284784,
+        "sha256": "ad426b7786349f047f51ae123fdaaa892dd27d92ede2b7da908214fcc43834b1"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-1-interior-2.png",
+    "important": false,
+    "originalBytes": 2826688,
+    "variants": [
+      {
+        "width": 160,
+        "height": 120,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-160.webp",
+        "encoding": "q80",
+        "bytes": 5786,
+        "sha256": "49cc00f1fcb363709cb1eda28682977a9e34a884fe40569bf1fa79fe45adb9df"
+      },
+      {
+        "width": 320,
+        "height": 240,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-320.webp",
+        "encoding": "q80",
+        "bytes": 17380,
+        "sha256": "a8f989dce56c29e5b76fe5eb794d7367e3434dda1af95e8c88e77dc4abda17d4"
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-480.webp",
+        "encoding": "q80",
+        "bytes": 34834,
+        "sha256": "2c7a11d9e6c7674918d02be65642354f16076af5cce85c0cfc2cd1a2163aaacf"
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-640.webp",
+        "encoding": "q80",
+        "bytes": 57166,
+        "sha256": "e3e56460fe202f84fbd4faa4874c729ab99ee3c4c41ad98eb7e61e194e40a7a7"
+      },
+      {
+        "width": 768,
+        "height": 576,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-768.webp",
+        "encoding": "q80",
+        "bytes": 78554,
+        "sha256": "110aedc25dfe901df1accfa0bdd9e1f676cfa778ecbf4351c41e2086f3eb551f"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-960.webp",
+        "encoding": "q80",
+        "bytes": 116190,
+        "sha256": "3f1098cf10af4bba3d580605605bc641ee5b55f83a3fd08ead8deae1fb2bbca7"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-1280.webp",
+        "encoding": "q80",
+        "bytes": 187046,
+        "sha256": "1e73b7329a15ecf8163dbbcd0797bac7345ef5a9557101cc61ce0de272b8592c"
+      },
+      {
+        "width": 1440,
+        "height": 1080,
+        "src": "images/optimized/magaza-1-interior-2-02f809fb00-1440.webp",
+        "encoding": "q80",
+        "bytes": 223848,
+        "sha256": "595ba67b3639eaf78d46086af02966e0a73a74b99cd88018d26b731e1e586a62"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-1-interior-3.png",
+    "important": false,
+    "originalBytes": 3099337,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-160.webp",
+        "encoding": "q80",
+        "bytes": 10754,
+        "sha256": "cac76fc687d83d794edfb5a91f0137d6418b569ce9344efbd5cb67381b19f762"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-320.webp",
+        "encoding": "q80",
+        "bytes": 36476,
+        "sha256": "55973f973458ec5bfa91def7ab01ee56a2abc3cd1b378a4c4fa26f2acefa7f6b"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-480.webp",
+        "encoding": "q80",
+        "bytes": 73378,
+        "sha256": "752a7603992011f64c8a1f93bb174735d4e53b9de21343b1b7ece957dca52c2f"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-640.webp",
+        "encoding": "q80",
+        "bytes": 123622,
+        "sha256": "b587315242241ef6bd709f3ffc2a96fa7a41523a6785e412d415fdbe7b18d83d"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-768.webp",
+        "encoding": "q80",
+        "bytes": 167306,
+        "sha256": "dc85cf73ccf431d7469fd3c36328383f7ce08679b19c2d8256aa6e2693324610"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-960.webp",
+        "encoding": "q80",
+        "bytes": 240050,
+        "sha256": "0b0646380e8c5ac96016c2da2065a7f8eecd7d1659d19d28d1ee2460bf4db181"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/magaza-1-interior-3-ab9a727c4f-1086.webp",
+        "encoding": "q80",
+        "bytes": 288656,
+        "sha256": "0c20758416d3ac517b101db1715612153ab386c79fd5a2f46831036285efb275"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-1.png",
+    "important": true,
+    "originalBytes": 3304781,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-1-735ab5d3ed-160.webp",
+        "encoding": "q80",
+        "bytes": 12032,
+        "sha256": "62d1b11a0268970d9c0a153db92feac4150ef6eb539873b5b23b1a1adc9b4037"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-1-735ab5d3ed-320.webp",
+        "encoding": "q80",
+        "bytes": 41804,
+        "sha256": "6d4bc9c93f8af4bb88daa2c03e6d8d0e162983ec744663f87344ac2ae979a28f"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-1-735ab5d3ed-480.webp",
+        "encoding": "q80",
+        "bytes": 86996,
+        "sha256": "6b853c6e74d6e571f95d708963e311d5f133b04a32c38267780e049fd49e2659"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-1-735ab5d3ed-640.webp",
+        "encoding": "q80",
+        "bytes": 149014,
+        "sha256": "17dabe10c9ad3766747f0aae10788c1d5b78b7e2a99a972041b18f95ad6a8417"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-1-735ab5d3ed-768.webp",
+        "encoding": "q80",
+        "bytes": 206376,
+        "sha256": "f954481c0bf9864a0944ec78178478a648561f59790d72df2f6ef1134997c257"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-1-735ab5d3ed-960.webp",
+        "encoding": "q80",
+        "bytes": 294998,
+        "sha256": "1edaf9a88426445f49dd0d6ebdc321d015100552321ac40b97848e65dce93ba4"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/magaza-1-735ab5d3ed-1086.webp",
+        "encoding": "q80",
+        "bytes": 362544,
+        "sha256": "0d4aacc716322138e2f22a4d0b7d89406f0cdbac2ed6a36e6b2b398e4aa880ea"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-2-interior-1.jpg",
+    "important": false,
+    "originalBytes": 530503,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-160.webp",
+        "encoding": "q80",
+        "bytes": 5994,
+        "sha256": "a357e4c0f98482ce9a6cecbcd4c23d2a4443876816bf8690dc6329a55ea3e9f4"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-320.webp",
+        "encoding": "q80",
+        "bytes": 16460,
+        "sha256": "a5c775e479e87d600b0aa09d33b021ca4a10c485b2956782f3ce069ca9bc8ddd"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-480.webp",
+        "encoding": "q80",
+        "bytes": 27970,
+        "sha256": "76a43af009553d51203c84303a0e91268af16409f9eb4a7e0c5374e0dc960da6"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-640.webp",
+        "encoding": "q80",
+        "bytes": 42962,
+        "sha256": "62507e7f6c79a6b59aab7816a9628999cbf315755b39e1e66fda3a3280c1b7ea"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-768.webp",
+        "encoding": "q80",
+        "bytes": 56234,
+        "sha256": "71cbb29bd1e09d9c5ff47d17b6716ba19109a9e5e15ff45cebb70b3473f8f48f"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-960.webp",
+        "encoding": "q80",
+        "bytes": 74770,
+        "sha256": "c6c33cbdeca33bedef41a92f6bf4d2f8eac21def85bbe72d21115643945c7f54"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-1280.webp",
+        "encoding": "q80",
+        "bytes": 108840,
+        "sha256": "65bcfdef5f4440fc34715d5adeacad11906c169a01e09226c6619eaf6d7ff581"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/magaza-2-interior-1-f78857f356-1440.webp",
+        "encoding": "q80",
+        "bytes": 127868,
+        "sha256": "4233cadfb53a36a945a51a497bf479aac5bc5dac80581f7cfdd854d6497054c8"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-2-interior-2.jpg",
+    "important": false,
+    "originalBytes": 793130,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-160.webp",
+        "encoding": "q80",
+        "bytes": 5986,
+        "sha256": "d639f7ad2dabba04102dd169a8c55e20708da63355f60b853a259fda3ebc625d"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-320.webp",
+        "encoding": "q80",
+        "bytes": 19132,
+        "sha256": "e224bf0fe5d0df2356b94c5bc50282410a9354023c34529115613632d58e74d2"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-480.webp",
+        "encoding": "q80",
+        "bytes": 39580,
+        "sha256": "e66f8e5a6818504bec14a1e03a57db524994e4c9a8bddf7d34b904595bcddc38"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-640.webp",
+        "encoding": "q80",
+        "bytes": 70556,
+        "sha256": "3b863744c8e35ed8e4ff80027745fcc2f8242da77da7f357d298017dc78eacc9"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-768.webp",
+        "encoding": "q80",
+        "bytes": 101906,
+        "sha256": "b843bb5e64999a7bf1e7468a7d6a9e29452c3b4e837faf70052399f1cc94b267"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-960.webp",
+        "encoding": "q80",
+        "bytes": 145058,
+        "sha256": "8d8ec35641c6516745796704f78cdecf9d9f729b7fb0fbc710e0ee47e588ab71"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-1280.webp",
+        "encoding": "q80",
+        "bytes": 225024,
+        "sha256": "d9a4e2c7fc58f85a79b719e69cd87f72531a24d22ab67a877b0bd4b6f866e85f"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/magaza-2-interior-2-f09be98146-1440.webp",
+        "encoding": "q80",
+        "bytes": 269530,
+        "sha256": "963794f41756f33cd010464981cebdef04efce5ec793667c154342c41b783d76"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-2-interior-3.jpg",
+    "important": false,
+    "originalBytes": 838394,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-160.webp",
+        "encoding": "q80",
+        "bytes": 7908,
+        "sha256": "5212b067ef8fa12bc438feed576f5900cef80d46da9d3ef2880c1dba4dcaa045"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-320.webp",
+        "encoding": "q80",
+        "bytes": 26724,
+        "sha256": "3f85b46f20b693c96383834828287d1356d013a9a9465673c9a0bd65b9ffe371"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-480.webp",
+        "encoding": "q80",
+        "bytes": 53180,
+        "sha256": "3e019f92d9e7b24ee0b22431255b6d5f806710e1f7e0319cf7425082e9a7f898"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-640.webp",
+        "encoding": "q80",
+        "bytes": 86756,
+        "sha256": "eedd5fa86fa92859639cc5c54d72609f0f487e4377178581ec9a150d053d1ff6"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-768.webp",
+        "encoding": "q80",
+        "bytes": 118782,
+        "sha256": "7741bb4546243dec101b9c556624707053b7796ebb86b35e01a027dad608be83"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-960.webp",
+        "encoding": "q80",
+        "bytes": 158204,
+        "sha256": "7034d5a02c9259ff2ce0e0479a6d6f88649b5e191794287cde2de8e7918fd5d3"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-1280.webp",
+        "encoding": "q80",
+        "bytes": 232964,
+        "sha256": "fceab1168cf5e11ec8a336ef77f379df615a28534d15df45b968f46684a1e21e"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/magaza-2-interior-3-f9fc4ab65c-1440.webp",
+        "encoding": "q80",
+        "bytes": 275064,
+        "sha256": "307ac61b15cf43cb5ae641ea8bca7b228fb55ea0ed8cb96a848d63ad4b0e637a"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-2-interior-4.jpg",
+    "important": false,
+    "originalBytes": 825099,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-160.webp",
+        "encoding": "q80",
+        "bytes": 7298,
+        "sha256": "f7f8e8844b7ddc3c3ab9e80162eab2db13b4ac4a0885a135af5c574ee76986dd"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-320.webp",
+        "encoding": "q80",
+        "bytes": 22592,
+        "sha256": "b8f9368afbc3fd63510b64a9ad85a27a5760227a0df692850e765ee798b9872c"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-480.webp",
+        "encoding": "q80",
+        "bytes": 45078,
+        "sha256": "e48e0d4701a16be5deabb205be927873581c354b9752469a52f1c6b285a5b39b"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-640.webp",
+        "encoding": "q80",
+        "bytes": 78998,
+        "sha256": "b59a7e9901e0c9e6a3d837564af63f7969e1e87527c211183d147fb50823ec66"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-768.webp",
+        "encoding": "q80",
+        "bytes": 113700,
+        "sha256": "8c9e2c9cebe486f13066607fa5258e0538204248eddf8dd8871bb9f805daf233"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-960.webp",
+        "encoding": "q80",
+        "bytes": 159420,
+        "sha256": "1b83c84cdf042750bf93695e81639a0b7aee43e37bfd6c409b3dd82d99b4e3bb"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-1280.webp",
+        "encoding": "q80",
+        "bytes": 238776,
+        "sha256": "64c8e0a9bc1b6b167e547c307e2e5760e74d3cb5b2a7b187c28403682bff5461"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/magaza-2-interior-4-42c21bc121-1440.webp",
+        "encoding": "q80",
+        "bytes": 285158,
+        "sha256": "b0a4acf1ba52ae2ce659b1982ef45ce949ab61394f0381299eb5b788c232e369"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-2.png",
+    "important": true,
+    "originalBytes": 3682709,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/magaza-2-97965640b7-160.webp",
+        "encoding": "q80",
+        "bytes": 19090,
+        "sha256": "f75ee5c3c48afbfa96fad210c20e7497efbabaa66dc8c08bb3f1a4dc3b83f6fa"
+      },
+      {
+        "width": 320,
+        "height": 480,
+        "src": "images/optimized/magaza-2-97965640b7-320.webp",
+        "encoding": "q80",
+        "bytes": 73554,
+        "sha256": "c2d5d2871ee393790721cae3756c68e2f20f40e210b61a1da8726e65f3691522"
+      },
+      {
+        "width": 480,
+        "height": 720,
+        "src": "images/optimized/magaza-2-97965640b7-480.webp",
+        "encoding": "q80",
+        "bytes": 152268,
+        "sha256": "a84d80915e264fbade8c0dabfe21950a1dec2b3d5c30457b79dd963c9ddbfab8"
+      },
+      {
+        "width": 640,
+        "height": 960,
+        "src": "images/optimized/magaza-2-97965640b7-640.webp",
+        "encoding": "q80",
+        "bytes": 239618,
+        "sha256": "90cdc2358c9f86d9a0889630cf0581e9f2502e981121ce6ff32ccdbc3a3598b8"
+      },
+      {
+        "width": 768,
+        "height": 1152,
+        "src": "images/optimized/magaza-2-97965640b7-768.webp",
+        "encoding": "q80",
+        "bytes": 315326,
+        "sha256": "360d7ec2bd4399fd8a7d341fde98d3bb1d43cf4a7346b56d192fda3bc16f0a40"
+      },
+      {
+        "width": 960,
+        "height": 1440,
+        "src": "images/optimized/magaza-2-97965640b7-960.webp",
+        "encoding": "q80",
+        "bytes": 422974,
+        "sha256": "4a47dffee2b4cd855d6245fbda07c2ab29447a80b5eaa49ae6da4115c60ea396"
+      },
+      {
+        "width": 1024,
+        "height": 1536,
+        "src": "images/optimized/magaza-2-97965640b7-1024.webp",
+        "encoding": "q80",
+        "bytes": 467714,
+        "sha256": "e341a4114ea1a7682a1f75a6be1ad493b5fb0f534e59ab649682b0cf68b861ac"
+      }
+    ]
+  },
+  {
+    "source": "images/magaza-3.png",
+    "important": true,
+    "originalBytes": 3726362,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-160.webp",
+        "encoding": "q80",
+        "bytes": 13096,
+        "sha256": "b1ccd914b8fe287a8dbd2626f60cdba2b4962aaf50bea6701fc0eeaa6b421004"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-320.webp",
+        "encoding": "q80",
+        "bytes": 50106,
+        "sha256": "51d93d668c0868f192a4fc7a7c9c512f6a651bf19d8df08c92e543b331a413e8"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-480.webp",
+        "encoding": "q80",
+        "bytes": 110832,
+        "sha256": "b9e18832780f12248a68a8d659b0606f64085fd50deee366ae82e4767fee7071"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-640.webp",
+        "encoding": "q80",
+        "bytes": 191798,
+        "sha256": "cf600bd1c38ad6362779ea714ba64f5e78c8575c486b984cc748784bffb02eb5"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-768.webp",
+        "encoding": "q80",
+        "bytes": 267562,
+        "sha256": "0e0a716d4fa0e97d3791aff523100b0d3baaf2c4faed79cedd3c0bebd14779fb"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-960.webp",
+        "encoding": "q80",
+        "bytes": 393590,
+        "sha256": "7977d17a8593edf26b3c61d2a085a290e2ee2a30e64c15aa655424e8ab17278b"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/magaza-3-1a5a3cc35d-1086.webp",
+        "encoding": "q80",
+        "bytes": 484632,
+        "sha256": "91478d2522a9cad01ca98196603e56729dee074a66ba68fecfddb567ec3bafd5"
+      }
+    ]
+  },
+  {
+    "source": "images/playground-1.jpg",
+    "important": false,
+    "originalBytes": 308761,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/playground-1-78f13e3fe5-160.webp",
+        "encoding": "q80",
+        "bytes": 13276,
+        "sha256": "d7d0e2ffda02e82bacec25623afa6167eb20b18de1b6fca5e6093659aa0a86c3"
+      },
+      {
+        "width": 320,
+        "height": 481,
+        "src": "images/optimized/playground-1-78f13e3fe5-320.webp",
+        "encoding": "q80",
+        "bytes": 45114,
+        "sha256": "f82b9d72b886a976e5930cb69830394335b18c0e77bd21c334c22b0f8442b7aa"
+      },
+      {
+        "width": 480,
+        "height": 721,
+        "src": "images/optimized/playground-1-78f13e3fe5-480.webp",
+        "encoding": "q80",
+        "bytes": 80470,
+        "sha256": "97e30cb120ba124b57317e78f08ec4735a39e53ab7821851447040a04a684d7c"
+      },
+      {
+        "width": 640,
+        "height": 962,
+        "src": "images/optimized/playground-1-78f13e3fe5-640.webp",
+        "encoding": "q80",
+        "bytes": 114750,
+        "sha256": "c25a2493c77310055b84f148c30db17b74709ff99994192ba51c1c896d738f2a"
+      },
+      {
+        "width": 768,
+        "height": 1154,
+        "src": "images/optimized/playground-1-78f13e3fe5-768.webp",
+        "encoding": "q80",
+        "bytes": 143220,
+        "sha256": "9249b843de16562bcc4a22c649af5326d11124df8625287db714b2186df9871e"
+      },
+      {
+        "width": 852,
+        "height": 1280,
+        "src": "images/optimized/playground-1-78f13e3fe5-852.webp",
+        "encoding": "q80",
+        "bytes": 159496,
+        "sha256": "708437b7dba83865762285f588c4cd6adb724c26506cb5542c1c662d6bbe0f29"
+      }
+    ]
+  },
+  {
+    "source": "images/playground-2.jpg",
+    "important": false,
+    "originalBytes": 301363,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/playground-2-8032b386f9-160.webp",
+        "encoding": "q80",
+        "bytes": 12746,
+        "sha256": "f52e90f257ea5c8cd209c9f09136f12b2579158e966d92d4fb6d2941f00c3283"
+      },
+      {
+        "width": 320,
+        "height": 481,
+        "src": "images/optimized/playground-2-8032b386f9-320.webp",
+        "encoding": "q80",
+        "bytes": 41192,
+        "sha256": "7e13be627b08da90e076e83d237623166f8315c4c12994b56345a839b7206fd9"
+      },
+      {
+        "width": 480,
+        "height": 721,
+        "src": "images/optimized/playground-2-8032b386f9-480.webp",
+        "encoding": "q80",
+        "bytes": 74430,
+        "sha256": "e05e400ca84798f1ab67aa23fe07db72ff4047d199a71940d92ba39610abf4dd"
+      },
+      {
+        "width": 640,
+        "height": 962,
+        "src": "images/optimized/playground-2-8032b386f9-640.webp",
+        "encoding": "q80",
+        "bytes": 108094,
+        "sha256": "2bc116c634a367c099b4fc297f03e17f479f5119e2e7d8eacef0099986f153ae"
+      },
+      {
+        "width": 768,
+        "height": 1154,
+        "src": "images/optimized/playground-2-8032b386f9-768.webp",
+        "encoding": "q80",
+        "bytes": 134990,
+        "sha256": "bdb2c0e0a7fa1360d5e6b1252d7f2354539cdaa4078acb0c518f6b85c2ad8e19"
+      },
+      {
+        "width": 852,
+        "height": 1280,
+        "src": "images/optimized/playground-2-8032b386f9-852.webp",
+        "encoding": "q80",
+        "bytes": 152768,
+        "sha256": "7f5877e94b9a913e6936b9dc9de13e86ce07644d92a22e2a4276eca0fcc1b5ba"
+      }
+    ]
+  },
+  {
+    "source": "images/playground-3.jpg",
+    "important": false,
+    "originalBytes": 306289,
+    "variants": [
+      {
+        "width": 160,
+        "height": 107,
+        "src": "images/optimized/playground-3-c8ec0bc789-160.webp",
+        "encoding": "q80",
+        "bytes": 5384,
+        "sha256": "f8c083feffb1af1b3181b10f39a54f0f39f8d2b842fe076b65675b2557b0d300"
+      },
+      {
+        "width": 320,
+        "height": 213,
+        "src": "images/optimized/playground-3-c8ec0bc789-320.webp",
+        "encoding": "q80",
+        "bytes": 18224,
+        "sha256": "06666f975b5c057d03e257bede37a00bfdd3c490e51d1a066f48b82f6cb7414b"
+      },
+      {
+        "width": 480,
+        "height": 320,
+        "src": "images/optimized/playground-3-c8ec0bc789-480.webp",
+        "encoding": "q80",
+        "bytes": 37544,
+        "sha256": "731586eeb2299a50ae001958796d5d2292a4370ebae1c6310427eda8a1965540"
+      },
+      {
+        "width": 640,
+        "height": 427,
+        "src": "images/optimized/playground-3-c8ec0bc789-640.webp",
+        "encoding": "q80",
+        "bytes": 61624,
+        "sha256": "fd9e19cb2db118ec40ef5ad7e8c3ce506e35f7c7b28c5ed33690dac5255d88d0"
+      },
+      {
+        "width": 768,
+        "height": 512,
+        "src": "images/optimized/playground-3-c8ec0bc789-768.webp",
+        "encoding": "q80",
+        "bytes": 80974,
+        "sha256": "fff73f368cb337a67a940a4f0be310f39ca0af93e0efabee7bf0cd14145ec0e2"
+      },
+      {
+        "width": 960,
+        "height": 640,
+        "src": "images/optimized/playground-3-c8ec0bc789-960.webp",
+        "encoding": "q80",
+        "bytes": 111318,
+        "sha256": "3aa783e86b29bb937d16eac165c65bd565b84f430a4a4652fa98d86a1cc4408f"
+      },
+      {
+        "width": 1279,
+        "height": 853,
+        "src": "images/optimized/playground-3-c8ec0bc789-1279.webp",
+        "encoding": "q80",
+        "bytes": 162694,
+        "sha256": "fcfeb5c78daa76d1d8e2393278c1380da89827133d7e03c41f348e0d4d64e35f"
+      }
+    ]
+  },
+  {
+    "source": "images/playground-bottom-illustration.png",
+    "important": true,
+    "originalBytes": 1550566,
+    "variants": [
+      {
+        "width": 1440,
+        "height": 480,
+        "src": "images/optimized/playground-bottom-illustration-4b729c617c-1440.webp",
+        "encoding": "lossless",
+        "bytes": 469778,
+        "sha256": "ab2ae3e61324c5afeda57212d127f2ba717a2b8b745c5cfa35ac8a8ac45a5775"
+      }
+    ]
+  },
+  {
+    "source": "images/playground-chair-drawing.jpg",
+    "important": false,
+    "originalBytes": 821330,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-160.webp",
+        "encoding": "q80",
+        "bytes": 8002,
+        "sha256": "d5365efa4f95080d4a18399040bde49ed2b1bdba942966ba1215b01a44bf3b2e"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-320.webp",
+        "encoding": "q80",
+        "bytes": 26622,
+        "sha256": "94aec3da7d8592e781dbacad37f1eab57882c5eadd4ba658f7b80c0b1d3ff643"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-480.webp",
+        "encoding": "q80",
+        "bytes": 51226,
+        "sha256": "2b98ff5b0afe408138644710a796434072bca29c78b223dfe45845900d43a2aa"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-640.webp",
+        "encoding": "q80",
+        "bytes": 82738,
+        "sha256": "dbd325d653b492e7c7a8c52844aff876cc5558068718e0b76742cd10e63b0052"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-768.webp",
+        "encoding": "q80",
+        "bytes": 110192,
+        "sha256": "16657c03920c421ee4cb8973524c1ed14b3b9879171c0076ae42ecfcaab20019"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-960.webp",
+        "encoding": "q80",
+        "bytes": 153074,
+        "sha256": "b42415367c051a9aa710578e19c8f29bb5643d2950247cb983a4aa4f532f99aa"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-1280.webp",
+        "encoding": "q80",
+        "bytes": 241900,
+        "sha256": "d2ecf15e2bed8b2e1b29fe22553672cc7177eb83e18c58423d8427621c2c3e22"
+      },
+      {
+        "width": 1440,
+        "height": 1920,
+        "src": "images/optimized/playground-chair-drawing-a2c8780b77-1440.webp",
+        "encoding": "q80",
+        "bytes": 285240,
+        "sha256": "60c4d078903d08f8607711af4f8baa1fd1472478282ced671f0b6098384823dc"
+      }
+    ]
+  },
+  {
+    "source": "images/restaurant-highlight-card.png",
+    "important": false,
+    "originalBytes": 2499440,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-160.webp",
+        "encoding": "q80",
+        "bytes": 12004,
+        "sha256": "814fd5b33a3bd77f6728232a9538a2888cc4c06b6bee9b1c4fafd3c75e942f8c"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-320.webp",
+        "encoding": "q80",
+        "bytes": 32982,
+        "sha256": "066952b3971b4f50f47ddb4763ed2749f1ed7ca9d8b2200c3ba5243638e03c41"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-480.webp",
+        "encoding": "q80",
+        "bytes": 59274,
+        "sha256": "3eb50047cd721128fcdee5dc75dc271b1ffa14cff9d988c8f5a208a91f2bec4f"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-640.webp",
+        "encoding": "q80",
+        "bytes": 88764,
+        "sha256": "8ae6e40f1390ad8c2dd9f80fb66242796b35412a0a2a7d31bd991aaa8ed86ebd"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-768.webp",
+        "encoding": "q80",
+        "bytes": 112924,
+        "sha256": "ba664ceab49b0c142e79117444c736f1b25e19893d3ac4d76c71907c3eae4794"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-960.webp",
+        "encoding": "q80",
+        "bytes": 151856,
+        "sha256": "532adf6391ccf051ccdbe20fee74ca3e911cbeffb00db5d8e43077fae30d5d86"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/restaurant-highlight-card-21d2c6c81a-1086.webp",
+        "encoding": "q80",
+        "bytes": 176574,
+        "sha256": "74a844b136cb1cb363c87216e321b1392e997895655b037562a899e4d3f69f21"
+      }
+    ]
+  },
+  {
+    "source": "images/restaurant-homestead-watermark.png",
+    "important": true,
+    "originalBytes": 3687447,
+    "variants": [
+      {
+        "width": 1440,
+        "height": 720,
+        "src": "images/optimized/restaurant-homestead-watermark-a2748e48ee-1440.webp",
+        "encoding": "lossless",
+        "bytes": 1648210,
+        "sha256": "0a12fd2a2f32a0e299d5945d020d7149d2f61605263aac495851d4f83a138f71"
+      }
+    ]
+  },
+  {
+    "source": "images/retouched/celebration-gallery-1-contrast-v3.png",
+    "important": true,
+    "originalBytes": 2980187,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-160.webp",
+        "encoding": "q80",
+        "bytes": 13130,
+        "sha256": "1ac33c19e21f195398ce13e16eb0573a24b5e014e26a9c38b1557f5e68dc1723"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-320.webp",
+        "encoding": "q80",
+        "bytes": 39606,
+        "sha256": "42b714dee16e2d1c9eda7143dbd9bb5f60878e2109a88a50c509d171928fed98"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-480.webp",
+        "encoding": "q80",
+        "bytes": 78034,
+        "sha256": "bff9c082ddd1ac13e3f13677ae509729d3ed0a48648c40375078fc33c056cade"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-640.webp",
+        "encoding": "q80",
+        "bytes": 130952,
+        "sha256": "2c716ce5ce772171eae8685dac4cce101ff90f12834855be952909535f8d8049"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-768.webp",
+        "encoding": "q80",
+        "bytes": 177260,
+        "sha256": "baecebccaf14b704d3e31baa04ea3eee9584203a237b807b8e03931b1ac44822"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-960.webp",
+        "encoding": "q80",
+        "bytes": 253376,
+        "sha256": "d6e2819538058f42c26e893a554d10291cffa0d83da040133c9da1ee9fb6455f"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-1086.webp",
+        "encoding": "q80",
+        "bytes": 300158,
+        "sha256": "6c383b31ec431dffeca1c7d0ce3f3ca7f4a295e48b0c0b5ca1c5d91ddaf1d212"
+      }
+    ]
+  },
+  {
+    "source": "images/retouched/stay-gallery-courtyard-sign-natural-v1.png",
+    "important": false,
+    "originalBytes": 3838411,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-160.webp",
+        "encoding": "q80",
+        "bytes": 12954,
+        "sha256": "75052c89c0c62d3b01bed801bca1ac793048ab97493cf6049245aab845e1597c"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-320.webp",
+        "encoding": "q80",
+        "bytes": 50836,
+        "sha256": "28df17aa5ef37bce36df4ace3b3682e9ce6d03eac6a271e7a348bd185c49d229"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-480.webp",
+        "encoding": "q80",
+        "bytes": 112804,
+        "sha256": "cf483973591da8b2b0ddd284e699b3f01a7bd5097d62603da29e1b172f503037"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-640.webp",
+        "encoding": "q80",
+        "bytes": 194160,
+        "sha256": "b4db192f0df432ddb1361ad3831606abcac0d2c59b6809b5ec8994480863bba8"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-768.webp",
+        "encoding": "q80",
+        "bytes": 269466,
+        "sha256": "502ebc23c2bc53f3ac37540198d2a37aa186e0ab59a8a4aeb202bd79f39532aa"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-960.webp",
+        "encoding": "q80",
+        "bytes": 395006,
+        "sha256": "7e547160ff4dea46005abf50642afebefc6b4ca3500a3f69014af052c558dc06"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/stay-gallery-courtyard-sign-natural-v1-cf6e1c65f1-1086.webp",
+        "encoding": "q80",
+        "bytes": 477058,
+        "sha256": "22c21f03595224af64f3978ae91ceaba0a563604a8e58085aa223dd9a516d063"
+      }
+    ]
+  },
+  {
+    "source": "images/stay-gallery-garden-retreat.png",
+    "important": true,
+    "originalBytes": 4106413,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-160.webp",
+        "encoding": "q80",
+        "bytes": 12990,
+        "sha256": "e8e644c2b2d8d36e2680d2ff79274f508f2da4588f2fb8184e59f14fc45d561a"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-320.webp",
+        "encoding": "q80",
+        "bytes": 52286,
+        "sha256": "e13064dd759b64eebf1845e103d86571d3bb1d77ca6bc70b4ff219a995eb8178"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-480.webp",
+        "encoding": "q80",
+        "bytes": 115818,
+        "sha256": "c8a62d5888216a19fd14caf85a9657ef6bb8e6eee31f5cc6d9e94f80b2ff846f"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-640.webp",
+        "encoding": "q80",
+        "bytes": 206018,
+        "sha256": "bb751526345995b09b019c317daad234258d3ef4134d5d6325eca0af89d47875"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-768.webp",
+        "encoding": "q80",
+        "bytes": 291552,
+        "sha256": "0ef145e92dcc1d7d04bd1fe6b0e7d6363d1c0b569d364182e41035afa091485d"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-960.webp",
+        "encoding": "q80",
+        "bytes": 426640,
+        "sha256": "9b54b70a16a3836e4f3f42afea0a4723bb9b66d80d4a6863dfa29e1f2076ba8d"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/stay-gallery-garden-retreat-576359d2a0-1086.webp",
+        "encoding": "q80",
+        "bytes": 529826,
+        "sha256": "0f0c0e609ebcbc5bae01073f92b2b04603308714304516e27a681fe909108ff1"
+      }
+    ]
+  },
+  {
+    "source": "images/stay-gallery-yard-tools.png",
+    "important": false,
+    "originalBytes": 3997741,
+    "variants": [
+      {
+        "width": 160,
+        "height": 213,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-160.webp",
+        "encoding": "q80",
+        "bytes": 11626,
+        "sha256": "044b26330dcd2963dfe2c3db084aea03f53e3844613589fab2d0cca5b54c0809"
+      },
+      {
+        "width": 320,
+        "height": 427,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-320.webp",
+        "encoding": "q80",
+        "bytes": 49044,
+        "sha256": "cef8010a17bc0caf3e61b2b17f7ab21c4aecae748836ffc8c3797c649b16c600"
+      },
+      {
+        "width": 480,
+        "height": 640,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-480.webp",
+        "encoding": "q80",
+        "bytes": 113284,
+        "sha256": "986b4c3004847a48eebf5f776d048e2f92269e4b1f7a654dda58399a3ee899ea"
+      },
+      {
+        "width": 640,
+        "height": 853,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-640.webp",
+        "encoding": "q80",
+        "bytes": 204922,
+        "sha256": "63af39146f88ee60e1609f52a2ca08941c75da9ae495e6ad27f7b2f8b60c2347"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-768.webp",
+        "encoding": "q80",
+        "bytes": 289324,
+        "sha256": "99d268317430ca3066c50c171d98284cb7ccdf3afce5c52324ceeb80546fcbea"
+      },
+      {
+        "width": 960,
+        "height": 1280,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-960.webp",
+        "encoding": "q80",
+        "bytes": 419912,
+        "sha256": "b6c57a883aaf39175d12fe8ca3c17737ec2170ba1f3d870cf068c9dd93ede763"
+      },
+      {
+        "width": 1086,
+        "height": 1448,
+        "src": "images/optimized/stay-gallery-yard-tools-78a46521ad-1086.webp",
+        "encoding": "q80",
+        "bytes": 517036,
+        "sha256": "b8101e9411d09689f359f7fad6ace531e97cabf9898f48b4b51949f9c0ccf96b"
+      }
+    ]
+  },
+  {
+    "source": "images/stay-hero-blue-cottage.png",
+    "important": true,
+    "originalBytes": 3682709,
+    "variants": [
+      {
+        "width": 160,
+        "height": 240,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-160.webp",
+        "encoding": "q80",
+        "bytes": 19090,
+        "sha256": "f75ee5c3c48afbfa96fad210c20e7497efbabaa66dc8c08bb3f1a4dc3b83f6fa"
+      },
+      {
+        "width": 320,
+        "height": 480,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-320.webp",
+        "encoding": "q80",
+        "bytes": 73554,
+        "sha256": "c2d5d2871ee393790721cae3756c68e2f20f40e210b61a1da8726e65f3691522"
+      },
+      {
+        "width": 480,
+        "height": 720,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-480.webp",
+        "encoding": "q80",
+        "bytes": 152268,
+        "sha256": "a84d80915e264fbade8c0dabfe21950a1dec2b3d5c30457b79dd963c9ddbfab8"
+      },
+      {
+        "width": 640,
+        "height": 960,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-640.webp",
+        "encoding": "q80",
+        "bytes": 239618,
+        "sha256": "90cdc2358c9f86d9a0889630cf0581e9f2502e981121ce6ff32ccdbc3a3598b8"
+      },
+      {
+        "width": 768,
+        "height": 1152,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-768.webp",
+        "encoding": "q80",
+        "bytes": 315326,
+        "sha256": "360d7ec2bd4399fd8a7d341fde98d3bb1d43cf4a7346b56d192fda3bc16f0a40"
+      },
+      {
+        "width": 960,
+        "height": 1440,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-960.webp",
+        "encoding": "q80",
+        "bytes": 422974,
+        "sha256": "4a47dffee2b4cd855d6245fbda07c2ab29447a80b5eaa49ae6da4115c60ea396"
+      },
+      {
+        "width": 1024,
+        "height": 1536,
+        "src": "images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+        "encoding": "q80",
+        "bytes": 467714,
+        "sha256": "e341a4114ea1a7682a1f75a6be1ad493b5fb0f534e59ab649682b0cf68b861ac"
+      }
+    ]
+  },
+  {
+    "source": "images/wednesday-poster-sharp-v2.webp",
+    "important": true,
+    "originalBytes": 1887320,
+    "variants": [
+      {
+        "width": 160,
+        "height": 227,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-160.webp",
+        "encoding": "lossless",
+        "bytes": 64346,
+        "sha256": "1248e0e4f48e3777951c249aa90f744c166b596c7ee2755881c6ea56ed635c3a"
+      },
+      {
+        "width": 320,
+        "height": 454,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-320.webp",
+        "encoding": "lossless",
+        "bytes": 217874,
+        "sha256": "3dd5b0db8de3227e3fe5405ba5074898aa09c70a661882990f7e13533b8a4578"
+      },
+      {
+        "width": 480,
+        "height": 682,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-480.webp",
+        "encoding": "lossless",
+        "bytes": 454734,
+        "sha256": "84669dacd8505393ae293931ca32d4970f8dd5983a74eb921bf597cc24169a14"
+      },
+      {
+        "width": 640,
+        "height": 909,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-640.webp",
+        "encoding": "lossless",
+        "bytes": 743436,
+        "sha256": "9966aa9efb9a9736addcc18aedb337f815ed5818099c0d16d8c4684330aaad68"
+      },
+      {
+        "width": 768,
+        "height": 1091,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-768.webp",
+        "encoding": "lossless",
+        "bytes": 1026722,
+        "sha256": "25978346a7b0af675f98b47896283cce927a6ba00df970907f6fce9b9c1b6954"
+      },
+      {
+        "width": 960,
+        "height": 1363,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-960.webp",
+        "encoding": "lossless",
+        "bytes": 1515910,
+        "sha256": "584020fab1ebe5e7d0ec01a30e5093c31760f9f3ca803b1d22d50103623de624"
+      },
+      {
+        "width": 1052,
+        "height": 1494,
+        "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-1052.webp",
+        "encoding": "lossless",
+        "bytes": 1887320,
+        "sha256": "5389386752e4f0a1eef1f7f71a286e028f0e70e82cca442c4827eed677bf2fe2"
+      }
+    ]
+  },
+  {
+    "source": "images/wednesday-poster.webp",
+    "important": false,
+    "originalBytes": 144508,
+    "variants": [
+      {
+        "width": 160,
+        "height": 227,
+        "src": "images/optimized/wednesday-poster-f4e4d391c9-160.webp",
+        "encoding": "lossless",
+        "bytes": 62122,
+        "sha256": "d8c979ccd8e4aded16659e4cf8bb1fd60f8426f3179ea605bd58355158dc0b35"
+      },
+      {
+        "width": 320,
+        "height": 454,
+        "src": "images/optimized/wednesday-poster-f4e4d391c9-320.webp",
+        "encoding": "lossless",
+        "bytes": 203526,
+        "sha256": "e0537a9734361f679f2077b7135db8ab93e05a3834b99ec1e03102a12a892526"
+      },
+      {
+        "width": 456,
+        "height": 647,
+        "src": "images/optimized/wednesday-poster-f4e4d391c9-456.webp",
+        "encoding": "lossless",
+        "bytes": 392752,
+        "sha256": "8fa133ab4f3be575e596b03b2e2b09c376b26c483531886be0ce33700c5f2577"
+      }
+    ]
+  }
+]

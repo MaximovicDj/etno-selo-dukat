@@ -1,7 +1,7 @@
 <script setup>
 import { computed, nextTick, ref } from 'vue';
 import { restaurantMenu } from '../restaurantMenu';
-import { venue } from '../content';
+import { venue, restaurantPage as page } from '../content';
 import IconSymbol from './IconSymbol.vue';
 
 const activeIndex = ref(0);
@@ -25,7 +25,7 @@ async function navigate(event, index) {
 <template>
   <div id="menu-prikaz" class="readable-menu">
     <div class="readable-menu__intro">
-      <h2>Наш јеловник</h2>
+      <h2>{{ page.menuTitle }}</h2>
       <p>Од првог залогаја до дугог ручка.</p>
     </div>
     <div class="readable-menu__tabs" role="tablist" aria-label="Изаберите јеловник">

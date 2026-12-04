@@ -1,6 +1,8 @@
 <script setup>
 import BrandMark from './components/BrandMark.vue';
 import SiteFooter from './components/SiteFooter.vue';
+import { navigation } from './content';
+const services = navigation.filter(item => ['restaurant', 'stay', 'celebrations'].includes(item.id));
 </script>
 
 <template>
@@ -11,7 +13,7 @@ import SiteFooter from './components/SiteFooter.vue';
         <a href="/" aria-label="Етно село Дукат — почетна страница"><BrandMark /></a>
       </div>
     </header>
-    <main id="main" class="wrap not-found-main">
+    <main id="main" class="wrap not-found-main" tabindex="-1">
       <div class="not-found-content">
         <p class="not-found-code" aria-hidden="true">404</p>
         <div class="not-found-ornament" aria-hidden="true">◇</div>
@@ -23,9 +25,7 @@ import SiteFooter from './components/SiteFooter.vue';
           <a class="button not-found-secondary" href="/kontakt/">Контакт и локација</a>
         </div>
         <nav class="not-found-nav" aria-label="Истражите Етно село Дукат">
-          <a href="/restoran/">Ресторан</a>
-          <a href="/smestaj/">Смештај</a>
-          <a href="/proslave/">Прославе</a>
+          <a v-for="item in services" :key="item.id" :href="item.href">{{ item.label }}</a>
         </nav>
       </div>
     </main>

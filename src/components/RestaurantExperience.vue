@@ -1,6 +1,7 @@
 <script setup>
 import RestaurantMenu from "./RestaurantMenu.vue";
 import PhotoGallery from "./PhotoGallery.vue";
+import { restaurantPage as page } from "../content";
 
 const foodImages = [
   {
@@ -109,8 +110,8 @@ const foodImages = [
     <div class="wrap">
       <header class="restaurant-experience-heading">
         <p class="eyebrow">РЕСТОРАН · ЕТНО СЕЛО ДУКАТ</p>
-        <h1 id="restaurant-page-title">Ресторан домаће кухиње код Обреновца.</h1>
-        <p>Уживајте у домаћим специјалитетима, припремљеним по традиционалним рецептима,<br />од свежих и квалитетних намирница.</p>
+        <h1 id="restaurant-page-title">{{ page.title }}</h1>
+        <p>{{ page.description }}</p>
       </header>
 
       <RestaurantMenu />
@@ -119,8 +120,8 @@ const foodImages = [
       <div class="restaurant-food">
         <PhotoGallery
           :images="foodImages"
-          heading="Специјалитети наше кухиње"
-          description="Уживајте у аутентичним јелима домаће кухиње, припремљеним по традиционалним рецептима нашег краја."
+          :heading="page.gallery.title"
+          :description="page.gallery.description"
           label="Фотографије хране и амбијента ресторана"
         />
       </div>

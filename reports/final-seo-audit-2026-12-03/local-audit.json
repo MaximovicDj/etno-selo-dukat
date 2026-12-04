@@ -1,0 +1,3677 @@
+{
+  "capturedAt": "2026-12-03T19:58:33.991Z",
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "bytes": 52625,
+      "title": "Етно село Дукат – ресторан и смештај код Обреновца",
+      "description": "Посетите Етно село Дукат у Мислођину код Обреновца. Домаћа кухиња, смештај у традиционалним магазама и сала за прославе. Позовите за резервације.",
+      "canonical": "https://etnoselodukat.rs/",
+      "robots": "index, follow, max-image-preview:large",
+      "lang": "sr",
+      "ogTitle": "Етно село Дукат – ресторан и смештај код Обреновца",
+      "ogDescription": "Посетите Етно село Дукат у Мислођину код Обреновца. Домаћа кухиња, смештај у традиционалним магазама и сала за прославе. Позовите за резервације.",
+      "twitterTitle": "Етно село Дукат – ресторан и смештај код Обреновца",
+      "twitterDescription": "Посетите Етно село Дукат у Мислођину код Обреновца. Домаћа кухиња, смештај у традиционалним магазама и сала за прославе. Позовите за резервације.",
+      "counts": {
+        "title": 1,
+        "description": 1,
+        "canonical": 1,
+        "h1": 1,
+        "images": 19,
+        "missingAlt": 0,
+        "decorativeAlt": 4
+      },
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Етно село Дукат у Мислођину"
+        },
+        {
+          "level": "h2",
+          "text": "Средом се окупљамо за столом."
+        },
+        {
+          "level": "h2",
+          "text": "Ресторан, смештај и прославе код Обреновца"
+        },
+        {
+          "level": "h3",
+          "text": "Ресторан домаће кухиње"
+        },
+        {
+          "level": "h3",
+          "text": "Смештај у традиционалним магазама"
+        },
+        {
+          "level": "h3",
+          "text": "Сала за прославе"
+        },
+        {
+          "level": "h2",
+          "text": "Породични предах у природи близу Београда"
+        },
+        {
+          "level": "h3",
+          "text": "Упознајте животиње"
+        },
+        {
+          "level": "h3",
+          "text": "Дечје игралиште"
+        },
+        {
+          "level": "h2",
+          "text": "Погледајте наше имање"
+        },
+        {
+          "level": "h2",
+          "text": "Како до Етно села Дукат"
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "links": [
+        {
+          "href": "tel:+381640050106",
+          "text": "Позовите за резервацију"
+        },
+        {
+          "href": "https://www.google.com/maps/dir/?api=1&amp;destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+          "text": "Како до нас"
+        },
+        {
+          "href": "https://www.google.com/travel/hotels/entity/CgoIzNHHrP30wqQqEAE?gsas=1",
+          "text": "Погледајте рецензије на Гуглу"
+        },
+        {
+          "href": "./restoran/",
+          "text": "Откријте наш кутак"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "Позовите за више информација"
+        },
+        {
+          "href": "/images/wednesday-poster-sharp-v2.webp",
+          "text": ""
+        },
+        {
+          "href": "./restoran/",
+          "text": "Погледајте јеловник ресторана"
+        },
+        {
+          "href": "./smestaj/",
+          "text": "Погледајте смештај у магазама"
+        },
+        {
+          "href": "./proslave/",
+          "text": "Погледајте салу за прославе"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "https://www.google.com/maps/dir/?api=1&amp;destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+          "text": "Отворите Гугл мапе"
+        }
+      ],
+      "prerendered": true,
+      "mainTextCharacters": 2922,
+      "graphTypes": [
+        [
+          "Restaurant",
+          "LodgingBusiness"
+        ],
+        "WebSite",
+        "WebPage"
+      ],
+      "graphIds": [
+        "https://etnoselodukat.rs/#business",
+        "https://etnoselodukat.rs/#website",
+        "https://etnoselodukat.rs/#webpage"
+      ],
+      "duplicateGraphIds": [],
+      "graph": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Restaurant",
+              "LodgingBusiness"
+            ],
+            "@id": "https://etnoselodukat.rs/#business",
+            "name": "Етно село Дукат",
+            "alternateName": "Etno selo Dukat",
+            "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+            "telephone": "+381640050106",
+            "email": "karatedubica@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Оскара Давича 24",
+              "addressLocality": "Мислођин",
+              "addressRegion": "Обреновац, Београд",
+              "postalCode": "11500",
+              "addressCountry": "RS"
+            },
+            "servesCuisine": "Српска домаћа кухиња",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+            "sameAs": [
+              "https://www.instagram.com/etnoselodukat/",
+              "https://www.tiktok.com/@etno.selo.dukat"
+            ],
+            "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-b11e2f362b-1186.webp",
+            "url": "https://etnoselodukat.rs/",
+            "hasMenu": {
+              "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://etnoselodukat.rs/#website",
+            "name": "Етно село Дукат",
+            "inLanguage": "sr-Cyrl",
+            "publisher": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://etnoselodukat.rs/#webpage",
+            "name": "Етно село Дукат – ресторан и смештај код Обреновца",
+            "description": "Посетите Етно село Дукат у Мислођину код Обреновца. Домаћа кухиња, смештај у традиционалним магазама и сала за прославе. Позовите за резервације.",
+            "inLanguage": "sr-Cyrl",
+            "isPartOf": {
+              "@id": "https://etnoselodukat.rs/#website"
+            },
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "mainEntity": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "file": "assets/ContactSection-BWZa6LqW.css",
+          "type": "css",
+          "bytes": 376,
+          "gzipBytes": 209,
+          "brotliBytes": 144,
+          "sha256": "a98b20dbf99986c5b1666ff7dae710b00afd2a1691b8e9c9a4f838170877b0a3"
+        },
+        {
+          "file": "assets/ContactSection-DWeGAy4d.js",
+          "type": "js",
+          "bytes": 3526,
+          "gzipBytes": 1433,
+          "brotliBytes": 1211,
+          "sha256": "879c1a2ed65e7af0efb415dcfe324b122dc3e375d628ae1f028db1bb18d0b8f9"
+        },
+        {
+          "file": "assets/enhancements-BrHg_ltU.css",
+          "type": "css",
+          "bytes": 113115,
+          "gzipBytes": 21898,
+          "brotliBytes": 18557,
+          "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+        },
+        {
+          "file": "assets/enhancements-CzjjBMkt.js",
+          "type": "js",
+          "bytes": 162343,
+          "gzipBytes": 47000,
+          "brotliBytes": 40525,
+          "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+        },
+        {
+          "file": "assets/main-5acanTuE.js",
+          "type": "js",
+          "bytes": 7030,
+          "gzipBytes": 2746,
+          "brotliBytes": 2299,
+          "sha256": "1c9275265120c7a152730a33273fb6647910d7bbb1c74ac511989c8f09f44b9b"
+        },
+        {
+          "file": "assets/PhotoGallery-B_6VQnFA.css",
+          "type": "css",
+          "bytes": 7639,
+          "gzipBytes": 2156,
+          "brotliBytes": 1813,
+          "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+        },
+        {
+          "file": "assets/PhotoGallery-CTEbf5Zg.js",
+          "type": "js",
+          "bytes": 10083,
+          "gzipBytes": 3865,
+          "brotliBytes": 3382,
+          "sha256": "dbdd7cb8931dd16528eb2522550565fc623becc9d981f854536f370f770eb956"
+        },
+        {
+          "file": "assets/useScrollReveal-Bq0cUkQy.js",
+          "type": "js",
+          "bytes": 4764,
+          "gzipBytes": 2305,
+          "brotliBytes": 1935,
+          "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+        },
+        {
+          "file": "assets/VenueImage-ByovKXit.js",
+          "type": "js",
+          "bytes": 1096,
+          "gzipBytes": 665,
+          "brotliBytes": 577,
+          "sha256": "21fea98b52e58bce4bad32a5766772c30945276df5d63afd788c2ffeb10ddc74"
+        },
+        {
+          "file": "assets/WednesdayOffer-DJqcRH45.js",
+          "type": "js",
+          "bytes": 1467,
+          "gzipBytes": 872,
+          "brotliBytes": 721,
+          "sha256": "432c2efc5bf1c0b605129c14521847e67200b660719d67e4646c4a7acbd4c2f9"
+        }
+      ],
+      "before": {
+        "url": "https://etnoselodukat.rs/",
+        "bytes": 49563,
+        "sha256": "9a4cbb8e9e683bceeb77f23abf72f25f5af77aa16183126ca656e44cb98dec54",
+        "title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+        "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "canonical": "https://etnoselodukat.rs/",
+        "h1": [
+          "Етно село Дукат. Мир природе."
+        ],
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Етно село Дукат. Мир природе."
+          },
+          {
+            "level": "h2",
+            "text": "Средом се окупљамо за столом."
+          },
+          {
+            "level": "h2",
+            "text": "Етно село код Обреновца, близу Београда"
+          },
+          {
+            "level": "h3",
+            "text": "Ресторан"
+          },
+          {
+            "level": "h3",
+            "text": "Смештај"
+          },
+          {
+            "level": "h3",
+            "text": "Прославе"
+          },
+          {
+            "level": "h2",
+            "text": "За мале истраживаче. И велике предахе."
+          },
+          {
+            "level": "h3",
+            "text": "Пони Срећко"
+          },
+          {
+            "level": "h3",
+            "text": "Наш Дука"
+          },
+          {
+            "level": "h3",
+            "text": "Козице"
+          },
+          {
+            "level": "h3",
+            "text": "Мачке"
+          },
+          {
+            "level": "h3",
+            "text": "Голубови"
+          },
+          {
+            "level": "h3",
+            "text": "Голубови — још један сусрет"
+          },
+          {
+            "level": "h3",
+            "text": "Мале авантуре у башти."
+          },
+          {
+            "level": "h2",
+            "text": "Дух сеоског одмора"
+          },
+          {
+            "level": "h2",
+            "text": "Лепо је кад нам дођете."
+          },
+          {
+            "level": "h3",
+            "text": "Где смо"
+          },
+          {
+            "level": "h3",
+            "text": "Чујемо се"
+          },
+          {
+            "level": "h3",
+            "text": "Радно време"
+          },
+          {
+            "level": "h3",
+            "text": "Пут води до доброг друштва."
+          }
+        ],
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "theme-color": "#263c30",
+          "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+          "og:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+          "og:type": "website",
+          "og:site_name": "Етно село ДУКАТ",
+          "og:locale": "sr_RS",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+          "twitter:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+          "og:url": "https://etnoselodukat.rs/",
+          "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+          "og:image:alt": "Етно село ДУКАТ",
+          "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+        },
+        "htmlTag": "<html lang=\"sr\">",
+        "prerendered": true,
+        "mainPresent": true,
+        "imageCount": 19,
+        "imageMissingDimensions": [],
+        "hasNoscriptMenuFallback": true,
+        "linkedAssets": [
+          "/assets/main-Bqffh0Hx.js",
+          "/assets/enhancements-BQ88nrjP.js",
+          "/assets/useScrollReveal-Dqk7MABR.js",
+          "/assets/VenueImage-Ca_yDwrt.js",
+          "/assets/WednesdayOffer-DJn-bXAe.js",
+          "/assets/ContactSection-BR400wIe.js",
+          "/assets/PhotoGallery-DMlpmnmv.js",
+          "/assets/enhancements-BmLnNaKh.css",
+          "/assets/PhotoGallery-B_6VQnFA.css"
+        ],
+        "jsonLd": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": [
+                  "Restaurant",
+                  "LodgingBusiness"
+                ],
+                "@id": "https://etnoselodukat.rs/#business",
+                "name": "Етно село ДУКАТ",
+                "alternateName": [
+                  "Etno selo Dukat",
+                  "Etno selo Dukat - Етно село Дукат"
+                ],
+                "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+                "telephone": "+381640050106",
+                "email": "karatedubica@gmail.com",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Оскара Давича 24",
+                  "addressLocality": "Мислођин",
+                  "addressRegion": "Обреновац, Београд",
+                  "postalCode": "11500",
+                  "addressCountry": "RS"
+                },
+                "servesCuisine": "Српска домаћа кухиња",
+                "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+                "sameAs": [
+                  "https://www.instagram.com/etnoselodukat/",
+                  "https://www.tiktok.com/@etno.selo.dukat"
+                ],
+                "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+                "url": "https://etnoselodukat.rs/",
+                "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://etnoselodukat.rs/#website",
+                "name": "Етно село ДУКАТ",
+                "inLanguage": "sr-Cyrl",
+                "publisher": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://etnoselodukat.rs/#webpage",
+                "name": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+                "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+                "inLanguage": "sr-Cyrl",
+                "isPartOf": {
+                  "@id": "https://etnoselodukat.rs/#website"
+                },
+                "about": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              }
+            ]
+          }
+        ],
+        "cloudflareEmailObfuscation": false
+      }
+    },
+    {
+      "route": "/restoran/",
+      "file": "restoran/index.html",
+      "bytes": 70032,
+      "title": "Етно ресторан у Мислођину код Обреновца | Дукат",
+      "description": "Домаћа кухиња у Етно селу Дукат у Мислођину код Обреновца. Погледајте јеловник са ценама и позовите за резервацију стола.",
+      "canonical": "https://etnoselodukat.rs/restoran/",
+      "robots": "index, follow, max-image-preview:large",
+      "lang": "sr",
+      "ogTitle": "Етно ресторан у Мислођину код Обреновца | Дукат",
+      "ogDescription": "Домаћа кухиња у Етно селу Дукат у Мислођину код Обреновца. Погледајте јеловник са ценама и позовите за резервацију стола.",
+      "twitterTitle": "Етно ресторан у Мислођину код Обреновца | Дукат",
+      "twitterDescription": "Домаћа кухиња у Етно селу Дукат у Мислођину код Обреновца. Погледајте јеловник са ценама и позовите за резервацију стола.",
+      "counts": {
+        "title": 1,
+        "description": 1,
+        "canonical": 1,
+        "h1": 1,
+        "images": 6,
+        "missingAlt": 0,
+        "decorativeAlt": 2
+      },
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Етно ресторан домаће кухиње у Мислођину"
+        },
+        {
+          "level": "h2",
+          "text": "Јеловник ресторана"
+        },
+        {
+          "level": "h3",
+          "text": "Доручак"
+        },
+        {
+          "level": "h3",
+          "text": "Предјело"
+        },
+        {
+          "level": "h3",
+          "text": "Са роштиља"
+        },
+        {
+          "level": "h3",
+          "text": "Из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Јела са жара и из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Пилетина"
+        },
+        {
+          "level": "h2",
+          "text": "Специјалитети домаће кухиње"
+        },
+        {
+          "level": "h2",
+          "text": "Ручак у природи код Обреновца"
+        },
+        {
+          "level": "h3",
+          "text": "Ручак у башти, на тераси или у сали"
+        },
+        {
+          "level": "h2",
+          "text": "Домаћа јела средом"
+        },
+        {
+          "level": "h2",
+          "text": "Резервације и долазак"
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "links": [
+        {
+          "href": "/images/menu-domacinski-uranak.png",
+          "text": "Погледајте оригинални јеловник"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "Позовите за резервацију"
+        },
+        {
+          "href": "/proslave/",
+          "text": "погледајте салу и понуду за прославе"
+        },
+        {
+          "href": "/smestaj/",
+          "text": "погледајте смештај у традиционалним магазама"
+        },
+        {
+          "href": "/kontakt/",
+          "text": "контакт и локацију"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "Позовите за више информација"
+        },
+        {
+          "href": "/images/wednesday-poster-sharp-v2.webp",
+          "text": ""
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "https://www.google.com/maps/dir/?api=1&amp;destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+          "text": "Отворите Гугл мапе"
+        }
+      ],
+      "prerendered": true,
+      "mainTextCharacters": 4323,
+      "graphTypes": [
+        [
+          "Restaurant",
+          "LodgingBusiness"
+        ],
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "Menu"
+      ],
+      "graphIds": [
+        "https://etnoselodukat.rs/#business",
+        "https://etnoselodukat.rs/#website",
+        "https://etnoselodukat.rs/restoran/#webpage",
+        "https://etnoselodukat.rs/restoran/#breadcrumb",
+        "https://etnoselodukat.rs/restoran/#menu-prikaz"
+      ],
+      "duplicateGraphIds": [],
+      "graph": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Restaurant",
+              "LodgingBusiness"
+            ],
+            "@id": "https://etnoselodukat.rs/#business",
+            "name": "Етно село Дукат",
+            "alternateName": "Etno selo Dukat",
+            "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+            "telephone": "+381640050106",
+            "email": "karatedubica@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Оскара Давича 24",
+              "addressLocality": "Мислођин",
+              "addressRegion": "Обреновац, Београд",
+              "postalCode": "11500",
+              "addressCountry": "RS"
+            },
+            "servesCuisine": "Српска домаћа кухиња",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+            "sameAs": [
+              "https://www.instagram.com/etnoselodukat/",
+              "https://www.tiktok.com/@etno.selo.dukat"
+            ],
+            "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+            "url": "https://etnoselodukat.rs/",
+            "hasMenu": {
+              "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://etnoselodukat.rs/#website",
+            "name": "Етно село Дукат",
+            "inLanguage": "sr-Cyrl",
+            "publisher": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://etnoselodukat.rs/restoran/#webpage",
+            "name": "Етно ресторан у Мислођину код Обреновца | Дукат",
+            "description": "Домаћа кухиња у Етно селу Дукат у Мислођину код Обреновца. Погледајте јеловник са ценама и позовите за резервацију стола.",
+            "inLanguage": "sr-Cyrl",
+            "isPartOf": {
+              "@id": "https://etnoselodukat.rs/#website"
+            },
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "mainEntity": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/restoran/",
+            "breadcrumb": {
+              "@id": "https://etnoselodukat.rs/restoran/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://etnoselodukat.rs/restoran/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Почетна",
+                "item": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Ресторан",
+                "item": "https://etnoselodukat.rs/restoran/"
+              }
+            ]
+          },
+          {
+            "@type": "Menu",
+            "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz",
+            "name": "Јеловник ресторана",
+            "url": "https://etnoselodukat.rs/restoran/#menu-prikaz",
+            "inLanguage": "sr-Cyrl",
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "hasMenuSection": [
+              {
+                "@type": "MenuSection",
+                "@id": "https://etnoselodukat.rs/restoran/#menu-section-uranak",
+                "name": "Домаћински уранак",
+                "description": "Доручак и предјела",
+                "hasMenuSection": [
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                    "name": "Доручак",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%9A%D0%BE%D0%BB%D1%83%D0%B1%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%B4%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                        "name": "Колубарски доручак",
+                        "description": "Ћевапи, 3 јаја, парадајз, сир, лук, помфрит",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 580,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%94%D1%83%D0%BA%D0%B0%D1%82%20%D0%B4%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                        "name": "Дукат доручак",
+                        "description": "Кобасице, пилетина, 3 јаја, пох. качкаваљ, сенф, парадајз",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 550,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%20%D0%B4%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                        "name": "Српски доручак",
+                        "description": "4 јаја, сланина, сир, парадајз",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 450,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%9E%D0%BC%D0%BB%D0%B5%D1%82%20%D1%81%D0%B0%20%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D0%BC",
+                        "name": "Омлет са сланином",
+                        "description": "3 јаја, сланина, сир, парадајз",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 400,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%9E%D0%BC%D0%BB%D0%B5%D1%82%20%D1%81%D0%B0%20%D0%BF%D0%BE%D0%B2%D1%80%D1%9B%D0%B5%D0%BC",
+                        "name": "Омлет са поврћем",
+                        "description": "3 јаја, печурке, тиквице, паприка, сир, парадајз",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 420,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%94%D0%BE%D0%BC%D0%B0%D1%9B%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%20%D0%B4%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                        "name": "Домаћински доручак",
+                        "description": "Пршут, кулен, прженице, кајмак, сир, парадајз",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 480,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%9A%D1%80%D0%B0%D1%99%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%20%D0%B4%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA",
+                        "name": "Краљевски доручак",
+                        "description": "Уштипци, пршут, кајмак, џем",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 450,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%94%D0%BE%D1%80%D1%83%D1%87%D0%B0%D0%BA-%D0%A1%D0%BB%D0%B0%D0%BD%D0%B5%20%D0%BF%D0%B0%D0%BB%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B5",
+                        "name": "Слане палачинке",
+                        "description": "Кулен, пршут, будимска, качкаваљ, кечап",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 450,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE",
+                    "name": "Предјело",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9F%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B0%D0%B2%D0%B0%D1%99",
+                        "name": "Поховани качкаваљ",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 550,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9F%D0%B5%D1%87%D1%83%D1%80%D0%BA%D0%B5%20%D0%BD%D0%B0%20%D0%B6%D0%B0%D1%80%D1%83",
+                        "name": "Печурке на жару",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 450,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9F%D1%83%D1%9A%D0%B5%D0%BD%D0%B5%20%D0%BF%D0%B5%D1%87%D1%83%D1%80%D0%BA%D0%B5",
+                        "name": "Пуњене печурке",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 510,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%A3%D1%88%D1%82%D0%B8%D0%BF%D1%86%D0%B8",
+                        "name": "Уштипци",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 280,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9A%D0%B0%D1%98%D0%BC%D0%B0%D0%BA",
+                        "name": "Кајмак",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 350,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%97%D1%80%D0%B5%D0%BB%D0%B8%20%D1%81%D0%B8%D1%80",
+                        "name": "Зрели сир",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 300,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9A%D1%83%D0%BB%D0%B5%D0%BD",
+                        "name": "Кулен",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 270,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%9F%D1%80%D1%88%D1%83%D1%82",
+                        "name": "Пршут",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 350,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-uranak-%D0%9F%D1%80%D0%B5%D0%B4%D1%98%D0%B5%D0%BB%D0%BE-%D0%A8%D1%82%D0%B8%D1%82%209%20%D0%88%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0",
+                        "name": "Штит 9 Југовића",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1800,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "MenuSection",
+                "@id": "https://etnoselodukat.rs/restoran/#menu-section-megdan",
+                "name": "Мегдан на жару",
+                "description": "Са роштиља и из воде",
+                "hasMenuSection": [
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0",
+                    "name": "Са роштиља",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%91%D0%B0%D1%9A%D0%B0%D0%BB%D1%83%D1%87%D0%BA%D0%B8%20%D1%9B%D0%B5%D0%B2%D0%B0%D0%BF%D0%B8-300%20%D0%B3",
+                        "name": "Бањалучки ћевапи",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 990,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%91%D0%B0%D1%9A%D0%B0%D0%BB%D1%83%D1%87%D0%BA%D0%B8%20%D1%9B%D0%B5%D0%B2%D0%B0%D0%BF%D0%B8-150%20%D0%B3",
+                        "name": "Бањалучки ћевапи",
+                        "description": "150 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 620,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%20%D1%9B%D0%B5%D0%B2%D0%B0%D0%BF%D0%B8-300%20%D0%B3",
+                        "name": "Српски ћевапи",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 980,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8%20%D1%9B%D0%B5%D0%B2%D0%B0%D0%BF%D0%B8-150%20%D0%B3",
+                        "name": "Српски ћевапи",
+                        "description": "150 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 610,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%8B%D0%B5%D0%B2%D0%B0%D0%BF%D0%B8%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D1%98%D0%BC%D0%B0%D0%BA%D1%83-300%20%D0%B3",
+                        "name": "Ћевапи на кајмаку",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1100,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%9F%D1%99%D0%B5%D1%81%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0-300%20%D0%B3",
+                        "name": "Пљескавица",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 970,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%9F%D1%99%D0%B5%D1%81%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0-200%20%D0%B3",
+                        "name": "Пљескавица",
+                        "description": "200 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 700,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%94%D1%83%D0%BA%D0%B0%D1%82%20%D0%BF%D1%99%D0%B5%D1%81%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0-300%20%D0%B3",
+                        "name": "Дукат пљескавица",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1080,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%94%D0%B8%D0%BC%D1%99%D0%B5%D0%BD%D0%B5%20%D0%BA%D0%BE%D0%B1%D0%B0%D1%81%D0%B8%D1%86%D0%B5-300%20%D0%B3",
+                        "name": "Димљене кобасице",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 920,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%94%D0%B8%D0%BC%D1%99%D0%B5%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%88%D0%B0%D0%BB%D0%B8%D1%86%D0%B0-300%20%D0%B3",
+                        "name": "Димљена вешалица",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1050,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%9C%D0%B5%D1%88%D0%B0%D0%BD%D0%BE%20%D0%BC%D0%B5%D1%81%D0%BE-1%20%D0%BA%D0%B3",
+                        "name": "Мешано месо",
+                        "description": "1 кг",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 2300,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%A1%D0%B0%20%D1%80%D0%BE%D1%88%D1%82%D0%B8%D1%99%D0%B0-%D0%93%D0%BE%D0%B7%D0%B1%D0%B0%20%D1%86%D0%B0%D1%80%D0%B0%20%D0%94%D1%83%D1%88%D0%B0%D0%BD%D0%B0-1%2C2%20%D0%BA%D0%B3",
+                        "name": "Гозба цара Душана",
+                        "description": "1,2 кг",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 2850,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5",
+                    "name": "Из воде",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A1%D0%BC%D1%83%D1%92-1%20%D0%BA%D0%B3",
+                        "name": "Смуђ",
+                        "description": "1 кг",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 3100,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9F%D0%B0%D1%81%D1%82%D1%80%D0%BC%D0%BA%D0%B0-300%20%D0%B3",
+                        "name": "Пастрмка",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 900,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A4%D0%B8%D0%BB%D0%B5%20%D0%BF%D0%B0%D1%81%D1%82%D1%80%D0%BC%D0%BA%D0%B5-300%20%D0%B3",
+                        "name": "Филе пастрмке",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1350,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A8%D0%B0%D1%80%D0%B0%D0%BD%20%D1%83%20%D0%BA%D1%83%D0%BA%D1%83%D1%80%D1%83%D0%B7%D0%BD%D0%BE%D0%BC%20%D0%B1%D1%80%D0%B0%D1%88%D0%BD%D1%83",
+                        "name": "Шаран у кукурузном брашну",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1100,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9B%D0%B8%D0%B3%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%B6%D0%B0%D1%80%D1%83-300%20%D0%B3",
+                        "name": "Лигње на жару",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1550,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-megdan-%D0%98%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9B%D0%B8%D0%B3%D1%9A%D0%B5%20%D1%84%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B5-300%20%D0%B3",
+                        "name": "Лигње фритане",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1550,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "MenuSection",
+                "@id": "https://etnoselodukat.rs/restoran/#menu-section-trpeza",
+                "name": "Хајдучка трпеза",
+                "description": "Испод сача и пилетина",
+                "hasMenuSection": [
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5",
+                    "name": "Јела са жара и из воде",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A2%D0%B5%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%20%D0%B8%D1%81%D0%BF%D0%BE%D0%B4%20%D1%81%D0%B0%D1%87%D0%B0-300%20%D0%B3",
+                        "name": "Телетина испод сача",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1600,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%88%D0%B0%D0%B3%D1%9A%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%20%D0%B8%D1%81%D0%BF%D0%BE%D0%B4%20%D1%81%D0%B0%D1%87%D0%B0-300%20%D0%B3",
+                        "name": "Јагњетина испод сача",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1700,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A1%D0%B2%D0%B8%D1%9A%D1%81%D0%BA%D0%B8%20%D0%B2%D1%80%D0%B0%D1%82%20%D0%B8%D1%81%D0%BF%D0%BE%D0%B4%20%D1%81%D0%B0%D1%87%D0%B0-300%20%D0%B3",
+                        "name": "Свињски врат испод сача",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1350,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%A1%D0%B2%D0%B8%D1%9A%D1%81%D0%BA%D0%B0%20%D1%80%D0%B5%D0%B1%D1%80%D0%B0%20%D0%B8%D1%81%D0%BF%D0%BE%D0%B4%20%D1%81%D0%B0%D1%87%D0%B0-300%20%D0%B3",
+                        "name": "Свињска ребра испод сача",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1350,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9C%D0%B5%D0%B4%D0%B0%D1%99%D0%BE%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BA%D0%B0%D1%82-300%20%D0%B3",
+                        "name": "Медаљони дукат",
+                        "description": "Свињски медаљони, неутрална павлака, димљени качкаваљ · 300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1200,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9C%D0%B5%D0%B4%D0%B0%D1%99%D0%BE%D0%BD%D0%B8%20%D1%81%D0%B0%20%D0%BF%D0%B5%D1%87%D1%83%D1%80%D0%BA%D0%B0%D0%BC%D0%B0-300%20%D0%B3",
+                        "name": "Медаљони са печуркама",
+                        "description": "Свињски медаљони, печурке, неутрална павлака, сенф · 300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1250,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B0-200%20%D0%B3",
+                        "name": "Карађорђева",
+                        "description": "200 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 880,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B0-400%20%D0%B3",
+                        "name": "Карађорђева",
+                        "description": "400 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1500,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%88%D0%B5%D0%BB%D0%B0%20%D1%81%D0%B0%20%D0%B6%D0%B0%D1%80%D0%B0%20%D0%B8%20%D0%B8%D0%B7%20%D0%B2%D0%BE%D0%B4%D0%B5-%D0%91%D0%B5%D1%87%D0%BA%D0%B0%20%D1%88%D0%BD%D0%B8%D1%86%D0%BB%D0%B0-300%20%D0%B3",
+                        "name": "Бечка шницла",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 1150,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "MenuSection",
+                    "@id": "https://etnoselodukat.rs/restoran/#menu-section-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0",
+                    "name": "Пилетина",
+                    "hasMenuItem": [
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B8%D0%BB%D0%B5%D1%9B%D0%B8%20%D1%84%D0%B8%D0%BB%D0%B5-300%20%D0%B3",
+                        "name": "Пилећи филе",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 850,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0%20%D0%B4%D1%83%D0%BA%D0%B0%D1%82-300%20%D0%B3",
+                        "name": "Пилетина дукат",
+                        "description": "Пилетина, неутрална павлака, пршут, качкаваљ, помфрит · 300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 980,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-4%20%D1%81%D0%B8%D1%80%D0%B0%20%D0%BF%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-300%20%D0%B3",
+                        "name": "4 сира пилетина",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 970,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%9F%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%20%D0%BF%D0%B8%D0%BB%D0%B5%D1%9B%D0%B8%20%D1%88%D1%82%D0%B0%D0%BF%D0%B8%D1%9B%D0%B8-300%20%D0%B3",
+                        "name": "Поховани пилећи штапићи",
+                        "description": "300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 920,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%A1%D0%B0%D0%BB%D1%82%D0%B8%D0%BC%D0%B1%D0%BE%D0%BA%D0%B0-300%20%D0%B3",
+                        "name": "Салтимбока",
+                        "description": "Пилетина, пршут, неутрална павлака, босиљак, помфрит · 300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 990,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%94%D0%B8%D0%BC%D1%99%D0%B5%D0%BD%D0%B0%20%D0%BA%D1%80%D0%B8%D0%BB%D1%86%D0%B0-500%20%D0%B3",
+                        "name": "Димљена крилца",
+                        "description": "500 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 850,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      },
+                      {
+                        "@type": "MenuItem",
+                        "@id": "https://etnoselodukat.rs/restoran/#menu-item-trpeza-%D0%9F%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-%D0%A8%D1%83%D0%BC%D1%81%D0%BA%D0%B0%20%D0%BF%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D0%BD%D0%B0-300%20%D0%B3",
+                        "name": "Шумска пилетина",
+                        "description": "Пилетина, печурке, тиквице, неутрална павлака, помфрит · 300 г",
+                        "offers": {
+                          "@type": "Offer",
+                          "price": 980,
+                          "priceCurrency": "RSD",
+                          "seller": {
+                            "@id": "https://etnoselodukat.rs/#business"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "assets": [
+        {
+          "file": "assets/ContactSection-BWZa6LqW.css",
+          "type": "css",
+          "bytes": 376,
+          "gzipBytes": 209,
+          "brotliBytes": 144,
+          "sha256": "a98b20dbf99986c5b1666ff7dae710b00afd2a1691b8e9c9a4f838170877b0a3"
+        },
+        {
+          "file": "assets/ContactSection-DWeGAy4d.js",
+          "type": "js",
+          "bytes": 3526,
+          "gzipBytes": 1433,
+          "brotliBytes": 1211,
+          "sha256": "879c1a2ed65e7af0efb415dcfe324b122dc3e375d628ae1f028db1bb18d0b8f9"
+        },
+        {
+          "file": "assets/enhancements-BrHg_ltU.css",
+          "type": "css",
+          "bytes": 113115,
+          "gzipBytes": 21898,
+          "brotliBytes": 18557,
+          "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+        },
+        {
+          "file": "assets/enhancements-CzjjBMkt.js",
+          "type": "js",
+          "bytes": 162343,
+          "gzipBytes": 47000,
+          "brotliBytes": 40525,
+          "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+        },
+        {
+          "file": "assets/PhotoGallery-B_6VQnFA.css",
+          "type": "css",
+          "bytes": 7639,
+          "gzipBytes": 2156,
+          "brotliBytes": 1813,
+          "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+        },
+        {
+          "file": "assets/PhotoGallery-CTEbf5Zg.js",
+          "type": "js",
+          "bytes": 10083,
+          "gzipBytes": 3865,
+          "brotliBytes": 3382,
+          "sha256": "dbdd7cb8931dd16528eb2522550565fc623becc9d981f854536f370f770eb956"
+        },
+        {
+          "file": "assets/restoran-CB2toxLN.css",
+          "type": "css",
+          "bytes": 4751,
+          "gzipBytes": 1371,
+          "brotliBytes": 1129,
+          "sha256": "751bed128e93e375408d25694bf3bf5730c738f9a68b59efdc6ecce5cd0160c5"
+        },
+        {
+          "file": "assets/restoran-D4KTBTdK.js",
+          "type": "js",
+          "bytes": 11698,
+          "gzipBytes": 4089,
+          "brotliBytes": 3510,
+          "sha256": "1061cf1e050daa790e6136f3f627d4c33867b4778b433413668ebbe6742da587"
+        },
+        {
+          "file": "assets/useScrollReveal-Bq0cUkQy.js",
+          "type": "js",
+          "bytes": 4764,
+          "gzipBytes": 2305,
+          "brotliBytes": 1935,
+          "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+        },
+        {
+          "file": "assets/WednesdayOffer-DJqcRH45.js",
+          "type": "js",
+          "bytes": 1467,
+          "gzipBytes": 872,
+          "brotliBytes": 721,
+          "sha256": "432c2efc5bf1c0b605129c14521847e67200b660719d67e4646c4a7acbd4c2f9"
+        }
+      ],
+      "before": {
+        "url": "https://etnoselodukat.rs/restoran/",
+        "bytes": 41534,
+        "sha256": "086ba561b7bb50c684417608e7028edbe06c1a6e94edd594c64d24a2d42747e0",
+        "title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+        "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "canonical": "https://etnoselodukat.rs/restoran/",
+        "h1": [
+          "Ресторан домаће кухиње код Обреновца."
+        ],
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Ресторан домаће кухиње код Обреновца."
+          },
+          {
+            "level": "h2",
+            "text": "Наш јеловник"
+          },
+          {
+            "level": "h3",
+            "text": "Доручак"
+          },
+          {
+            "level": "h3",
+            "text": "Предјело"
+          },
+          {
+            "level": "h3",
+            "text": "Са роштиља"
+          },
+          {
+            "level": "h3",
+            "text": "Из воде"
+          },
+          {
+            "level": "h3",
+            "text": "Јела са жара и из воде"
+          },
+          {
+            "level": "h3",
+            "text": "Пилетина"
+          },
+          {
+            "level": "h2",
+            "text": "Специјалитети наше кухиње"
+          },
+          {
+            "level": "h2",
+            "text": "Средом се окупљамо за столом."
+          },
+          {
+            "level": "h2",
+            "text": "Лепо је кад нам дођете."
+          },
+          {
+            "level": "h3",
+            "text": "Где смо"
+          },
+          {
+            "level": "h3",
+            "text": "Чујемо се"
+          },
+          {
+            "level": "h3",
+            "text": "Радно време"
+          },
+          {
+            "level": "h3",
+            "text": "Пут води до доброг друштва."
+          }
+        ],
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "theme-color": "#263c30",
+          "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+          "og:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+          "og:type": "website",
+          "og:site_name": "Етно село ДУКАТ",
+          "og:locale": "sr_RS",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+          "twitter:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+          "og:url": "https://etnoselodukat.rs/restoran/",
+          "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+          "og:image:alt": "Етно село ДУКАТ",
+          "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+        },
+        "htmlTag": "<html lang=\"sr\">",
+        "prerendered": true,
+        "mainPresent": true,
+        "imageCount": 6,
+        "imageMissingDimensions": [],
+        "hasNoscriptMenuFallback": true,
+        "linkedAssets": [
+          "/assets/restoran-BsdgGxF6.js",
+          "/assets/enhancements-BQ88nrjP.js",
+          "/assets/useScrollReveal-Dqk7MABR.js",
+          "/assets/PhotoGallery-DMlpmnmv.js",
+          "/assets/WednesdayOffer-DJn-bXAe.js",
+          "/assets/ContactSection-BR400wIe.js",
+          "/assets/enhancements-BmLnNaKh.css",
+          "/assets/PhotoGallery-B_6VQnFA.css",
+          "/assets/restoran-Chqn2Iq_.css"
+        ],
+        "jsonLd": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": [
+                  "Restaurant",
+                  "LodgingBusiness"
+                ],
+                "@id": "https://etnoselodukat.rs/#business",
+                "name": "Етно село ДУКАТ",
+                "alternateName": [
+                  "Etno selo Dukat",
+                  "Etno selo Dukat - Етно село Дукат"
+                ],
+                "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+                "telephone": "+381640050106",
+                "email": "karatedubica@gmail.com",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Оскара Давича 24",
+                  "addressLocality": "Мислођин",
+                  "addressRegion": "Обреновац, Београд",
+                  "postalCode": "11500",
+                  "addressCountry": "RS"
+                },
+                "servesCuisine": "Српска домаћа кухиња",
+                "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+                "sameAs": [
+                  "https://www.instagram.com/etnoselodukat/",
+                  "https://www.tiktok.com/@etno.selo.dukat"
+                ],
+                "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+                "url": "https://etnoselodukat.rs/",
+                "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://etnoselodukat.rs/#website",
+                "name": "Етно село ДУКАТ",
+                "inLanguage": "sr-Cyrl",
+                "publisher": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://etnoselodukat.rs/restoran/#webpage",
+                "name": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+                "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+                "inLanguage": "sr-Cyrl",
+                "isPartOf": {
+                  "@id": "https://etnoselodukat.rs/#website"
+                },
+                "about": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/restoran/"
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Почетна",
+                    "item": "https://etnoselodukat.rs/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ресторан",
+                    "item": "https://etnoselodukat.rs/restoran/"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "cloudflareEmailObfuscation": false
+      }
+    },
+    {
+      "route": "/smestaj/",
+      "file": "smestaj/index.html",
+      "bytes": 41421,
+      "title": "Смештај у Мислођину код Обреновца | Етно село Дукат",
+      "description": "Преноћите у традиционалним магазама Етно села Дукат у Мислођину код Обреновца. Погледајте фотографије и позовите за доступност и резервацију.",
+      "canonical": "https://etnoselodukat.rs/smestaj/",
+      "robots": "index, follow, max-image-preview:large",
+      "lang": "sr",
+      "ogTitle": "Смештај у Мислођину код Обреновца | Етно село Дукат",
+      "ogDescription": "Преноћите у традиционалним магазама Етно села Дукат у Мислођину код Обреновца. Погледајте фотографије и позовите за доступност и резервацију.",
+      "twitterTitle": "Смештај у Мислођину код Обреновца | Етно село Дукат",
+      "twitterDescription": "Преноћите у традиционалним магазама Етно села Дукат у Мислођину код Обреновца. Погледајте фотографије и позовите за доступност и резервацију.",
+      "counts": {
+        "title": 1,
+        "description": 1,
+        "canonical": 1,
+        "h1": 1,
+        "images": 10,
+        "missingAlt": 0,
+        "decorativeAlt": 2
+      },
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Смештај у Мислођину код Обреновца"
+        },
+        {
+          "level": "h2",
+          "text": "Ноћење у традиционалним магазама"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 1"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 2"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 3 – у припреми"
+        },
+        {
+          "level": "h2",
+          "text": "Одмор у природи надомак Београда"
+        },
+        {
+          "level": "h2",
+          "text": "Фотографије смештаја"
+        },
+        {
+          "level": "h2",
+          "text": "Информације пре резервације"
+        },
+        {
+          "level": "h2",
+          "text": "Резервација смештаја"
+        },
+        {
+          "level": "h2",
+          "text": "Ресторан током вашег боравка"
+        }
+      ],
+      "links": [
+        {
+          "href": "tel:+381640050106",
+          "text": "Проверите слободан термин"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "Проверите слободан термин"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "Проверите слободан термин"
+        },
+        {
+          "href": "/kontakt/",
+          "text": "Контакт и упутства за долазак"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "/restoran/",
+          "text": "Погледајте ресторан и јеловник"
+        }
+      ],
+      "prerendered": true,
+      "mainTextCharacters": 2542,
+      "graphTypes": [
+        [
+          "Restaurant",
+          "LodgingBusiness"
+        ],
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "Accommodation",
+        "Accommodation"
+      ],
+      "graphIds": [
+        "https://etnoselodukat.rs/#business",
+        "https://etnoselodukat.rs/#website",
+        "https://etnoselodukat.rs/smestaj/#webpage",
+        "https://etnoselodukat.rs/smestaj/#breadcrumb",
+        "https://etnoselodukat.rs/smestaj/#magaza-01",
+        "https://etnoselodukat.rs/smestaj/#magaza-02"
+      ],
+      "duplicateGraphIds": [],
+      "graph": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Restaurant",
+              "LodgingBusiness"
+            ],
+            "@id": "https://etnoselodukat.rs/#business",
+            "name": "Етно село Дукат",
+            "alternateName": "Etno selo Dukat",
+            "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+            "telephone": "+381640050106",
+            "email": "karatedubica@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Оскара Давича 24",
+              "addressLocality": "Мислођин",
+              "addressRegion": "Обреновац, Београд",
+              "postalCode": "11500",
+              "addressCountry": "RS"
+            },
+            "servesCuisine": "Српска домаћа кухиња",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+            "sameAs": [
+              "https://www.instagram.com/etnoselodukat/",
+              "https://www.tiktok.com/@etno.selo.dukat"
+            ],
+            "image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-b00de94901-1024.webp",
+            "url": "https://etnoselodukat.rs/",
+            "hasMenu": {
+              "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            "containsPlace": [
+              {
+                "@id": "https://etnoselodukat.rs/smestaj/#magaza-01"
+              },
+              {
+                "@id": "https://etnoselodukat.rs/smestaj/#magaza-02"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://etnoselodukat.rs/#website",
+            "name": "Етно село Дукат",
+            "inLanguage": "sr-Cyrl",
+            "publisher": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://etnoselodukat.rs/smestaj/#webpage",
+            "name": "Смештај у Мислођину код Обреновца | Етно село Дукат",
+            "description": "Преноћите у традиционалним магазама Етно села Дукат у Мислођину код Обреновца. Погледајте фотографије и позовите за доступност и резервацију.",
+            "inLanguage": "sr-Cyrl",
+            "isPartOf": {
+              "@id": "https://etnoselodukat.rs/#website"
+            },
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "mainEntity": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/smestaj/",
+            "breadcrumb": {
+              "@id": "https://etnoselodukat.rs/smestaj/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://etnoselodukat.rs/smestaj/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Почетна",
+                "item": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Смештај",
+                "item": "https://etnoselodukat.rs/smestaj/"
+              }
+            ]
+          },
+          {
+            "@type": "Accommodation",
+            "@id": "https://etnoselodukat.rs/smestaj/#magaza-01",
+            "name": "Магаза 1",
+            "description": "Магаза са црвеним дрвеним детаљима и традиционално уређеним ентеријером. Погледајте фотографије простора, а слободан термин и услове ноћења проверите телефоном.",
+            "image": "https://etnoselodukat.rs/images/optimized/magaza-1-735ab5d3ed-1086.webp",
+            "containedInPlace": {
+              "@id": "https://etnoselodukat.rs/#business"
+            }
+          },
+          {
+            "@type": "Accommodation",
+            "@id": "https://etnoselodukat.rs/smestaj/#magaza-02",
+            "name": "Магаза 2",
+            "description": "Плава традиционална кућица у зеленом дворишту, са дрвеним гредама и лежајем у ентеријеру. У галерији погледајте спољашњост и унутрашњост, а за термин и услове боравка позовите нас.",
+            "image": "https://etnoselodukat.rs/images/optimized/magaza-2-97965640b7-1024.webp",
+            "containedInPlace": {
+              "@id": "https://etnoselodukat.rs/#business"
+            }
+          }
+        ]
+      },
+      "assets": [
+        {
+          "file": "assets/enhancements-BrHg_ltU.css",
+          "type": "css",
+          "bytes": 113115,
+          "gzipBytes": 21898,
+          "brotliBytes": 18557,
+          "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+        },
+        {
+          "file": "assets/enhancements-CzjjBMkt.js",
+          "type": "js",
+          "bytes": 162343,
+          "gzipBytes": 47000,
+          "brotliBytes": 40525,
+          "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+        },
+        {
+          "file": "assets/magaze-B7vU67eu.css",
+          "type": "css",
+          "bytes": 278,
+          "gzipBytes": 177,
+          "brotliBytes": 143,
+          "sha256": "56955525870e7839df379d1b6d23332d137a6244aa2f3cbfeaf8b91fe0c10959"
+        },
+        {
+          "file": "assets/magaze-DNUOo1br.js",
+          "type": "js",
+          "bytes": 6269,
+          "gzipBytes": 2180,
+          "brotliBytes": 1867,
+          "sha256": "06fa0c76b65d5c49593aa720360e18c3d0e35e6a8f7798f101a6f6f9743d7320"
+        },
+        {
+          "file": "assets/PhotoGallery-B_6VQnFA.css",
+          "type": "css",
+          "bytes": 7639,
+          "gzipBytes": 2156,
+          "brotliBytes": 1813,
+          "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+        },
+        {
+          "file": "assets/PhotoGallery-CTEbf5Zg.js",
+          "type": "js",
+          "bytes": 10083,
+          "gzipBytes": 3865,
+          "brotliBytes": 3382,
+          "sha256": "dbdd7cb8931dd16528eb2522550565fc623becc9d981f854536f370f770eb956"
+        },
+        {
+          "file": "assets/useScrollReveal-Bq0cUkQy.js",
+          "type": "js",
+          "bytes": 4764,
+          "gzipBytes": 2305,
+          "brotliBytes": 1935,
+          "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+        },
+        {
+          "file": "assets/VenueImage-ByovKXit.js",
+          "type": "js",
+          "bytes": 1096,
+          "gzipBytes": 665,
+          "brotliBytes": 577,
+          "sha256": "21fea98b52e58bce4bad32a5766772c30945276df5d63afd788c2ffeb10ddc74"
+        }
+      ],
+      "before": {
+        "url": "https://etnoselodukat.rs/smestaj/",
+        "bytes": 33701,
+        "sha256": "7138d1538cd09a8fba15053169d675bcaed7b291dbbdf494d101da249086d4a4",
+        "title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+        "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "canonical": "https://etnoselodukat.rs/smestaj/",
+        "h1": [
+          "Смештај у магазама. Предах код Обреновца."
+        ],
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Смештај у магазама. Предах код Обреновца."
+          },
+          {
+            "level": "h2",
+            "text": "Ноћење у Етно селу Дукат"
+          },
+          {
+            "level": "h3",
+            "text": "Магаза 1"
+          },
+          {
+            "level": "h3",
+            "text": "Магаза 2"
+          },
+          {
+            "level": "h3",
+            "text": "Магаза 3"
+          },
+          {
+            "level": "h2",
+            "text": "Галерија смештаја"
+          },
+          {
+            "level": "h2",
+            "text": "Ваш предах почиње једним позивом."
+          }
+        ],
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "theme-color": "#263c30",
+          "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+          "og:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+          "og:type": "website",
+          "og:site_name": "Етно село ДУКАТ",
+          "og:locale": "sr_RS",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+          "twitter:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+          "og:url": "https://etnoselodukat.rs/smestaj/",
+          "og:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+          "og:image:alt": "Етно село ДУКАТ",
+          "twitter:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp"
+        },
+        "htmlTag": "<html lang=\"sr\">",
+        "prerendered": true,
+        "mainPresent": true,
+        "imageCount": 10,
+        "imageMissingDimensions": [],
+        "hasNoscriptMenuFallback": true,
+        "linkedAssets": [
+          "/assets/enhancements-BQ88nrjP.js",
+          "/assets/useScrollReveal-Dqk7MABR.js",
+          "/assets/VenueImage-Ca_yDwrt.js",
+          "/assets/PhotoGallery-DMlpmnmv.js",
+          "/assets/magaze-CSFhiNS2.js",
+          "/assets/enhancements-BmLnNaKh.css",
+          "/assets/PhotoGallery-B_6VQnFA.css"
+        ],
+        "jsonLd": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": [
+                  "Restaurant",
+                  "LodgingBusiness"
+                ],
+                "@id": "https://etnoselodukat.rs/#business",
+                "name": "Етно село ДУКАТ",
+                "alternateName": [
+                  "Etno selo Dukat",
+                  "Etno selo Dukat - Етно село Дукат"
+                ],
+                "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+                "telephone": "+381640050106",
+                "email": "karatedubica@gmail.com",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Оскара Давича 24",
+                  "addressLocality": "Мислођин",
+                  "addressRegion": "Обреновац, Београд",
+                  "postalCode": "11500",
+                  "addressCountry": "RS"
+                },
+                "servesCuisine": "Српска домаћа кухиња",
+                "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+                "sameAs": [
+                  "https://www.instagram.com/etnoselodukat/",
+                  "https://www.tiktok.com/@etno.selo.dukat"
+                ],
+                "image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+                "url": "https://etnoselodukat.rs/",
+                "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://etnoselodukat.rs/#website",
+                "name": "Етно село ДУКАТ",
+                "inLanguage": "sr-Cyrl",
+                "publisher": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://etnoselodukat.rs/smestaj/#webpage",
+                "name": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+                "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+                "inLanguage": "sr-Cyrl",
+                "isPartOf": {
+                  "@id": "https://etnoselodukat.rs/#website"
+                },
+                "about": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/smestaj/"
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Почетна",
+                    "item": "https://etnoselodukat.rs/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Смештај",
+                    "item": "https://etnoselodukat.rs/smestaj/"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "cloudflareEmailObfuscation": false
+      }
+    },
+    {
+      "route": "/proslave/",
+      "file": "proslave/index.html",
+      "bytes": 32611,
+      "title": "Прославе у Мислођину код Обреновца | Етно село Дукат",
+      "description": "Сала за прославе до 70 гостију у Етно селу Дукат у Мислођину код Обреновца. Погледајте меније и позовите за договор о термину.",
+      "canonical": "https://etnoselodukat.rs/proslave/",
+      "robots": "index, follow, max-image-preview:large",
+      "lang": "sr",
+      "ogTitle": "Прославе у Мислођину код Обреновца | Етно село Дукат",
+      "ogDescription": "Сала за прославе до 70 гостију у Етно селу Дукат у Мислођину код Обреновца. Погледајте меније и позовите за договор о термину.",
+      "twitterTitle": "Прославе у Мислођину код Обреновца | Етно село Дукат",
+      "twitterDescription": "Сала за прославе до 70 гостију у Етно селу Дукат у Мислођину код Обреновца. Погледајте меније и позовите за договор о термину.",
+      "counts": {
+        "title": 1,
+        "description": 1,
+        "canonical": 1,
+        "h1": 1,
+        "images": 5,
+        "missingAlt": 0,
+        "decorativeAlt": 2
+      },
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Простор за прославе у Мислођину код Обреновца"
+        },
+        {
+          "level": "h2",
+          "text": "Сала за прославе до 70 гостију"
+        },
+        {
+          "level": "h2",
+          "text": "Менији и пиће за прославе"
+        },
+        {
+          "level": "h3",
+          "text": "Домаћа пића"
+        },
+        {
+          "level": "h3",
+          "text": "Мени 1"
+        },
+        {
+          "level": "h3",
+          "text": "Мени 2"
+        },
+        {
+          "level": "h3",
+          "text": "Мени 3"
+        },
+        {
+          "level": "h2",
+          "text": "Које врсте прослава организујемо"
+        },
+        {
+          "level": "h2",
+          "text": "Договор о термину и менију"
+        },
+        {
+          "level": "h2",
+          "text": "Смештај за госте прославе"
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "links": [
+        {
+          "href": "tel:+381640050106",
+          "text": "Договорите своју прославу"
+        },
+        {
+          "href": "/restoran/",
+          "text": "погледајте ресторан и јеловник"
+        },
+        {
+          "href": "/kontakt/",
+          "text": "контакт и локацију"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "/smestaj/",
+          "text": "Погледајте смештај и информације о резервацији"
+        },
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "https://www.google.com/maps/dir/?api=1&amp;destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+          "text": "Отворите Гугл мапе"
+        }
+      ],
+      "prerendered": true,
+      "mainTextCharacters": 3810,
+      "graphTypes": [
+        [
+          "Restaurant",
+          "LodgingBusiness"
+        ],
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "Service"
+      ],
+      "graphIds": [
+        "https://etnoselodukat.rs/#business",
+        "https://etnoselodukat.rs/#website",
+        "https://etnoselodukat.rs/proslave/#webpage",
+        "https://etnoselodukat.rs/proslave/#breadcrumb",
+        "https://etnoselodukat.rs/proslave/#service"
+      ],
+      "duplicateGraphIds": [],
+      "graph": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Restaurant",
+              "LodgingBusiness"
+            ],
+            "@id": "https://etnoselodukat.rs/#business",
+            "name": "Етно село Дукат",
+            "alternateName": "Etno selo Dukat",
+            "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+            "telephone": "+381640050106",
+            "email": "karatedubica@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Оскара Давича 24",
+              "addressLocality": "Мислођин",
+              "addressRegion": "Обреновац, Београд",
+              "postalCode": "11500",
+              "addressCountry": "RS"
+            },
+            "servesCuisine": "Српска домаћа кухиња",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+            "sameAs": [
+              "https://www.instagram.com/etnoselodukat/",
+              "https://www.tiktok.com/@etno.selo.dukat"
+            ],
+            "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+            "url": "https://etnoselodukat.rs/",
+            "hasMenu": {
+              "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://etnoselodukat.rs/#website",
+            "name": "Етно село Дукат",
+            "inLanguage": "sr-Cyrl",
+            "publisher": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://etnoselodukat.rs/proslave/#webpage",
+            "name": "Прославе у Мислођину код Обреновца | Етно село Дукат",
+            "description": "Сала за прославе до 70 гостију у Етно селу Дукат у Мислођину код Обреновца. Погледајте меније и позовите за договор о термину.",
+            "inLanguage": "sr-Cyrl",
+            "isPartOf": {
+              "@id": "https://etnoselodukat.rs/#website"
+            },
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "mainEntity": {
+              "@id": "https://etnoselodukat.rs/proslave/#service"
+            },
+            "url": "https://etnoselodukat.rs/proslave/",
+            "breadcrumb": {
+              "@id": "https://etnoselodukat.rs/proslave/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://etnoselodukat.rs/proslave/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Почетна",
+                "item": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Прославе",
+                "item": "https://etnoselodukat.rs/proslave/"
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://etnoselodukat.rs/proslave/#service",
+            "name": "Простор за прославе у Мислођину код Обреновца",
+            "description": "Организујте породичну прославу у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Ресторанска сала у етно амбијенту, домаћа кухиња и избор менија основа су договора за ваше окупљање.",
+            "provider": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/proslave/"
+          }
+        ]
+      },
+      "assets": [
+        {
+          "file": "assets/ContactSection-BWZa6LqW.css",
+          "type": "css",
+          "bytes": 376,
+          "gzipBytes": 209,
+          "brotliBytes": 144,
+          "sha256": "a98b20dbf99986c5b1666ff7dae710b00afd2a1691b8e9c9a4f838170877b0a3"
+        },
+        {
+          "file": "assets/ContactSection-DWeGAy4d.js",
+          "type": "js",
+          "bytes": 3526,
+          "gzipBytes": 1433,
+          "brotliBytes": 1211,
+          "sha256": "879c1a2ed65e7af0efb415dcfe324b122dc3e375d628ae1f028db1bb18d0b8f9"
+        },
+        {
+          "file": "assets/enhancements-BrHg_ltU.css",
+          "type": "css",
+          "bytes": 113115,
+          "gzipBytes": 21898,
+          "brotliBytes": 18557,
+          "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+        },
+        {
+          "file": "assets/enhancements-CzjjBMkt.js",
+          "type": "js",
+          "bytes": 162343,
+          "gzipBytes": 47000,
+          "brotliBytes": 40525,
+          "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+        },
+        {
+          "file": "assets/PhotoGallery-B_6VQnFA.css",
+          "type": "css",
+          "bytes": 7639,
+          "gzipBytes": 2156,
+          "brotliBytes": 1813,
+          "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+        },
+        {
+          "file": "assets/PhotoGallery-CTEbf5Zg.js",
+          "type": "js",
+          "bytes": 10083,
+          "gzipBytes": 3865,
+          "brotliBytes": 3382,
+          "sha256": "dbdd7cb8931dd16528eb2522550565fc623becc9d981f854536f370f770eb956"
+        },
+        {
+          "file": "assets/proslave-iWDM34VK.css",
+          "type": "css",
+          "bytes": 234,
+          "gzipBytes": 161,
+          "brotliBytes": 118,
+          "sha256": "ca607035e0aeb9b8277dcf2934ac7906e1977af5154b4fded2303f42f5e81783"
+        },
+        {
+          "file": "assets/proslave-NFWdIOWk.js",
+          "type": "js",
+          "bytes": 4504,
+          "gzipBytes": 1718,
+          "brotliBytes": 1465,
+          "sha256": "c49f7e72d62ceb56dd85d045d73cc1220ea3001a6252e609ba4aa124d8abcb5a"
+        },
+        {
+          "file": "assets/useScrollReveal-Bq0cUkQy.js",
+          "type": "js",
+          "bytes": 4764,
+          "gzipBytes": 2305,
+          "brotliBytes": 1935,
+          "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+        }
+      ],
+      "before": {
+        "url": "https://etnoselodukat.rs/proslave/",
+        "bytes": 26960,
+        "sha256": "25b414a3015b925c52c8a9d37c7044b03fecd2e3089964757ba52b69186ace30",
+        "title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+        "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "canonical": "https://etnoselodukat.rs/proslave/",
+        "h1": [
+          "Сала за прославе код Обреновца."
+        ],
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Сала за прославе код Обреновца."
+          },
+          {
+            "level": "h2",
+            "text": "Прославите заједно. Домаћински, од срца."
+          },
+          {
+            "level": "h3",
+            "text": "Понуда за прославе"
+          },
+          {
+            "level": "h2",
+            "text": "Лепо је кад нам дођете."
+          },
+          {
+            "level": "h3",
+            "text": "Где смо"
+          },
+          {
+            "level": "h3",
+            "text": "Чујемо се"
+          },
+          {
+            "level": "h3",
+            "text": "Радно време"
+          },
+          {
+            "level": "h3",
+            "text": "Пут води до доброг друштва."
+          }
+        ],
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "theme-color": "#263c30",
+          "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+          "og:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+          "og:type": "website",
+          "og:site_name": "Етно село ДУКАТ",
+          "og:locale": "sr_RS",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+          "twitter:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+          "og:url": "https://etnoselodukat.rs/proslave/",
+          "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+          "og:image:alt": "Етно село ДУКАТ",
+          "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+        },
+        "htmlTag": "<html lang=\"sr\">",
+        "prerendered": true,
+        "mainPresent": true,
+        "imageCount": 5,
+        "imageMissingDimensions": [],
+        "hasNoscriptMenuFallback": true,
+        "linkedAssets": [
+          "/assets/proslave-BdlM2Wt_.js",
+          "/assets/enhancements-BQ88nrjP.js",
+          "/assets/useScrollReveal-Dqk7MABR.js",
+          "/assets/PhotoGallery-DMlpmnmv.js",
+          "/assets/ContactSection-BR400wIe.js",
+          "/assets/enhancements-BmLnNaKh.css",
+          "/assets/PhotoGallery-B_6VQnFA.css"
+        ],
+        "jsonLd": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": [
+                  "Restaurant",
+                  "LodgingBusiness"
+                ],
+                "@id": "https://etnoselodukat.rs/#business",
+                "name": "Етно село ДУКАТ",
+                "alternateName": [
+                  "Etno selo Dukat",
+                  "Etno selo Dukat - Етно село Дукат"
+                ],
+                "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+                "telephone": "+381640050106",
+                "email": "karatedubica@gmail.com",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Оскара Давича 24",
+                  "addressLocality": "Мислођин",
+                  "addressRegion": "Обреновац, Београд",
+                  "postalCode": "11500",
+                  "addressCountry": "RS"
+                },
+                "servesCuisine": "Српска домаћа кухиња",
+                "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+                "sameAs": [
+                  "https://www.instagram.com/etnoselodukat/",
+                  "https://www.tiktok.com/@etno.selo.dukat"
+                ],
+                "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+                "url": "https://etnoselodukat.rs/",
+                "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://etnoselodukat.rs/#website",
+                "name": "Етно село ДУКАТ",
+                "inLanguage": "sr-Cyrl",
+                "publisher": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://etnoselodukat.rs/proslave/#webpage",
+                "name": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+                "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+                "inLanguage": "sr-Cyrl",
+                "isPartOf": {
+                  "@id": "https://etnoselodukat.rs/#website"
+                },
+                "about": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/proslave/"
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Почетна",
+                    "item": "https://etnoselodukat.rs/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Прославе",
+                    "item": "https://etnoselodukat.rs/proslave/"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "cloudflareEmailObfuscation": false
+      }
+    },
+    {
+      "route": "/kontakt/",
+      "file": "kontakt/index.html",
+      "bytes": 18208,
+      "title": "Контакт и резервације | Етно село Дукат, Мислођин",
+      "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за резервације и отворите упутства за долазак на Гугл мапама.",
+      "canonical": "https://etnoselodukat.rs/kontakt/",
+      "robots": "index, follow, max-image-preview:large",
+      "lang": "sr",
+      "ogTitle": "Контакт и резервације | Етно село Дукат, Мислођин",
+      "ogDescription": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за резервације и отворите упутства за долазак на Гугл мапама.",
+      "twitterTitle": "Контакт и резервације | Етно село Дукат, Мислођин",
+      "twitterDescription": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за резервације и отворите упутства за долазак на Гугл мапама.",
+      "counts": {
+        "title": 1,
+        "description": 1,
+        "canonical": 1,
+        "h1": 1,
+        "images": 2,
+        "missingAlt": 0,
+        "decorativeAlt": 0
+      },
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Контакт и резервације"
+        },
+        {
+          "level": "h2",
+          "text": "Позовите Етно село Дукат"
+        },
+        {
+          "level": "h2",
+          "text": "Адреса и долазак у Мислођин"
+        },
+        {
+          "level": "h2",
+          "text": "Резервације ресторана, смештаја и прослава"
+        },
+        {
+          "level": "h2",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "links": [
+        {
+          "href": "tel:+381640050106",
+          "text": "+381 64 005 0106"
+        },
+        {
+          "href": "mailto:karatedubica@gmail.com",
+          "text": "karatedubica@gmail.com"
+        },
+        {
+          "href": "/restoran/",
+          "text": "јеловник ресторана"
+        },
+        {
+          "href": "/smestaj/",
+          "text": "понуду смештаја"
+        },
+        {
+          "href": "/proslave/",
+          "text": "меније за прославе"
+        },
+        {
+          "href": "https://www.google.com/maps/dir/?api=1&amp;destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+          "text": "Отворите Гугл мапе"
+        }
+      ],
+      "prerendered": true,
+      "mainTextCharacters": 1100,
+      "graphTypes": [
+        [
+          "Restaurant",
+          "LodgingBusiness"
+        ],
+        "WebSite",
+        "ContactPage",
+        "BreadcrumbList"
+      ],
+      "graphIds": [
+        "https://etnoselodukat.rs/#business",
+        "https://etnoselodukat.rs/#website",
+        "https://etnoselodukat.rs/kontakt/#webpage",
+        "https://etnoselodukat.rs/kontakt/#breadcrumb"
+      ],
+      "duplicateGraphIds": [],
+      "graph": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Restaurant",
+              "LodgingBusiness"
+            ],
+            "@id": "https://etnoselodukat.rs/#business",
+            "name": "Етно село Дукат",
+            "alternateName": "Etno selo Dukat",
+            "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+            "telephone": "+381640050106",
+            "email": "karatedubica@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Оскара Давича 24",
+              "addressLocality": "Мислођин",
+              "addressRegion": "Обреновац, Београд",
+              "postalCode": "11500",
+              "addressCountry": "RS"
+            },
+            "servesCuisine": "Српска домаћа кухиња",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=%D0%95%D1%82%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%94%D1%83%D0%BA%D0%B0%D1%82%2C%20%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%B0%20%D0%94%D0%B0%D0%B2%D0%B8%D1%87%D0%B0%2024%2C%20%D0%9C%D0%B8%D1%81%D0%BB%D0%BE%D1%92%D0%B8%D0%BD%2011500%2C%20%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B0",
+            "sameAs": [
+              "https://www.instagram.com/etnoselodukat/",
+              "https://www.tiktok.com/@etno.selo.dukat"
+            ],
+            "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-b11e2f362b-1186.webp",
+            "url": "https://etnoselodukat.rs/",
+            "hasMenu": {
+              "@id": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://etnoselodukat.rs/#website",
+            "name": "Етно село Дукат",
+            "inLanguage": "sr-Cyrl",
+            "publisher": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/"
+          },
+          {
+            "@type": "ContactPage",
+            "@id": "https://etnoselodukat.rs/kontakt/#webpage",
+            "name": "Контакт и резервације | Етно село Дукат, Мислођин",
+            "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за резервације и отворите упутства за долазак на Гугл мапама.",
+            "inLanguage": "sr-Cyrl",
+            "isPartOf": {
+              "@id": "https://etnoselodukat.rs/#website"
+            },
+            "about": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "mainEntity": {
+              "@id": "https://etnoselodukat.rs/#business"
+            },
+            "url": "https://etnoselodukat.rs/kontakt/",
+            "breadcrumb": {
+              "@id": "https://etnoselodukat.rs/kontakt/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://etnoselodukat.rs/kontakt/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Почетна",
+                "item": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Контакт",
+                "item": "https://etnoselodukat.rs/kontakt/"
+              }
+            ]
+          }
+        ]
+      },
+      "assets": [
+        {
+          "file": "assets/ContactSection-BWZa6LqW.css",
+          "type": "css",
+          "bytes": 376,
+          "gzipBytes": 209,
+          "brotliBytes": 144,
+          "sha256": "a98b20dbf99986c5b1666ff7dae710b00afd2a1691b8e9c9a4f838170877b0a3"
+        },
+        {
+          "file": "assets/ContactSection-DWeGAy4d.js",
+          "type": "js",
+          "bytes": 3526,
+          "gzipBytes": 1433,
+          "brotliBytes": 1211,
+          "sha256": "879c1a2ed65e7af0efb415dcfe324b122dc3e375d628ae1f028db1bb18d0b8f9"
+        },
+        {
+          "file": "assets/enhancements-BrHg_ltU.css",
+          "type": "css",
+          "bytes": 113115,
+          "gzipBytes": 21898,
+          "brotliBytes": 18557,
+          "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+        },
+        {
+          "file": "assets/enhancements-CzjjBMkt.js",
+          "type": "js",
+          "bytes": 162343,
+          "gzipBytes": 47000,
+          "brotliBytes": 40525,
+          "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+        },
+        {
+          "file": "assets/kontakt-2WUmtxZn.js",
+          "type": "js",
+          "bytes": 909,
+          "gzipBytes": 563,
+          "brotliBytes": 497,
+          "sha256": "47b2733cc18a6efa6d4116a5933d981c0e59a270855c9ddd83aabd3ebc08905d"
+        },
+        {
+          "file": "assets/useScrollReveal-Bq0cUkQy.js",
+          "type": "js",
+          "bytes": 4764,
+          "gzipBytes": 2305,
+          "brotliBytes": 1935,
+          "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+        }
+      ],
+      "before": {
+        "url": "https://etnoselodukat.rs/kontakt/",
+        "bytes": 14145,
+        "sha256": "b1fffa6330bbd4c680f2b6be3a34cebcf596182ef586a46984a19fc5ca7317dc",
+        "title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+        "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "canonical": "https://etnoselodukat.rs/kontakt/",
+        "h1": [
+          "Контакт и локација у Мислођину."
+        ],
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Контакт и локација у Мислођину."
+          },
+          {
+            "level": "h2",
+            "text": "Лепо је кад нам дођете."
+          },
+          {
+            "level": "h3",
+            "text": "Где смо"
+          },
+          {
+            "level": "h3",
+            "text": "Чујемо се"
+          },
+          {
+            "level": "h3",
+            "text": "Радно време"
+          },
+          {
+            "level": "h3",
+            "text": "Пут води до доброг друштва."
+          }
+        ],
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "theme-color": "#263c30",
+          "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+          "og:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+          "og:type": "website",
+          "og:site_name": "Етно село ДУКАТ",
+          "og:locale": "sr_RS",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+          "twitter:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+          "og:url": "https://etnoselodukat.rs/kontakt/",
+          "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+          "og:image:alt": "Етно село ДУКАТ",
+          "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+        },
+        "htmlTag": "<html lang=\"sr\">",
+        "prerendered": true,
+        "mainPresent": true,
+        "imageCount": 2,
+        "imageMissingDimensions": [],
+        "hasNoscriptMenuFallback": true,
+        "linkedAssets": [
+          "/assets/kontakt-2kdrexFS.js",
+          "/assets/enhancements-BQ88nrjP.js",
+          "/assets/useScrollReveal-Dqk7MABR.js",
+          "/assets/ContactSection-BR400wIe.js",
+          "/assets/enhancements-BmLnNaKh.css"
+        ],
+        "jsonLd": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": [
+                  "Restaurant",
+                  "LodgingBusiness"
+                ],
+                "@id": "https://etnoselodukat.rs/#business",
+                "name": "Етно село ДУКАТ",
+                "alternateName": [
+                  "Etno selo Dukat",
+                  "Etno selo Dukat - Етно село Дукат"
+                ],
+                "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+                "telephone": "+381640050106",
+                "email": "karatedubica@gmail.com",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Оскара Давича 24",
+                  "addressLocality": "Мислођин",
+                  "addressRegion": "Обреновац, Београд",
+                  "postalCode": "11500",
+                  "addressCountry": "RS"
+                },
+                "servesCuisine": "Српска домаћа кухиња",
+                "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+                "sameAs": [
+                  "https://www.instagram.com/etnoselodukat/",
+                  "https://www.tiktok.com/@etno.selo.dukat"
+                ],
+                "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+                "url": "https://etnoselodukat.rs/",
+                "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://etnoselodukat.rs/#website",
+                "name": "Етно село ДУКАТ",
+                "inLanguage": "sr-Cyrl",
+                "publisher": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/"
+              },
+              {
+                "@type": "ContactPage",
+                "@id": "https://etnoselodukat.rs/kontakt/#webpage",
+                "name": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+                "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+                "inLanguage": "sr-Cyrl",
+                "isPartOf": {
+                  "@id": "https://etnoselodukat.rs/#website"
+                },
+                "about": {
+                  "@id": "https://etnoselodukat.rs/#business"
+                },
+                "url": "https://etnoselodukat.rs/kontakt/"
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Почетна",
+                    "item": "https://etnoselodukat.rs/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Контакт",
+                    "item": "https://etnoselodukat.rs/kontakt/"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "cloudflareEmailObfuscation": false
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "file": "assets/ContactSection-BWZa6LqW.css",
+      "type": "css",
+      "bytes": 376,
+      "gzipBytes": 209,
+      "brotliBytes": 144,
+      "sha256": "a98b20dbf99986c5b1666ff7dae710b00afd2a1691b8e9c9a4f838170877b0a3"
+    },
+    {
+      "file": "assets/ContactSection-DWeGAy4d.js",
+      "type": "js",
+      "bytes": 3526,
+      "gzipBytes": 1433,
+      "brotliBytes": 1211,
+      "sha256": "879c1a2ed65e7af0efb415dcfe324b122dc3e375d628ae1f028db1bb18d0b8f9"
+    },
+    {
+      "file": "assets/enhancements-BrHg_ltU.css",
+      "type": "css",
+      "bytes": 113115,
+      "gzipBytes": 21898,
+      "brotliBytes": 18557,
+      "sha256": "d112453ba60faa4f855b62f253483bbedf4a095e7670cc6dd2b2e81ae0a42aea"
+    },
+    {
+      "file": "assets/enhancements-CzjjBMkt.js",
+      "type": "js",
+      "bytes": 162343,
+      "gzipBytes": 47000,
+      "brotliBytes": 40525,
+      "sha256": "f8929d91828f21a3fb7964b4a42840766e4463a1e84f36892de91623ed0364ea"
+    },
+    {
+      "file": "assets/kontakt-2WUmtxZn.js",
+      "type": "js",
+      "bytes": 909,
+      "gzipBytes": 563,
+      "brotliBytes": 497,
+      "sha256": "47b2733cc18a6efa6d4116a5933d981c0e59a270855c9ddd83aabd3ebc08905d"
+    },
+    {
+      "file": "assets/magaze-B7vU67eu.css",
+      "type": "css",
+      "bytes": 278,
+      "gzipBytes": 177,
+      "brotliBytes": 143,
+      "sha256": "56955525870e7839df379d1b6d23332d137a6244aa2f3cbfeaf8b91fe0c10959"
+    },
+    {
+      "file": "assets/magaze-DNUOo1br.js",
+      "type": "js",
+      "bytes": 6269,
+      "gzipBytes": 2180,
+      "brotliBytes": 1867,
+      "sha256": "06fa0c76b65d5c49593aa720360e18c3d0e35e6a8f7798f101a6f6f9743d7320"
+    },
+    {
+      "file": "assets/main-5acanTuE.js",
+      "type": "js",
+      "bytes": 7030,
+      "gzipBytes": 2746,
+      "brotliBytes": 2299,
+      "sha256": "1c9275265120c7a152730a33273fb6647910d7bbb1c74ac511989c8f09f44b9b"
+    },
+    {
+      "file": "assets/notFound-B4ewc4gP.js",
+      "type": "js",
+      "bytes": 1794,
+      "gzipBytes": 952,
+      "brotliBytes": 772,
+      "sha256": "20c5e29295a935f4fc8574df206a44a0e4b2d10a8ffb766bf53c9b2d3173d917"
+    },
+    {
+      "file": "assets/notFound-qbf2CsPt.css",
+      "type": "css",
+      "bytes": 1720,
+      "gzipBytes": 588,
+      "brotliBytes": 470,
+      "sha256": "ab4f60e3bf985311b4a6b05e7d0a56b3b878732794f091014eec138ccb3e6bd3"
+    },
+    {
+      "file": "assets/PhotoGallery-B_6VQnFA.css",
+      "type": "css",
+      "bytes": 7639,
+      "gzipBytes": 2156,
+      "brotliBytes": 1813,
+      "sha256": "7144be3bee8730e1f7bb8c971906654662c4cd3d8d50eff447d45b034e0e2d58"
+    },
+    {
+      "file": "assets/PhotoGallery-CTEbf5Zg.js",
+      "type": "js",
+      "bytes": 10083,
+      "gzipBytes": 3865,
+      "brotliBytes": 3382,
+      "sha256": "dbdd7cb8931dd16528eb2522550565fc623becc9d981f854536f370f770eb956"
+    },
+    {
+      "file": "assets/proslave-iWDM34VK.css",
+      "type": "css",
+      "bytes": 234,
+      "gzipBytes": 161,
+      "brotliBytes": 118,
+      "sha256": "ca607035e0aeb9b8277dcf2934ac7906e1977af5154b4fded2303f42f5e81783"
+    },
+    {
+      "file": "assets/proslave-NFWdIOWk.js",
+      "type": "js",
+      "bytes": 4504,
+      "gzipBytes": 1718,
+      "brotliBytes": 1465,
+      "sha256": "c49f7e72d62ceb56dd85d045d73cc1220ea3001a6252e609ba4aa124d8abcb5a"
+    },
+    {
+      "file": "assets/restoran-CB2toxLN.css",
+      "type": "css",
+      "bytes": 4751,
+      "gzipBytes": 1371,
+      "brotliBytes": 1129,
+      "sha256": "751bed128e93e375408d25694bf3bf5730c738f9a68b59efdc6ecce5cd0160c5"
+    },
+    {
+      "file": "assets/restoran-D4KTBTdK.js",
+      "type": "js",
+      "bytes": 11698,
+      "gzipBytes": 4089,
+      "brotliBytes": 3510,
+      "sha256": "1061cf1e050daa790e6136f3f627d4c33867b4778b433413668ebbe6742da587"
+    },
+    {
+      "file": "assets/useScrollReveal-Bq0cUkQy.js",
+      "type": "js",
+      "bytes": 4764,
+      "gzipBytes": 2305,
+      "brotliBytes": 1935,
+      "sha256": "c7a25d48853fb149b59da3dd250da2385c3f398b0ef982b4ba91ad4337617229"
+    },
+    {
+      "file": "assets/VenueImage-ByovKXit.js",
+      "type": "js",
+      "bytes": 1096,
+      "gzipBytes": 665,
+      "brotliBytes": 577,
+      "sha256": "21fea98b52e58bce4bad32a5766772c30945276df5d63afd788c2ffeb10ddc74"
+    },
+    {
+      "file": "assets/WednesdayOffer-DJqcRH45.js",
+      "type": "js",
+      "bytes": 1467,
+      "gzipBytes": 872,
+      "brotliBytes": 721,
+      "sha256": "432c2efc5bf1c0b605129c14521847e67200b660719d67e4646c4a7acbd4c2f9"
+    }
+  ],
+  "totals": {
+    "before": {
+      "js": {
+        "bytes": 206718,
+        "gzipBytes": 65436,
+        "brotliBytes": 56285
+      },
+      "css": {
+        "bytes": 126031,
+        "gzipBytes": 25590,
+        "brotliBytes": 21753
+      }
+    },
+    "after": {
+      "js": {
+        "bytes": 215483,
+        "gzipBytes": 68388,
+        "brotliBytes": 58761
+      },
+      "css": {
+        "bytes": 128113,
+        "gzipBytes": 26560,
+        "brotliBytes": 22374
+      }
+    }
+  },
+  "linked": [
+    {
+      "route": "/",
+      "before": {
+        "js": {
+          "bytes": 183259,
+          "gzipBytes": 55902,
+          "brotliBytes": 48255
+        },
+        "css": {
+          "bytes": 119882,
+          "gzipBytes": 23727,
+          "brotliBytes": 20246
+        }
+      },
+      "after": {
+        "js": {
+          "bytes": 190309,
+          "gzipBytes": 58886,
+          "brotliBytes": 50650
+        },
+        "css": {
+          "bytes": 121130,
+          "gzipBytes": 24263,
+          "brotliBytes": 20514
+        }
+      }
+    },
+    {
+      "route": "/restoran/",
+      "before": {
+        "js": {
+          "bytes": 185933,
+          "gzipBytes": 56279,
+          "brotliBytes": 48633
+        },
+        "css": {
+          "bytes": 124311,
+          "gzipBytes": 25002,
+          "brotliBytes": 21286
+        }
+      },
+      "after": {
+        "js": {
+          "bytes": 193881,
+          "gzipBytes": 59564,
+          "brotliBytes": 51284
+        },
+        "css": {
+          "bytes": 125881,
+          "gzipBytes": 25634,
+          "brotliBytes": 21643
+        }
+      }
+    },
+    {
+      "route": "/smestaj/",
+      "before": {
+        "js": {
+          "bytes": 178746,
+          "gzipBytes": 53813,
+          "brotliBytes": 46490
+        },
+        "css": {
+          "bytes": 119882,
+          "gzipBytes": 23727,
+          "brotliBytes": 20246
+        }
+      },
+      "after": {
+        "js": {
+          "bytes": 184555,
+          "gzipBytes": 56015,
+          "brotliBytes": 48286
+        },
+        "css": {
+          "bytes": 121032,
+          "gzipBytes": 24231,
+          "brotliBytes": 20513
+        }
+      }
+    },
+    {
+      "route": "/proslave/",
+      "before": {
+        "js": {
+          "bytes": 177500,
+          "gzipBytes": 53245,
+          "brotliBytes": 46017
+        },
+        "css": {
+          "bytes": 119882,
+          "gzipBytes": 23727,
+          "brotliBytes": 20246
+        }
+      },
+      "after": {
+        "js": {
+          "bytes": 185220,
+          "gzipBytes": 56321,
+          "brotliBytes": 48518
+        },
+        "css": {
+          "bytes": 121364,
+          "gzipBytes": 24424,
+          "brotliBytes": 20632
+        }
+      }
+    },
+    {
+      "route": "/kontakt/",
+      "before": {
+        "js": {
+          "bytes": 164968,
+          "gzipBytes": 48542,
+          "brotliBytes": 41917
+        },
+        "css": {
+          "bytes": 112243,
+          "gzipBytes": 21580,
+          "brotliBytes": 18433
+        }
+      },
+      "after": {
+        "js": {
+          "bytes": 171542,
+          "gzipBytes": 51301,
+          "brotliBytes": 44168
+        },
+        "css": {
+          "bytes": 113491,
+          "gzipBytes": 22107,
+          "brotliBytes": 18701
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "source": "images/celebration-offer.jpg",
+      "variants": [
+        {
+          "width": 640,
+          "height": 960,
+          "src": "images/optimized/celebration-offer-8ae16795be-640.webp",
+          "encoding": "q88",
+          "bytes": 253642,
+          "savedBytes": null
+        },
+        {
+          "width": 960,
+          "height": 1440,
+          "src": "images/optimized/celebration-offer-8ae16795be-960.webp",
+          "encoding": "q88",
+          "bytes": 488554,
+          "savedBytes": null
+        },
+        {
+          "width": 1024,
+          "height": 1536,
+          "src": "images/optimized/celebration-offer-8ae16795be-1024.webp",
+          "encoding": "q88",
+          "bytes": 474924,
+          "beforeBytes": 2025188,
+          "savedBytes": 1550264
+        }
+      ]
+    },
+    {
+      "source": "images/dukat-banner-optimized.webp",
+      "variants": [
+        {
+          "width": 160,
+          "height": 179,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-160.webp",
+          "encoding": "q76",
+          "bytes": 11756,
+          "beforeBytes": 13346,
+          "savedBytes": 1590
+        },
+        {
+          "width": 320,
+          "height": 358,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-320.webp",
+          "encoding": "q76",
+          "bytes": 46088,
+          "beforeBytes": 51084,
+          "savedBytes": 4996
+        },
+        {
+          "width": 480,
+          "height": 537,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-480.webp",
+          "encoding": "q76",
+          "bytes": 99116,
+          "beforeBytes": 111382,
+          "savedBytes": 12266
+        },
+        {
+          "width": 640,
+          "height": 716,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-640.webp",
+          "encoding": "q76",
+          "bytes": 166334,
+          "beforeBytes": 185722,
+          "savedBytes": 19388
+        },
+        {
+          "width": 768,
+          "height": 859,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-768.webp",
+          "encoding": "q76",
+          "bytes": 223420,
+          "beforeBytes": 252726,
+          "savedBytes": 29306
+        },
+        {
+          "width": 960,
+          "height": 1073,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-960.webp",
+          "encoding": "q76",
+          "bytes": 311648,
+          "beforeBytes": 351090,
+          "savedBytes": 39442
+        },
+        {
+          "width": 1186,
+          "height": 1326,
+          "src": "images/optimized/dukat-banner-optimized-b11e2f362b-1186.webp",
+          "encoding": "q76",
+          "bytes": 500658,
+          "beforeBytes": 571382,
+          "savedBytes": 70724
+        }
+      ]
+    },
+    {
+      "source": "images/restaurant-homestead-watermark.png",
+      "variants": [
+        {
+          "width": 640,
+          "height": 320,
+          "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-640.webp",
+          "encoding": "q80",
+          "bytes": 110500,
+          "savedBytes": null
+        },
+        {
+          "width": 960,
+          "height": 480,
+          "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-960.webp",
+          "encoding": "q80",
+          "bytes": 243084,
+          "savedBytes": null
+        },
+        {
+          "width": 1440,
+          "height": 720,
+          "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-1440.webp",
+          "encoding": "q80",
+          "bytes": 536510,
+          "beforeBytes": 1648210,
+          "savedBytes": 1111700
+        }
+      ]
+    },
+    {
+      "source": "images/stay-hero-blue-cottage.png",
+      "variants": [
+        {
+          "width": 160,
+          "height": 240,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-160.webp",
+          "encoding": "q76",
+          "bytes": 17224,
+          "beforeBytes": 19090,
+          "savedBytes": 1866
+        },
+        {
+          "width": 320,
+          "height": 480,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-320.webp",
+          "encoding": "q76",
+          "bytes": 65694,
+          "beforeBytes": 73554,
+          "savedBytes": 7860
+        },
+        {
+          "width": 480,
+          "height": 720,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-480.webp",
+          "encoding": "q76",
+          "bytes": 135304,
+          "beforeBytes": 152268,
+          "savedBytes": 16964
+        },
+        {
+          "width": 640,
+          "height": 960,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-640.webp",
+          "encoding": "q76",
+          "bytes": 212344,
+          "beforeBytes": 239618,
+          "savedBytes": 27274
+        },
+        {
+          "width": 768,
+          "height": 1152,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-768.webp",
+          "encoding": "q76",
+          "bytes": 277418,
+          "beforeBytes": 315326,
+          "savedBytes": 37908
+        },
+        {
+          "width": 960,
+          "height": 1440,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-960.webp",
+          "encoding": "q76",
+          "bytes": 372518,
+          "beforeBytes": 422974,
+          "savedBytes": 50456
+        },
+        {
+          "width": 1024,
+          "height": 1536,
+          "src": "images/optimized/stay-hero-blue-cottage-b00de94901-1024.webp",
+          "encoding": "q76",
+          "bytes": 409164,
+          "beforeBytes": 467714,
+          "savedBytes": 58550
+        }
+      ]
+    },
+    {
+      "source": "images/wednesday-poster-sharp-v2.webp",
+      "variants": [
+        {
+          "width": 160,
+          "height": 227,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-160.webp",
+          "encoding": "q90",
+          "bytes": 20016,
+          "beforeBytes": 64346,
+          "savedBytes": 44330
+        },
+        {
+          "width": 320,
+          "height": 454,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-320.webp",
+          "encoding": "q90",
+          "bytes": 64228,
+          "beforeBytes": 217874,
+          "savedBytes": 153646
+        },
+        {
+          "width": 480,
+          "height": 682,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-480.webp",
+          "encoding": "q90",
+          "bytes": 117632,
+          "beforeBytes": 454734,
+          "savedBytes": 337102
+        },
+        {
+          "width": 640,
+          "height": 909,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-640.webp",
+          "encoding": "q90",
+          "bytes": 180950,
+          "beforeBytes": 743436,
+          "savedBytes": 562486
+        },
+        {
+          "width": 768,
+          "height": 1091,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-768.webp",
+          "encoding": "q90",
+          "bytes": 234556,
+          "beforeBytes": 1026722,
+          "savedBytes": 792166
+        },
+        {
+          "width": 960,
+          "height": 1363,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-960.webp",
+          "encoding": "q90",
+          "bytes": 305380,
+          "beforeBytes": 1515910,
+          "savedBytes": 1210530
+        },
+        {
+          "width": 1052,
+          "height": 1494,
+          "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-1052.webp",
+          "encoding": "q90",
+          "bytes": 373090,
+          "beforeBytes": 1887320,
+          "savedBytes": 1514230
+        }
+      ]
+    },
+    {
+      "source": "images/wednesday-poster.webp",
+      "variants": [
+        {
+          "width": 160,
+          "height": 227,
+          "src": "images/optimized/wednesday-poster-f4e4d391c9-160.webp",
+          "encoding": "lossless",
+          "bytes": 62122,
+          "beforeBytes": 62122,
+          "savedBytes": 0
+        },
+        {
+          "width": 320,
+          "height": 454,
+          "src": "images/optimized/wednesday-poster-f4e4d391c9-320.webp",
+          "encoding": "lossless",
+          "bytes": 203526,
+          "beforeBytes": 203526,
+          "savedBytes": 0
+        },
+        {
+          "width": 456,
+          "height": 647,
+          "src": "images/optimized/wednesday-poster-f4e4d391c9-456.webp",
+          "encoding": "lossless",
+          "bytes": 392752,
+          "beforeBytes": 392752,
+          "savedBytes": 0
+        }
+      ]
+    }
+  ],
+  "note": "Asset sums are build inventory / HTML-linked assets, not browser transfer, coverage or CWV."
+}

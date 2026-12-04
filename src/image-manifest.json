@@ -273,10 +273,22 @@
   ],
   "images/celebration-offer.jpg": [
     {
+      "width": 640,
+      "height": 960,
+      "src": "images/optimized/celebration-offer-8ae16795be-640.webp",
+      "encoding": "q88"
+    },
+    {
+      "width": 960,
+      "height": 1440,
+      "src": "images/optimized/celebration-offer-8ae16795be-960.webp",
+      "encoding": "q88"
+    },
+    {
       "width": 1024,
       "height": 1536,
-      "src": "images/optimized/celebration-offer-38fe9c12c0-1024.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/celebration-offer-8ae16795be-1024.webp",
+      "encoding": "q88"
     }
   ],
   "images/celebrations/celebration-interior-01-natural.png": [
@@ -633,44 +645,44 @@
     {
       "width": 160,
       "height": 179,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-160.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-160.webp",
+      "encoding": "q76"
     },
     {
       "width": 320,
       "height": 358,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-320.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-320.webp",
+      "encoding": "q76"
     },
     {
       "width": 480,
       "height": 537,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-480.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-480.webp",
+      "encoding": "q76"
     },
     {
       "width": 640,
       "height": 716,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-640.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-640.webp",
+      "encoding": "q76"
     },
     {
       "width": 768,
       "height": 859,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-768.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-768.webp",
+      "encoding": "q76"
     },
     {
       "width": 960,
       "height": 1073,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-960.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-960.webp",
+      "encoding": "q76"
     },
     {
       "width": 1186,
       "height": 1326,
-      "src": "images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
-      "encoding": "q80"
+      "src": "images/optimized/dukat-banner-optimized-b11e2f362b-1186.webp",
+      "encoding": "q76"
     }
   ],
   "images/dukat-fotografija-01.jpg": [
@@ -2347,10 +2359,22 @@
   ],
   "images/restaurant-homestead-watermark.png": [
     {
+      "width": 640,
+      "height": 320,
+      "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-640.webp",
+      "encoding": "q80"
+    },
+    {
+      "width": 960,
+      "height": 480,
+      "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-960.webp",
+      "encoding": "q80"
+    },
+    {
       "width": 1440,
       "height": 720,
-      "src": "images/optimized/restaurant-homestead-watermark-a2748e48ee-1440.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/restaurant-homestead-watermark-9c3d0269a2-1440.webp",
+      "encoding": "q80"
     }
   ],
   "images/retouched/celebration-gallery-1-contrast-v3.png": [
@@ -2533,88 +2557,88 @@
     {
       "width": 160,
       "height": 240,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-160.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-160.webp",
+      "encoding": "q76"
     },
     {
       "width": 320,
       "height": 480,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-320.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-320.webp",
+      "encoding": "q76"
     },
     {
       "width": 480,
       "height": 720,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-480.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-480.webp",
+      "encoding": "q76"
     },
     {
       "width": 640,
       "height": 960,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-640.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-640.webp",
+      "encoding": "q76"
     },
     {
       "width": 768,
       "height": 1152,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-768.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-768.webp",
+      "encoding": "q76"
     },
     {
       "width": 960,
       "height": 1440,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-960.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-960.webp",
+      "encoding": "q76"
     },
     {
       "width": 1024,
       "height": 1536,
-      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
-      "encoding": "q80"
+      "src": "images/optimized/stay-hero-blue-cottage-b00de94901-1024.webp",
+      "encoding": "q76"
     }
   ],
   "images/wednesday-poster-sharp-v2.webp": [
     {
       "width": 160,
       "height": 227,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-160.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-160.webp",
+      "encoding": "q90"
     },
     {
       "width": 320,
       "height": 454,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-320.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-320.webp",
+      "encoding": "q90"
     },
     {
       "width": 480,
       "height": 682,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-480.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-480.webp",
+      "encoding": "q90"
     },
     {
       "width": 640,
       "height": 909,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-640.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-640.webp",
+      "encoding": "q90"
     },
     {
       "width": 768,
       "height": 1091,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-768.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-768.webp",
+      "encoding": "q90"
     },
     {
       "width": 960,
       "height": 1363,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-960.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-960.webp",
+      "encoding": "q90"
     },
     {
       "width": 1052,
       "height": 1494,
-      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-1052.webp",
-      "encoding": "lossless"
+      "src": "images/optimized/wednesday-poster-sharp-v2-2bc54739da-1052.webp",
+      "encoding": "q90"
     }
   ],
   "images/wednesday-poster.webp": [

@@ -27,12 +27,13 @@ function move(step) {
   >
     <div class="wrap">
       <div class="animal-intro">
-        <p class="eyebrow">НАШЕ ЖИВОТИЊЕ</p>
+        <p class="eyebrow">{{ copy.activities.eyebrow }}</p>
         <h2 id="activities-heading">{{ copy.activities.title }}</h2>
         <p>{{ copy.activities.description }}</p>
       </div>
 
-      <div class="animal-carousel" role="region" aria-label="Галерија животиња">
+      <h3 id="animals-heading" class="animal-group-heading">{{ copy.activities.animalsTitle }}</h3>
+      <div class="animal-carousel" role="region" aria-labelledby="animals-heading">
         <button
           class="animal-arrow animal-arrow--previous"
           type="button"
@@ -56,7 +57,7 @@ function move(step) {
                 <span class="animal-feature-icon">
                   <IconSymbol :name="animal.icon" />
                 </span>
-                <h3>{{ animal.name }}</h3>
+                <h4>{{ animal.name }}</h4>
                 <p>{{ animal.description }}</p>
               </div>
             </article>
@@ -87,7 +88,7 @@ function move(step) {
     <div class="playground-gallery" aria-labelledby="playground-heading">
       <div class="playground-heading wrap">
           <p class="eyebrow"><IconSymbol name="playground" /> МЕСТО ЗА ИГРУ</p>
-          <h3 id="playground-heading">Мале авантуре у башти.</h3>
+          <h3 id="playground-heading">{{ copy.activities.playgroundTitle }}</h3>
           <p>Простор за игру, забаву и истраживање природе.</p>
         </div>
       <PhotoGallery

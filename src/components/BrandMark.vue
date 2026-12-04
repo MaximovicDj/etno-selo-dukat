@@ -1,5 +1,6 @@
 <script setup>
 import ResponsiveImage from './ResponsiveImage.vue';
+import { venue } from '../content';
 </script>
 
 <template>
@@ -9,7 +10,7 @@ import ResponsiveImage from './ResponsiveImage.vue';
       source="images/dukat-logo-enhanced.png"
       sizes="(max-width: 599px) 64px, 74px"
       eager
-      alt="Етно село Дукат"
+      :alt="venue.name"
     />
     <span class="brand-words">
       <span class="brand-small">ЕТНО СЕЛО</span>

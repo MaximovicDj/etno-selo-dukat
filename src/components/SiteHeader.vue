@@ -2,7 +2,7 @@
 import { ref, onMounted, onUnmounted } from "vue";
 import BrandMark from "./BrandMark.vue";
 import IconSymbol from "./IconSymbol.vue";
-import { copy, venue } from "../content";
+import { copy, venue, navigation } from "../content";
 
 const props = defineProps({
   current: { type: String, default: "home" },
@@ -10,14 +10,6 @@ const props = defineProps({
 });
 
 const root = () => (props.depth ? ".." : ".");
-
-const navigation = [
-  { id: "home", href: `${root()}/`, label: "Почетна" },
-  { id: "restaurant", href: `${root()}/restoran/`, label: "Ресторан" },
-  { id: "stay", href: `${root()}/smestaj/`, label: "Смештај" },
-  { id: "celebrations", href: `${root()}/proslave/`, label: "Прославе" },
-  { id: "contact", href: `${root()}/kontakt/`, label: "Контакт" },
-];
 
 const open = ref(false);
 const toggle = ref(null);
@@ -31,6 +23,10 @@ function close(event) {
 
 function desktop(event) {
   if (event.matches) open.value = false;
+}
+
+function leaveHeader(event) {
+  if (!event.currentTarget.contains(event.relatedTarget)) open.value = false;
 }
 
 let media;
@@ -64,7 +60,7 @@ onUnmounted(() => {
         :href="venue.directions"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Отворите упутства у Гугл мапама за Етно село Дукат"
+        :aria-label="`Отворите упутства у Гугл мапама за ${venue.name}`"
       >
         <IconSymbol name="map-pin" />
         {{ venue.address }}, {{ venue.locality }}
@@ -72,11 +68,11 @@ onUnmounted(() => {
     </div>
   </div>
 
-  <header class="site-header wrap">
+  <header class="site-header wrap" @focusout="leaveHeader">
     <a
       class="brand-link"
       :href="`${root()}/`"
-      aria-label="Етно село ДУКАТ — почетак"
+      :aria-label="`${venue.name} — почетак`"
       @click="open = false"
     >
       <BrandMark />
@@ -84,6 +80,7 @@ onUnmounted(() => {
 
     <button
       ref="toggle"
+      type="button"
       class="menu-toggle"
       :aria-expanded="open"
       aria-controls="main-navigation"

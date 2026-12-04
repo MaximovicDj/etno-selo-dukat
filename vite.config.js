@@ -6,6 +6,8 @@ import { bannerImage, accommodationHeroImage, celebrationGalleryImages } from '.
 import { backgroundImages, backgroundVariable } from './src/backgroundImages.js';
 import { heroSizes, stayHeroSizes, gallerySizesFor } from './src/imageLayouts.js';
 import { seoPlugin } from './scripts/seo.mjs';
+import { hostingHeaders } from './scripts/hosting-headers.mjs';
+import { runtimeImageManifestPlugin } from './scripts/runtime-image-manifest.mjs';
 
 const imageManifest = JSON.parse(readFileSync(new URL('./src/image-manifest.json', import.meta.url), 'utf8'));
 const preloadImages = {
@@ -19,6 +21,12 @@ function optimizedImages() {
   return {
     name: 'optimized-images',
     enforce: 'pre',
+    generateBundle: {
+      order: 'post',
+      handler(_options, bundle) {
+        this.emitFile({ type: 'asset', fileName: '_headers', source: hostingHeaders(Object.keys(bundle), imageManifest) });
+      },
+    },
     transform(code, id) {
       if (!id.split('?')[0].endsWith('.css')) return;
       return code.replace(/url\(["']?\/(images\/[^)"']+)["']?\)/g, (match, source) => {
@@ -33,7 +41,7 @@ function optimizedImages() {
         const tags = [
           { tag: 'link', injectTo: 'head', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
           { tag: 'link', injectTo: 'head', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' } },
-          { tag: 'link', injectTo: 'head', attrs: { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap' } },
+          { tag: 'link', injectTo: 'head', attrs: { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans:wght@400;500;600;700&display=swap' } },
         ];
         const entry = preloadImages[context.path];
         if (!entry) return tags;
@@ -55,7 +63,7 @@ function optimizedImages() {
 export default defineConfig(({ mode }) => {
   const env = { ...loadEnv(mode, process.cwd(), ''), ...process.env };
   return {
-  plugins: [optimizedImages(), seoPlugin(env.SITE_URL, env.GOOGLE_SITE_VERIFICATION), vue({ features: { componentIdGenerator: 'filepath-source' } })],
+  plugins: [runtimeImageManifestPlugin(), optimizedImages(), seoPlugin(env.SITE_URL, env.GOOGLE_SITE_VERIFICATION), vue({ features: { componentIdGenerator: 'filepath-source' } })],
   // A 404 can be served at any URL depth; its assets must resolve from the origin.
   base: "/",
   resolve: { preserveSymlinks: true },
