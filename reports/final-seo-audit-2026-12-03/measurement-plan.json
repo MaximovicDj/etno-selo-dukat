@@ -1,0 +1,21 @@
+{
+  "status": "proposal_only_not_installed",
+  "events": [
+    {"name":"phone_click","trigger":"Activation of a general tel: link","service":"general","placement":"header|footer|contact"},
+    {"name":"maps_click","trigger":"Activation of the confirmed venue.directions URL","service":"general","placement":"contact_section|contact_page"},
+    {"name":"accommodation_inquiry_click","trigger":"Explicit accommodation telephone CTA on /smestaj/","service":"accommodation","placement":"unit_card|reservation_section"},
+    {"name":"restaurant_inquiry_click","trigger":"Explicit restaurant telephone CTA in the reservations section on /restoran/","service":"restaurant","placement":"reservation_section"},
+    {"name":"celebration_inquiry_click","trigger":"Explicit celebration telephone CTA on /proslave/","service":"celebrations","placement":"celebration_section"}
+  ],
+  "parameters": ["page_path_without_query", "placement", "service", "method=tel|maps"],
+  "rules": [
+    "One primary event per deliberate activation; service-specific CTA takes precedence over generic phone_click.",
+    "Do not infer service from a shared header telephone link solely from page path.",
+    "Keyboard and pointer activation both supported; keep native href navigation.",
+    "Do not collect email addresses, raw full query strings, user-entered text or persistent identifiers without separately approved design.",
+    "No vendor SDK, network beacon, cookie, localStorage or consent mechanism has been installed.",
+    "Inquiry click is not a completed call, confirmed reservation or sale.",
+    "Evaluate consent and privacy configuration before enabling the selected analytics tool."
+  ],
+  "acceptance_checks_after_approval": ["each CTA emits one correct event", "generic link does not imply completed booking", "native tel/maps destination preserved", "no analytics before required consent", "withdrawal respected", "no hydration errors", "build and all tests pass"]
+}

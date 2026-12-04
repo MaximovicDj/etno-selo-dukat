@@ -2,14 +2,15 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { createServer } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import { pages } from '../site.config.js';
+import { runtimeImageManifestPlugin } from './runtime-image-manifest.mjs';
 
 // Compile the same Vue components at build time; production hosting stays static.
 const server = await createServer({
   configFile: false, mode: 'production',
-  plugins: [vue({ features: { componentIdGenerator: 'filepath-source' }, template: { compilerOptions: { comments: false } } })], appType: 'custom',
+  plugins: [runtimeImageManifestPlugin(), vue({ features: { componentIdGenerator: 'filepath-source' }, template: { compilerOptions: { comments: false } } })], appType: 'custom',
   resolve: { preserveSymlinks: true },
   optimizeDeps: { noDiscovery: true, include: [] },
-  server: { middlewareMode: true, watch: null },
+  server: { middlewareMode: true, watch: null, hmr: false },
 });
 try {
   const { render } = await server.ssrLoadModule('/src/entry-server.js');

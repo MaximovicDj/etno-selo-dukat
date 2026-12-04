@@ -1,0 +1,5 @@
+{
+    "completedAt":  "2026-12-02T15:28:49.3134581+01:00",
+    "exitCode":  0,
+    "command":  "node scripts/verify-build.mjs"
+}

@@ -1,41 +1,51 @@
+import { venue, navigation, celebration } from './src/content.js';
+
+const route = id => {
+  const item = navigation.find(item => item.id === id);
+  if (!item) throw new Error(`Missing navigation route: ${id}`);
+  return { path: item.href, component: item.id, label: item.label };
+};
+
 // The confirmed public origin is the default; hosting can override SITE_URL.
 export const defaultSiteUrl = 'https://etnoselodukat.rs';
+const accommodationSeo = {
+  title: 'Смештај у Мислођину код Обреновца | Етно село Дукат',
+  description: 'Преноћите у традиционалним магазама Етно села Дукат у Мислођину код Обреновца. Погледајте фотографије и позовите за доступност и резервацију.',
+};
 export const pages = [
   {
-    file: 'index.html', path: '/', component: 'home', label: 'Почетна',
-    title: 'Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)',
-    description: 'Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.',
+    file: 'index.html', ...route('home'),
+    title: 'Етно село Дукат – ресторан и смештај код Обреновца',
+    description: 'Посетите Етно село Дукат у Мислођину код Обреновца. Домаћа кухиња, смештај у традиционалним магазама и сала за прославе. Позовите за резервације.',
     image: 'images/dukat-banner-optimized.webp',
   },
   {
-    file: 'restoran/index.html', path: '/restoran/', component: 'restaurant', label: 'Ресторан',
-    title: 'Restoran domaće kuhinje Obrenovac | Етно село Дукат',
-    description: 'Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.',
+    file: 'restoran/index.html', ...route('restaurant'),
+    title: 'Етно ресторан у Мислођину код Обреновца | Дукат',
+    description: 'Домаћа кухиња у Етно селу Дукат у Мислођину код Обреновца. Погледајте јеловник са ценама и позовите за резервацију стола.',
     image: 'images/celebration-hall-wide.jpg',
   },
   {
-    file: 'smestaj/index.html', path: '/smestaj/', component: 'stay', label: 'Смештај',
-    title: 'Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат',
-    description: 'Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.',
+    file: 'smestaj/index.html', ...route('stay'),
+    ...accommodationSeo,
     image: 'images/stay-hero-blue-cottage.png',
   },
   {
-    file: 'proslave/index.html', path: '/proslave/', component: 'celebrations', label: 'Прославе',
-    title: 'Sala za proslave Obrenovac i okolina | Етно село Дукат',
-    description: 'Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.',
+    file: 'proslave/index.html', ...route('celebrations'),
+    title: 'Прославе у Мислођину код Обреновца | Етно село Дукат',
+    description: `Сала за прославе до ${celebration.capacity} гостију у Етно селу Дукат у Мислођину код Обреновца. Погледајте меније и позовите за договор о термину.`,
     image: 'images/celebration-hall-wide.jpg',
   },
   {
-    file: 'kontakt/index.html', path: '/kontakt/', component: 'contact', label: 'Контакт',
-    title: 'Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)',
-    description: 'Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.',
+    file: 'kontakt/index.html', ...route('contact'),
+    title: `Контакт и резервације | ${venue.name}, ${venue.localityName}`,
+    description: `${venue.name}, ${venue.address}, ${venue.localityName} код Обреновца. Позовите ${venue.phone} за резервације и отворите упутства за долазак на Гугл мапама.`,
     image: 'images/dukat-banner-optimized.webp',
   },
   // Legacy address stays usable, but shares the accommodation canonical URL.
   {
-    file: 'magaze.html', path: '/smestaj/', component: 'stay', label: 'Смештај', legacy: true,
-    title: 'Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат',
-    description: 'Три традиционалне магазе за ноћење са доручком у Етно селу Дукат, Мислођин код Обреновца, у близини Београда. Позовите за доступност и резервацију.',
+    file: 'magaze.html', ...route('stay'), legacy: true,
+    ...accommodationSeo,
     image: 'images/stay-hero-blue-cottage.png',
   },
 ];

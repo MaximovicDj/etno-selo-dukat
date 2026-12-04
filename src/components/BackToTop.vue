@@ -9,7 +9,10 @@ const updateVisibility = () => {
   visible.value = window.scrollY > 520;
 };
 
-const goToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
+const goToTop = () => window.scrollTo({
+  top: 0,
+  behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+});
 
 onMounted(() => {
   updateVisibility();

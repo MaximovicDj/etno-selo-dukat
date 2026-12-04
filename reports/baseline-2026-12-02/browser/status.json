@@ -1,0 +1,33 @@
+{
+  "status": "blocked",
+  "browserHost": "The browser access host is unavailable",
+  "nativeChromeAttempt": "Rejected before reading the target window",
+  "automaticReviewReason": "The action would inspect an existing user Chrome window whose current page is unrelated to the audit, risking access to private content; the user authorized smoke testing of the project, not reading arbitrary existing browser state.",
+  "tests": [
+    {
+      "name": "hydration warnings",
+      "result": "not_run"
+    },
+    {
+      "name": "navigation clicks",
+      "result": "not_run"
+    },
+    {
+      "name": "mobile menu",
+      "result": "not_run"
+    },
+    {
+      "name": "galleries",
+      "result": "not_run"
+    },
+    {
+      "name": "lightbox",
+      "result": "not_run"
+    },
+    {
+      "name": "restaurant menu tabs",
+      "result": "not_run"
+    }
+  ],
+  "nextStep": "Use a dedicated project browser window or restored browser connector; explicit approval is needed before reading the existing unrelated Chrome window."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "public/images/menu-domacinski-uranak.png",
+    "bytes": 2768363,
+    "sha256": "5061b7ad9458e533d4395427883e96b9f631c82e0a716f0f478b3901ffb56589"
+  },
+  {
+    "file": "public/images/menu-megdan-na-zaru.png",
+    "bytes": 2888992,
+    "sha256": "2068adaafe975ec0142c59b6869d5c8ea47fc8ba47c41a7bc40708929e8963a4"
+  },
+  {
+    "file": "public/images/menu-hajducka-trpeza.png",
+    "bytes": 2826562,
+    "sha256": "ee4f00927df71e74a2e96cdbf48aa9732ff220ed9c92910275df3f7aecd3c5b2"
+  }
+]

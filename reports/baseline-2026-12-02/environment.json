@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-12-02T14:27:22.935Z",
+  "node": "v24.11.1",
+  "platform": "win32",
+  "arch": "x64",
+  "commit": "6b788ddbafeb7fcc3227379909973e6a4948c77f",
+  "npm": "11.6.2",
+  "lighthouseInstalled": false,
+  "browserAutomationPackages": []
+}

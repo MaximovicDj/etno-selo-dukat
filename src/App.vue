@@ -24,30 +24,30 @@ useScrollReveal();
 const highlights = [
   {
     number: "01",
-    title: "Ресторан",
-    text: "Домаћа јела, јеловници припремљени по традиционалним рецептима и уживање у аутентичном амбијенту.",
+    title: "Ресторан домаће кухиње",
+    text: "Домаћа јела и традиционални укуси за ручак у башти, на тераси или у сали. Погледајте јеловник са ценама.",
     image: images.restaurantCard,
     icon: "utensils",
     href: "./restoran/",
-    action: "Погледајте ресторан",
+    action: "Погледајте јеловник ресторана",
   },
   {
     number: "02",
-    title: "Смештај",
-    text: "Три традиционалне магазе за удобан одмор и истински доживљај природе.",
+    title: "Смештај у традиционалним магазама",
+    text: "За ноћење или викенд предах погледајте магазе, фотографије и информације о доступности смештаја.",
     image: images.stayCard,
     icon: "bed",
     href: "./smestaj/",
-    action: "Погледајте смештај",
+    action: "Погледајте смештај у магазама",
   },
   {
     number: "03",
-    title: "Прославе",
-    text: "Сала за прославе, домаћа трпеза и договор по мери за ваше важне тренутке.",
+    title: "Сала за прославе",
+    text: "Породична окупљања у етно сали, уз меније, домаћу трпезу и договор о термину.",
     image: celebration.image,
     icon: "glasses",
     href: "./proslave/",
-    action: "Организујте прославу",
+    action: "Погледајте салу за прославе",
   },
 ];
 </script>
@@ -61,7 +61,7 @@ const highlights = [
     <SiteHeader />
   </div>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 <!--    Banner Section-->
     <section class="hero hero-full" aria-labelledby="hero-heading">
       <div class="hero-full-art">
@@ -84,7 +84,7 @@ const highlights = [
 
         <div class="hero-actions">
           <a class="button button-dark" :href="venue.tel">
-            {{ copy.call }}
+            {{ copy.hero.call }}
             <IconSymbol name="phone" />
           </a>
           <a
@@ -100,13 +100,12 @@ const highlights = [
 
         <a
           class="rating"
-          :href="venue.rating.source"
+          :href="venue.reviews.source"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span class="rating-stars" aria-hidden="true">★★★★★</span>
-          <strong>{{ venue.rating.score }}</strong>
-          <span>{{ venue.rating.count }} рецензија на Гуглу</span>
+          <IconSymbol name="arrow-up-right" />
+          <span>{{ venue.reviews.label }}</span>
         </a>
       </div>
 
@@ -133,13 +132,8 @@ const highlights = [
       <div class="wrap">
         <div class="home-highlights-intro">
           <p class="eyebrow">НАША ПОНУДА</p>
-          <h2 id="highlights-heading">Етно село код Обреновца, близу Београда</h2>
-          <p>
-            У Етно селу Дукат у Мислођину чекају вас ресторан домаће кухиње,
-            смештај у традиционалним магазама и сала за прославе. За породични
-            излет из Београда, ручак код Обреновца или ноћење у природи —
-            упознајте нашу понуду и јавите нам се за договор.
-          </p>
+          <h2 id="highlights-heading">{{ copy.highlights.title }}</h2>
+          <p>{{ copy.highlights.description }}</p>
         </div>
         <div class="home-highlights-grid">
           <article
@@ -185,7 +179,7 @@ const highlights = [
       />
     </section>
 
-    <ContactSection />
+    <ContactSection :heading="copy.homeContact.title" :description="copy.homeContact.description" />
   </main>
 
   <SiteFooter />

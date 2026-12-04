@@ -20,23 +20,19 @@ defineProps({ depth: { type: Number, default: 1 } });
   <div id="pocetak">
     <SiteHeader current="stay" :depth="depth" />
   </div>
-  <main id="main" class="accommodation-page">
+  <main id="main" class="accommodation-page" tabindex="-1">
     <section class="stay-hero section-space" aria-labelledby="stay-heading">
       <div class="wrap stay-hero-grid">
         <div class="stay-hero-copy" data-reveal>
-          <p class="eyebrow">ТРИ МАГАЗЕ · ЈЕДАН ДОМАЋИНСКИ ДОМ</p>
-          <h1 id="stay-heading">
-            Смештај у магазама.<br />
-            Предах код<br />
-            Обреновца.
-          </h1>
+          <p class="eyebrow">{{ page.eyebrow }}</p>
+          <h1 id="stay-heading">{{ page.title }}</h1>
           <p class="stay-description">{{ page.description }}</p>
           <div class="stay-hero-actions">
             <span class="stay-price">
-              <IconSymbol name="bed" /> 40 € са доручком
+              <IconSymbol name="bed" /> {{ page.pricing.label }}
             </span>
             <a class="button button-dark" :href="venue.tel">
-              Резервишите боравак
+              {{ page.inquiry }}
               <IconSymbol name="phone" />
             </a>
           </div>
@@ -55,11 +51,8 @@ defineProps({ depth: { type: Number, default: 1 } });
       <div class="wrap">
         <header class="stay-section-heading" data-reveal>
           <p class="eyebrow">ДОМАЋИНСКИ ПРЕДАХ</p>
-          <h2 id="magaze-heading">Ноћење у Етно селу Дукат</h2>
-          <p>
-            Три аутентичне магазе, уређене у духу традиције, пружају мир, удобност и
-            прави сеоски доживљај.
-          </p>
+          <h2 id="magaze-heading">{{ page.unitsHeading }}</h2>
+          <p>{{ page.unitsDescription }}</p>
         </header>
         <div class="magaza-cards" data-reveal>
           <article
@@ -78,12 +71,12 @@ defineProps({ depth: { type: Number, default: 1 } });
               <span class="magaza-image-open-hint"><IconSymbol name="zoom-in" />Погледајте галерију</span>
             </button>
             <div class="magaza-copy">
-              <h3 :id="`magaza-${unit.number}`">{{ unit.name }}</h3>
-              <span v-if="unit.status" class="magaza-status">{{ unit.status }}</span>
+              <h3 :id="`magaza-${unit.number}`">{{ unit.name }}<template v-if="unit.inPreparation"> – {{ page.preparationLabel }}</template></h3>
+              <span v-if="unit.inPreparation" class="magaza-status">{{ page.preparationLabel }}</span>
               <p>{{ unit.description }}</p>
               <div class="magaza-card__actions">
                 <button type="button" class="magaza-card__photos" aria-haspopup="dialog" :aria-label="`Отвори фотографије: ${unit.name}`" @click="selectedUnit = unit"><IconSymbol name="zoom-in" />Погледајте фотографије ({{ unit.gallery.length }})</button>
-                <a class="button button-dark" :href="venue.tel" :aria-label="`Резервишите преноћиште: ${unit.name}`">Резервишите преноћиште<IconSymbol name="phone" /></a>
+                <a v-if="!unit.inPreparation" class="button button-dark" :href="venue.tel" :aria-label="`${page.inquiry}: ${unit.name}`">{{ page.inquiry }}<IconSymbol name="phone" /></a>
               </div>
             </div>
           </article>
@@ -91,25 +84,24 @@ defineProps({ depth: { type: Number, default: 1 } });
         <div class="stay-facts" data-reveal aria-label="Информације о смештају">
           <div>
             <IconSymbol name="bed" />
-            <strong>40 € / ноћ</strong>
-            <span>са доручком</span>
+            <strong>{{ page.pricing.label }}</strong>
+            <span>{{ page.pricing.caption }}</span>
           </div>
-          <div>
-            <IconSymbol name="home" />
-            <strong>3 традиционалне</strong>
-            <span>магазе</span>
-          </div>
-          <div>
-            <IconSymbol name="tree" />
-            <strong>Природа и мир</strong>
-            <span>у сваком годишњем добу</span>
-          </div>
-          <div>
-            <IconSymbol name="calendar" />
-            <strong>Резервације</strong>
-            <span>телефоном</span>
+          <div v-for="fact in page.facts" :key="fact.icon">
+            <IconSymbol :name="fact.icon" />
+            <strong>{{ fact.title }}</strong>
+            <span>{{ fact.text }}</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="stay-details section-space" aria-labelledby="stay-nature-heading">
+      <div class="wrap">
+        <header class="stay-section-heading" data-reveal>
+          <h2 id="stay-nature-heading">{{ page.nature.title }}</h2>
+          <p>{{ page.nature.description }}</p>
+        </header>
       </div>
     </section>
 
@@ -120,22 +112,33 @@ defineProps({ depth: { type: Number, default: 1 } });
       <div class="wrap">
         <header class="stay-section-heading" data-reveal>
           <p class="eyebrow">ДЕТАЉИ ИЗ НАШЕГ КУТКА</p>
-          <h2 id="stay-gallery-heading">Галерија смештаја</h2>
-          <p>Погледајте атмосферу нашег имања и доживите дух Етно села ДУКАТ.</p>
+          <h2 id="stay-gallery-heading">{{ page.gallery.title }}</h2>
+          <p>{{ page.gallery.description }}</p>
         </header>
       </div>
-        <PhotoGallery :images="galleryImages" label="Галерија смештаја" />
+        <PhotoGallery :images="galleryImages" :label="page.gallery.title" />
+    </section>
+
+    <section class="stay-details section-space" aria-labelledby="stay-information-heading">
+      <div class="wrap">
+        <div class="stay-section-heading" data-reveal>
+          <h2 id="stay-information-heading">{{ page.beforeBooking.title }}</h2>
+          <ul class="stay-booking-details">
+            <li>{{ page.beforeBooking.availability }}</li>
+            <li>{{ page.beforeBooking.equipment }}</li>
+            <li>{{ page.beforeBooking.arrival }}</li>
+          </ul>
+          <p><a class="text-link" href="/kontakt/">{{ page.beforeBooking.contactLink }}<IconSymbol name="map-pin" /></a></p>
+        </div>
+      </div>
     </section>
 
     <section class="stay-inquiry section-space" aria-labelledby="inquiry-heading">
       <div class="wrap stay-inquiry-inner" data-reveal>
         <div class="stay-inquiry-copy">
-          <p class="eyebrow">ДОГОВОРИМО ВАШ ДОЛАЗАК</p>
-          <h2 id="inquiry-heading">Ваш предах почиње<br />једним позивом.</h2>
-          <p>
-            За доступност, цене и информације о смештају, јавите нам се. Радујемо се
-            вашем доласку.
-          </p>
+          <p class="eyebrow">{{ page.reservation.eyebrow }}</p>
+          <h2 id="inquiry-heading">{{ page.reservation.title }}</h2>
+          <p>{{ page.reservation.description }}</p>
           <a class="button button-dark" :href="venue.tel">
             <IconSymbol name="phone" /> {{ venue.phone }}
           </a>
@@ -146,8 +149,33 @@ defineProps({ depth: { type: Number, default: 1 } });
         />
       </div>
     </section>
+
+    <section class="stay-details section-space" aria-labelledby="stay-restaurant-heading">
+      <div class="wrap">
+        <header class="stay-section-heading" data-reveal>
+          <h2 id="stay-restaurant-heading">{{ page.restaurant.title }}</h2>
+          <p>{{ page.restaurant.description }}</p>
+          <p><a class="text-link" href="/restoran/">{{ page.restaurant.link }}<IconSymbol name="utensils" /></a></p>
+        </header>
+      </div>
+    </section>
   </main>
     <SiteFooter :depth="depth" />
   <BackToTop />
   <ImageLightbox :images="selectedUnit?.gallery || []" :open="!!selectedUnit" :label="selectedUnit?.name || 'Галерија смештаја'" @close="selectedUnit = null" />
 </template>
+
+<style scoped>
+.stay-details .stay-section-heading > p {
+  max-width: 680px;
+  margin: 12px auto 0;
+  line-height: 1.65;
+}
+.stay-booking-details {
+  max-width: 680px;
+  margin: 20px auto;
+  padding-left: 1.25rem;
+  text-align: left;
+}
+.stay-booking-details li + li { margin-top: 12px; }
+</style>

@@ -1,0 +1,188 @@
+ETNO SELO DUKAT — HOSTING I TEHNIČKI SEO
+Datum provere: 03.12.2026. Kanonski origin: https://etnoselodukat.rs
+
+STATUS I GRANICE PROVERE
+
+Potvrđeno javnim HTTP/DNS proverama:
+- Nameserveri: jill.ns.cloudflare.com i hugh.ns.cloudflare.com.
+- Apex HTTPS vraća 200, Server: cloudflare.
+- www.etnoselodukat.rs ne postoji u DNS-u; curl vraća kod 6.
+- HTML: Cache-Control: public, max-age=0, must-revalidate.
+- Uzorkovani produkcijski JS, CSS i optimizovani WebP:
+  public, max-age=14400, must-revalidate.
+- Isti JS na svom normalnom URL-u podržava identity, gzip i br. Gzip i
+  Brotli sadržaji dekompresijom daju identičan identity odgovor; Vary sadrži
+  accept-encoding. HTML podržava br.
+- Direktni .gz/.br fajlovi su dostupni kao odvojeni resursi. Njihova tela
+  nisu identična komprimovanim telima normalnog JS URL-a, iako njihove
+  dekompresije daju isti JS. To je dokaz različitih reprezentacija, u skladu
+  sa edge kompresijom/rekompresijom; nije dokaz interne putanje kroz hosting.
+  Testiran JS: /assets/main-DYl_Mxvl.js (produkcijska, ne lokalna verzija).
+- Produkcijski HTML sadrži data-cfemail, email-protection i email-decode.
+  Browser access host nije dostupan: hydration upozorenja i konačan DOM nisu
+  testirani. Hydration mismatch NIJE potvrđen.
+
+Repozitorijum i javno ponašanje odgovaraju statičkom Cloudflare Pages deploy-u.
+Dashboard nije pregledan: naziv projekta, Git/Direct Upload način i dodatna
+pravila zone moraju se proveriti pre objave. Sam Server header ne dokazuje Pages.
+Produkcija i dashboard nisu menjani. Ova uputstva primenjuje vlasnik naloga.
+
+1. WWW: DNS, TLS I 301 — RUČNI KORACI
+
+1) U Cloudflare nalogu otvoriti zonu etnoselodukat.rs. Ne menjati postojeći
+   apex zapis, nameservere, MX/TXT zapise ili canonical domen.
+2) SSL/TLS > Edge Certificates: potvrditi Active sertifikat koji pokriva
+   etnoselodukat.rs i *.etnoselodukat.rs, odnosno eksplicitno www ime.
+   Sačekati aktivaciju ako je Pending. TLS za HTTPS www mora raditi pre
+   nego što pregledač može da primi HTTP redirect. Ne zaobilaziti TLS greške.
+   Za redirect-only www ne treba zaseban origin TLS server. Postojeći režim
+   apex domena ne menjati radi ovog zadatka; ne prelaziti na Flexible.
+3) Rules > Overview > Create rule > Redirect Rule:
+   Naziv: WWW to canonical apex
+   When incoming requests match: Custom filter expression
+   Izraz: (http.host eq "www.etnoselodukat.rs")
+   URL redirect > Type: Dynamic
+   Target expression: concat("https://etnoselodukat.rs", http.request.uri.path)
+   Status code: 301
+   Preserve query string: Enabled
+   Pravilo mora važiti za oba protokola i biti pre opštih pravila koja bi
+   hvatala isti host. Vlasnik prvo pregleda, pa aktivira samo ovo pravilo.
+4) DNS > Records > Add record, za redirect-only host:
+   Type: A
+   Name: www
+   IPv4 address: 192.0.2.1
+   Proxy status: Proxied (narandžasti oblak)
+   TTL: Auto
+   Ovo je dokumentovana Cloudflare placeholder adresa za edge redirect,
+   a ne IP adresa sajta. Ne koristiti je u DNS-only režimu. Ne dodavati
+   konfliktan AAAA ili CNAME za isto ime. Ako je neko u međuvremenu dodao
+   www zapis, prvo proveriti njegovu namenu, bez automatskog brisanja.
+5) Proveriti javni DNS, validan HTTPS sertifikat i sledeće primere:
+   https://www.etnoselodukat.rs/restoran/?utm_source=test&x=1
+   -> 301 Location: https://etnoselodukat.rs/restoran/?utm_source=test&x=1
+   http://www.etnoselodukat.rs/smestaj/?x=1&x=2
+   -> 301 Location: https://etnoselodukat.rs/smestaj/?x=1&x=2
+   https://www.etnoselodukat.rs/
+   -> 301 Location: https://etnoselodukat.rs/
+   Nema povratnog apex -> www preusmeravanja. Za već kanonske putanje cilj
+   je jedan skok. Legacy i putanje bez završne kose crte mogu zatim imati
+   zasebnu postojeću normalizaciju; ta pravila ne menjati.
+
+Ako se www koristi za serviranje Pages sadržaja umesto redirect-only
+postavke, mora se prvo povezati kroz Pages > Custom domains. Sam CNAME ka
+nepoznatom <project>.pages.dev nije dovoljna postavka. Ovde to nije potrebno.
+
+2. CACHE — LOKALNO IMPLEMENTIRANO, AKTIVIRA SE TEK ODOBRENIM DEPLOY-EM
+
+scripts/hosting-headers.mjs generiše dist/_headers kroz Vite build.
+- JS/CSS: tačne putanje stvarnih hashovanih bundle-ova.
+- Slike: zasebna putanja po izvoru i njegovom 10-cifrenom hex hashu;
+  wildcard obuhvata samo širine unutar te konkretne hash porodice.
+- HTML, originali, favicon, robots, sitemap i drugi neverzionisani URL-ovi:
+  public, max-age=0, must-revalidate.
+- Hashovani resursi: public, max-age=31536000, immutable.
+- Pre izuzetka se uklanja prethodni Cache-Control da se max-age ne duplira.
+- Trenutni build generiše 82 pravila, ispod limita od 100.
+- Build prijavljuje grešku ako broj pravila pređe Pages limit. Pri rastu
+  biblioteke revidirati politiku; ne objavljivati delimično primenjena pravila.
+
+Pre objave u Workers & Pages proveriti pravi projekat i output direktorijum
+dist. Za Git build koristi se npm run build; Direct Upload mora dobiti ceo
+prethodno izgrađen dist, uključujući _headers i _redirects. Ne pokretati samo
+vite build i zatim objaviti ne-prerenderovan izlaz bez postbuild koraka.
+Ako postoji Pages Function ili _worker.js koji presreće resurse, Pages
+_headers nije dovoljan: ista politika mora biti primenjena u njegovom kodu.
+
+U zoni proveriti Cache Rules / Browser Cache TTL / legacy Page Rules koje
+ignorišu response Cache-Control. Za ove putanje zadržati poštovanje origin
+zaglavlja. Ne uvoditi Cache Everything za HTML i ne produžavati njegov TTL.
+Ne dodavati novu zone-wide cache politiku samo zbog ovog zadatka.
+
+Deploy treba da bude atomski. Stare otvorene stranice mogu kasnije tražiti
+prethodne hashovane slike; planirati zadržavanje prethodnih resursa u novom
+izlazu ili pouzdanom skladištu dok takvi klijenti mogu da ih koriste. Pages
+cache nije garantovano arhiviranje starih deploy resursa. Immutable URL se
+nikad ne prepisuje drugim sadržajem; nova verzija dobija novi hash.
+
+Očekivani 200 odgovori nakon odobrene objave:
+HTML /kontakt/: Content-Type: text/html; charset=utf-8
+               Cache-Control: public, max-age=0, must-revalidate
+JS /assets/<name>-<hash>.js: Content-Type: application/javascript
+               Cache-Control: public, max-age=31536000, immutable
+CSS /assets/<name>-<hash>.css: Content-Type: text/css; charset=utf-8
+               Cache-Control: public, max-age=31536000, immutable
+WebP /images/optimized/<name>-<hash>-<width>.webp: Content-Type: image/webp
+               Cache-Control: public, max-age=31536000, immutable
+Original /images/<name>.png: Cache-Control: public, max-age=0, must-revalidate
+ETag/Last-Modified i 304 koristiti ako ih hosting zadrži. HTML transformacije
+mogu uticati na validatore; ne pretpostavljati da svaki HTML odgovor ima ETag.
+
+3. EMAIL OBFUSCATION — NIJE MENJANO BEZ POTVRĐENOG PROBLEMA
+
+U browseru otvoriti produkcijsku početnu i kontakt stranicu uz DevTools.
+Uključiti Preserve log i učitati bez browser cache-a. Proveriti:
+- Console: hydration mismatch upozorenja ili Vue runtime greške.
+- Elements nakon mount-a: email tekst i href moraju biti javni email iz
+  venue.email i mailto:karatedubica@gmail.com, bez preostalih zaštitnih linkova.
+- Klik na email: mail aplikacija dobija ispravno odredište; nije potrebno slati.
+- Ponoviti uz usporenu mrežu i uporediti izvršavanje decode i module skripti.
+Samo transformisan HTML nije dokaz neuspele hydration funkcije.
+
+Ako se potvrdi da je uzrok obfuscation, najmanja dashboard intervencija je
+Configuration Rule za konkretan hostname/HTML stranice koji isključuje samo
+Email Address Obfuscation. Ne menjati WAF, bot zaštitu, TLS ili druge zaštite.
+Pre/posle test mora potvrditi odsustvo upozorenja i ispravan mailto. Lokalni
+email_off komentari su moguća alternativa, ali tek uz proveru da ih Vue/SSR
+build ne uklanja i da se ne unose dodatni hydration problemi. Nisu dodati.
+Ne postavljati globalni Cache-Control: no-transform radi ovog nepotvrđenog
+problema, jer bi se time menjalo šire ponašanje transformacija.
+
+4. KOMPRESIJA — SAČUVANA INFRASTRUKTURA
+
+Postbuild ostaje prerender -> verify-build -> precompress. Generišu se
+.br (quality 11) i .gz (level 9) kopije tekstualnih resursa. Pages/Cloudflare
+ima native gzip/Brotli isporuku; sama dostupnost sidecar fajlova ne potvrđuje
+da ih platforma bira za običan URL. Produkcijsko ponašanje odgovara edge
+kompresiji ili rekompresiji. Nema dovoljnog osnova za uklanjanje sidecar-a.
+
+Očekivano uz Accept-Encoding: br: Content-Encoding: br i Vary: Accept-Encoding.
+Očekivano uz Accept-Encoding: gzip: Content-Encoding: gzip i odgovarajući Vary.
+Uz identity: nema Content-Encoding. Za svaki odgovor ostaje originalni MIME.
+Cloudflare može izabrati reprezentaciju prema svojim pravilima; proveriti
+stvaran GET odgovor, ne samo HEAD ili postojanje fajla. Već komprimovane WebP
+slike ne moraju imati dodatni gzip/br sloj. Nikad ne dodavati Content-Encoding
+svim odgovorima kroz _headers i ne preusmeravati posetioce na .br/.gz URL-ove.
+
+5. KOMANDE ZA PRIHVATNU PROVERU
+
+PowerShell (Read-only, nakon ručnih promena i odobrene objave):
+Resolve-DnsName www.etnoselodukat.rs
+curl.exe -sS -D - -o NUL "https://www.etnoselodukat.rs/restoran/?utm_source=test&x=1"
+curl.exe -sS -D - -o NUL "http://www.etnoselodukat.rs/smestaj/?x=1&x=2"
+curl.exe -sS -L --max-redirs 5 -o NUL -w "%{url_effective} %{num_redirects}\n" "https://www.etnoselodukat.rs/restoran/?x=1"
+curl.exe -sS -D - -o NUL -H "Accept-Encoding: br" https://etnoselodukat.rs/kontakt/
+curl.exe -sS -D - -o NUL -H "Accept-Encoding: gzip" https://etnoselodukat.rs/kontakt/
+curl.exe -sS -D - -o NUL -H "Accept-Encoding: identity" https://etnoselodukat.rs/kontakt/
+
+Iz stvarnog novog HTML-a uzeti JS/CSS/WebP URL, proveriti 200, MIME, cache i
+kompresiju GET zahtevom. Stari hash nije dokaz novog deploy-a. Za test tela
+sačuvati binarne odgovore i dekompresijom uporediti sa identity verzijom.
+Proveriti i originalnu sliku, robots, sitemap, legacy 301 i nepostojeću 404
+putanju. Vite preview ne emulira Cloudflare cache pravila ni DNS/TLS.
+
+LOKALNE PROVERE
+npm.cmd run build -- --configLoader native
+node scripts/verify-build.mjs
+npm.cmd run test:hosting
+npm.cmd run test:images
+npm.cmd run test:gallery
+npm.cmd run test:schema
+
+IZVORI
+https://developers.cloudflare.com/pages/configuration/headers/
+https://developers.cloudflare.com/pages/configuration/serving-pages/
+https://developers.cloudflare.com/pages/how-to/www-redirect/
+https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-dashboard/
+https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/enable-universal-ssl/
+https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/
+https://developers.cloudflare.com/speed/optimization/content/compression/

@@ -1,0 +1,1710 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "local": {
+      "url": "https://etnoselodukat.rs/",
+      "bytes": 49563,
+      "sha256": "9a4cbb8e9e683bceeb77f23abf72f25f5af77aa16183126ca656e44cb98dec54",
+      "title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+      "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+      "canonical": "https://etnoselodukat.rs/",
+      "h1": [
+        "Етно село Дукат. Мир природе."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Етно село Дукат. Мир природе."
+        },
+        {
+          "level": "h2",
+          "text": "Средом се окупљамо за столом."
+        },
+        {
+          "level": "h2",
+          "text": "Етно село код Обреновца, близу Београда"
+        },
+        {
+          "level": "h3",
+          "text": "Ресторан"
+        },
+        {
+          "level": "h3",
+          "text": "Смештај"
+        },
+        {
+          "level": "h3",
+          "text": "Прославе"
+        },
+        {
+          "level": "h2",
+          "text": "За мале истраживаче. И велике предахе."
+        },
+        {
+          "level": "h3",
+          "text": "Пони Срећко"
+        },
+        {
+          "level": "h3",
+          "text": "Наш Дука"
+        },
+        {
+          "level": "h3",
+          "text": "Козице"
+        },
+        {
+          "level": "h3",
+          "text": "Мачке"
+        },
+        {
+          "level": "h3",
+          "text": "Голубови"
+        },
+        {
+          "level": "h3",
+          "text": "Голубови — још један сусрет"
+        },
+        {
+          "level": "h3",
+          "text": "Мале авантуре у башти."
+        },
+        {
+          "level": "h2",
+          "text": "Дух сеоског одмора"
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+        "og:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+        "twitter:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "og:url": "https://etnoselodukat.rs/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 19,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/main-Bqffh0Hx.js",
+        "/assets/enhancements-BQ88nrjP.js",
+        "/assets/useScrollReveal-Dqk7MABR.js",
+        "/assets/VenueImage-Ca_yDwrt.js",
+        "/assets/WednesdayOffer-DJn-bXAe.js",
+        "/assets/ContactSection-BR400wIe.js",
+        "/assets/PhotoGallery-DMlpmnmv.js",
+        "/assets/enhancements-BmLnNaKh.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/#webpage",
+              "name": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+              "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": false
+    },
+    "production": {
+      "url": "https://etnoselodukat.rs/",
+      "bytes": 49791,
+      "sha256": "51f29e6b8160943f517ece3c43f4cbcefbd70f955386bc0efc54b2ddbf562752",
+      "title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+      "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+      "canonical": "https://etnoselodukat.rs/",
+      "h1": [
+        "Етно село Дукат. Мир природе."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Етно село Дукат. Мир природе."
+        },
+        {
+          "level": "h2",
+          "text": "Средом се окупљамо за столом."
+        },
+        {
+          "level": "h2",
+          "text": "Етно село код Обреновца, близу Београда"
+        },
+        {
+          "level": "h3",
+          "text": "Ресторан"
+        },
+        {
+          "level": "h3",
+          "text": "Смештај"
+        },
+        {
+          "level": "h3",
+          "text": "Прославе"
+        },
+        {
+          "level": "h2",
+          "text": "За мале истраживаче. И велике предахе."
+        },
+        {
+          "level": "h3",
+          "text": "Пони Срећко"
+        },
+        {
+          "level": "h3",
+          "text": "Наш Дука"
+        },
+        {
+          "level": "h3",
+          "text": "Козице"
+        },
+        {
+          "level": "h3",
+          "text": "Мачке"
+        },
+        {
+          "level": "h3",
+          "text": "Голубови"
+        },
+        {
+          "level": "h3",
+          "text": "Голубови — још један сусрет"
+        },
+        {
+          "level": "h3",
+          "text": "Мале авантуре у башти."
+        },
+        {
+          "level": "h2",
+          "text": "Дух сеоског одмора"
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+        "og:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+        "twitter:description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+        "og:url": "https://etnoselodukat.rs/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 19,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/main-DYl_Mxvl.js",
+        "/assets/enhancements-CdH0VDz7.js",
+        "/assets/useScrollReveal-3Iir-Ux2.js",
+        "/assets/VenueImage-KVTwa8Xi.js",
+        "/assets/WednesdayOffer-Vv28uogh.js",
+        "/assets/ContactSection-BnVJGas1.js",
+        "/assets/PhotoGallery-CVSsJz7w.js",
+        "/assets/enhancements-CPUgPehx.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/#webpage",
+              "name": "Етно село Дукат | Restoran, smeštaj i proslave Obrenovac (Mislođin)",
+              "description": "Етно село Дукат у Мислођину код Обреновца, у близини Београда. Ресторан домаће кухиње, смештај у магазама и сала за прославе. Позовите за резервацију.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": true
+    }
+  },
+  {
+    "name": "restoran",
+    "path": "/restoran/",
+    "local": {
+      "url": "https://etnoselodukat.rs/restoran/",
+      "bytes": 41534,
+      "sha256": "086ba561b7bb50c684417608e7028edbe06c1a6e94edd594c64d24a2d42747e0",
+      "title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+      "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+      "canonical": "https://etnoselodukat.rs/restoran/",
+      "h1": [
+        "Ресторан домаће кухиње код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Ресторан домаће кухиње код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Наш јеловник"
+        },
+        {
+          "level": "h3",
+          "text": "Доручак"
+        },
+        {
+          "level": "h3",
+          "text": "Предјело"
+        },
+        {
+          "level": "h3",
+          "text": "Са роштиља"
+        },
+        {
+          "level": "h3",
+          "text": "Из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Јела са жара и из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Пилетина"
+        },
+        {
+          "level": "h2",
+          "text": "Специјалитети наше кухиње"
+        },
+        {
+          "level": "h2",
+          "text": "Средом се окупљамо за столом."
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+        "og:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+        "twitter:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "og:url": "https://etnoselodukat.rs/restoran/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 6,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/restoran-BsdgGxF6.js",
+        "/assets/enhancements-BQ88nrjP.js",
+        "/assets/useScrollReveal-Dqk7MABR.js",
+        "/assets/PhotoGallery-DMlpmnmv.js",
+        "/assets/WednesdayOffer-DJn-bXAe.js",
+        "/assets/ContactSection-BR400wIe.js",
+        "/assets/enhancements-BmLnNaKh.css",
+        "/assets/PhotoGallery-B_6VQnFA.css",
+        "/assets/restoran-Chqn2Iq_.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/restoran/#webpage",
+              "name": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+              "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/restoran/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Ресторан",
+                  "item": "https://etnoselodukat.rs/restoran/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": false
+    },
+    "production": {
+      "url": "https://etnoselodukat.rs/restoran/",
+      "bytes": 41764,
+      "sha256": "044231f9cadedee1f9834030c503638ea3e32f9abd13ee9fcd912a8336d8214a",
+      "title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+      "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+      "canonical": "https://etnoselodukat.rs/restoran/",
+      "h1": [
+        "Ресторан домаће кухиње код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Ресторан домаће кухиње код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Наш јеловник"
+        },
+        {
+          "level": "h3",
+          "text": "Доручак"
+        },
+        {
+          "level": "h3",
+          "text": "Предјело"
+        },
+        {
+          "level": "h3",
+          "text": "Са роштиља"
+        },
+        {
+          "level": "h3",
+          "text": "Из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Јела са жара и из воде"
+        },
+        {
+          "level": "h3",
+          "text": "Пилетина"
+        },
+        {
+          "level": "h2",
+          "text": "Специјалитети наше кухиње"
+        },
+        {
+          "level": "h2",
+          "text": "Средом се окупљамо за столом."
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+        "og:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+        "twitter:description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+        "og:url": "https://etnoselodukat.rs/restoran/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 6,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/restoran-vswue-JQ.js",
+        "/assets/enhancements-CdH0VDz7.js",
+        "/assets/useScrollReveal-3Iir-Ux2.js",
+        "/assets/PhotoGallery-CVSsJz7w.js",
+        "/assets/WednesdayOffer-Vv28uogh.js",
+        "/assets/ContactSection-BnVJGas1.js",
+        "/assets/enhancements-CPUgPehx.css",
+        "/assets/PhotoGallery-B_6VQnFA.css",
+        "/assets/restoran-CnJSqxPP.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/restoran/#webpage",
+              "name": "Restoran domaće kuhinje Obrenovac | Етно село Дукат",
+              "description": "Ресторан Етно село Дукат у Мислођину код Обреновца, близу Београда. Домаћа кухиња, јеловник, башта и тераса. Средом домаћа јела по 400 динара.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/restoran/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Ресторан",
+                  "item": "https://etnoselodukat.rs/restoran/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": true
+    }
+  },
+  {
+    "name": "smestaj",
+    "path": "/smestaj/",
+    "local": {
+      "url": "https://etnoselodukat.rs/smestaj/",
+      "bytes": 33701,
+      "sha256": "7138d1538cd09a8fba15053169d675bcaed7b291dbbdf494d101da249086d4a4",
+      "title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+      "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+      "canonical": "https://etnoselodukat.rs/smestaj/",
+      "h1": [
+        "Смештај у магазама. Предах код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Смештај у магазама. Предах код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Ноћење у Етно селу Дукат"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 1"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 2"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 3"
+        },
+        {
+          "level": "h2",
+          "text": "Галерија смештаја"
+        },
+        {
+          "level": "h2",
+          "text": "Ваш предах почиње једним позивом."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+        "og:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+        "twitter:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "og:url": "https://etnoselodukat.rs/smestaj/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 10,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/enhancements-BQ88nrjP.js",
+        "/assets/useScrollReveal-Dqk7MABR.js",
+        "/assets/VenueImage-Ca_yDwrt.js",
+        "/assets/PhotoGallery-DMlpmnmv.js",
+        "/assets/magaze-CSFhiNS2.js",
+        "/assets/enhancements-BmLnNaKh.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/smestaj/#webpage",
+              "name": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+              "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/smestaj/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Смештај",
+                  "item": "https://etnoselodukat.rs/smestaj/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": false
+    },
+    "production": {
+      "url": "https://etnoselodukat.rs/smestaj/",
+      "bytes": 33931,
+      "sha256": "37b328e978fa49030636a21ea9cbac8fff7a06914f59ebed9994017565071017",
+      "title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+      "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+      "canonical": "https://etnoselodukat.rs/smestaj/",
+      "h1": [
+        "Смештај у магазама. Предах код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Смештај у магазама. Предах код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Ноћење у Етно селу Дукат"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 1"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 2"
+        },
+        {
+          "level": "h3",
+          "text": "Магаза 3"
+        },
+        {
+          "level": "h2",
+          "text": "Галерија смештаја"
+        },
+        {
+          "level": "h2",
+          "text": "Ваш предах почиње једним позивом."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+        "og:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+        "twitter:description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+        "og:url": "https://etnoselodukat.rs/smestaj/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 10,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/enhancements-CdH0VDz7.js",
+        "/assets/useScrollReveal-3Iir-Ux2.js",
+        "/assets/VenueImage-KVTwa8Xi.js",
+        "/assets/PhotoGallery-CVSsJz7w.js",
+        "/assets/magaze-CoYbUuai.js",
+        "/assets/enhancements-CPUgPehx.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/smestaj/#webpage",
+              "name": "Smeštaj u prirodi blizu Beograda i Obrenovca | Етно село Дукат",
+              "description": "Смештај у Етно селу Дукат у Мислођину код Обреновца, близу Београда. Три традиционалне магазе, ноћење са доручком. Погледајте фотографије и позовите.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/smestaj/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Смештај",
+                  "item": "https://etnoselodukat.rs/smestaj/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": true
+    }
+  },
+  {
+    "name": "proslave",
+    "path": "/proslave/",
+    "local": {
+      "url": "https://etnoselodukat.rs/proslave/",
+      "bytes": 26960,
+      "sha256": "25b414a3015b925c52c8a9d37c7044b03fecd2e3089964757ba52b69186ace30",
+      "title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+      "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+      "canonical": "https://etnoselodukat.rs/proslave/",
+      "h1": [
+        "Сала за прославе код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Сала за прославе код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Прославите заједно. Домаћински, од срца."
+        },
+        {
+          "level": "h3",
+          "text": "Понуда за прославе"
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+        "og:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+        "twitter:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "og:url": "https://etnoselodukat.rs/proslave/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 5,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/proslave-BdlM2Wt_.js",
+        "/assets/enhancements-BQ88nrjP.js",
+        "/assets/useScrollReveal-Dqk7MABR.js",
+        "/assets/PhotoGallery-DMlpmnmv.js",
+        "/assets/ContactSection-BR400wIe.js",
+        "/assets/enhancements-BmLnNaKh.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/proslave/#webpage",
+              "name": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+              "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/proslave/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Прославе",
+                  "item": "https://etnoselodukat.rs/proslave/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": false
+    },
+    "production": {
+      "url": "https://etnoselodukat.rs/proslave/",
+      "bytes": 27190,
+      "sha256": "c063a2ec71009f14271873b14e4ea284a45d2272fd04273ea985e2e17e4af282",
+      "title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+      "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+      "canonical": "https://etnoselodukat.rs/proslave/",
+      "h1": [
+        "Сала за прославе код Обреновца."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Сала за прославе код Обреновца."
+        },
+        {
+          "level": "h2",
+          "text": "Прославите заједно. Домаћински, од срца."
+        },
+        {
+          "level": "h3",
+          "text": "Понуда за прославе"
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+        "og:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+        "twitter:description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+        "og:url": "https://etnoselodukat.rs/proslave/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 5,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/proslave-odv3gbAA.js",
+        "/assets/enhancements-CdH0VDz7.js",
+        "/assets/useScrollReveal-3Iir-Ux2.js",
+        "/assets/PhotoGallery-CVSsJz7w.js",
+        "/assets/ContactSection-BnVJGas1.js",
+        "/assets/enhancements-CPUgPehx.css",
+        "/assets/PhotoGallery-B_6VQnFA.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/celebration-hall-wide-6d8f435eff-1086.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://etnoselodukat.rs/proslave/#webpage",
+              "name": "Sala za proslave Obrenovac i okolina | Етно село Дукат",
+              "description": "Сала за прославе до 70 гостију у Мислођину код Обреновца, близу Београда. Етно село Дукат: домаћа храна, пакети и договор о термину. Позовите нас.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/proslave/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Прославе",
+                  "item": "https://etnoselodukat.rs/proslave/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": true
+    }
+  },
+  {
+    "name": "kontakt",
+    "path": "/kontakt/",
+    "local": {
+      "url": "https://etnoselodukat.rs/kontakt/",
+      "bytes": 14145,
+      "sha256": "b1fffa6330bbd4c680f2b6be3a34cebcf596182ef586a46984a19fc5ca7317dc",
+      "title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+      "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+      "canonical": "https://etnoselodukat.rs/kontakt/",
+      "h1": [
+        "Контакт и локација у Мислођину."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Контакт и локација у Мислођину."
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+        "og:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+        "twitter:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "og:url": "https://etnoselodukat.rs/kontakt/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 2,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/kontakt-2kdrexFS.js",
+        "/assets/enhancements-BQ88nrjP.js",
+        "/assets/useScrollReveal-Dqk7MABR.js",
+        "/assets/ContactSection-BR400wIe.js",
+        "/assets/enhancements-BmLnNaKh.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "ContactPage",
+              "@id": "https://etnoselodukat.rs/kontakt/#webpage",
+              "name": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+              "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/kontakt/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Контакт",
+                  "item": "https://etnoselodukat.rs/kontakt/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": false
+    },
+    "production": {
+      "url": "https://etnoselodukat.rs/kontakt/",
+      "bytes": 14375,
+      "sha256": "efd0676920f6d03acbece8e54d090cbf5d8fa8b1d7cce7b4b053ff3cc9d8b75b",
+      "title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+      "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+      "canonical": "https://etnoselodukat.rs/kontakt/",
+      "h1": [
+        "Контакт и локација у Мислођину."
+      ],
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Контакт и локација у Мислођину."
+        },
+        {
+          "level": "h2",
+          "text": "Лепо је кад нам дођете."
+        },
+        {
+          "level": "h3",
+          "text": "Где смо"
+        },
+        {
+          "level": "h3",
+          "text": "Чујемо се"
+        },
+        {
+          "level": "h3",
+          "text": "Радно време"
+        },
+        {
+          "level": "h3",
+          "text": "Пут води до доброг друштва."
+        }
+      ],
+      "metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "theme-color": "#263c30",
+        "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "robots": "index, follow, max-image-preview:large",
+        "og:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+        "og:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "og:type": "website",
+        "og:site_name": "Етно село ДУКАТ",
+        "og:locale": "sr_RS",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+        "twitter:description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+        "og:url": "https://etnoselodukat.rs/kontakt/",
+        "og:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+        "og:image:alt": "Етно село ДУКАТ",
+        "twitter:image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp"
+      },
+      "htmlTag": "<html lang=\"sr\">",
+      "prerendered": true,
+      "mainPresent": true,
+      "imageCount": 2,
+      "imageMissingDimensions": [],
+      "hasNoscriptMenuFallback": true,
+      "linkedAssets": [
+        "/assets/kontakt-DIShyBlu.js",
+        "/assets/enhancements-CdH0VDz7.js",
+        "/assets/useScrollReveal-3Iir-Ux2.js",
+        "/assets/ContactSection-BnVJGas1.js",
+        "/assets/enhancements-CPUgPehx.css"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Restaurant",
+                "LodgingBusiness"
+              ],
+              "@id": "https://etnoselodukat.rs/#business",
+              "name": "Етно село ДУКАТ",
+              "alternateName": [
+                "Etno selo Dukat",
+                "Etno selo Dukat - Етно село Дукат"
+              ],
+              "description": "Етно село у Мислођину код Обреновца: ресторан домаће кухиње, смештај у магазама и сала за прославе.",
+              "telephone": "+381640050106",
+              "email": "karatedubica@gmail.com",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Оскара Давича 24",
+                "addressLocality": "Мислођин",
+                "addressRegion": "Обреновац, Београд",
+                "postalCode": "11500",
+                "addressCountry": "RS"
+              },
+              "servesCuisine": "Српска домаћа кухиња",
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Etno%20selo%20DUKAT%2C%20Oskara%20Davi%C4%8Da%2024%2C%20Mislo%C4%91in%2011500%2C%20Serbia",
+              "sameAs": [
+                "https://www.instagram.com/etnoselodukat/",
+                "https://www.tiktok.com/@etno.selo.dukat"
+              ],
+              "image": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+              "url": "https://etnoselodukat.rs/",
+              "hasMenu": "https://etnoselodukat.rs/restoran/#menu-prikaz"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://etnoselodukat.rs/#website",
+              "name": "Етно село ДУКАТ",
+              "inLanguage": "sr-Cyrl",
+              "publisher": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/"
+            },
+            {
+              "@type": "ContactPage",
+              "@id": "https://etnoselodukat.rs/kontakt/#webpage",
+              "name": "Kontakt i lokacija | Етно село Дукат (Mislođin, Obrenovac)",
+              "description": "Етно село Дукат, Оскара Давича 24, Мислођин код Обреновца. Позовите +381 64 005 0106 за ресторан, смештај и прославе. Упутства за долазак из Београда.",
+              "inLanguage": "sr-Cyrl",
+              "isPartOf": {
+                "@id": "https://etnoselodukat.rs/#website"
+              },
+              "about": {
+                "@id": "https://etnoselodukat.rs/#business"
+              },
+              "url": "https://etnoselodukat.rs/kontakt/"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Почетна",
+                  "item": "https://etnoselodukat.rs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Контакт",
+                  "item": "https://etnoselodukat.rs/kontakt/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cloudflareEmailObfuscation": true
+    }
+  }
+]

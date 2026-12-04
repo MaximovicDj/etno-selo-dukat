@@ -2,6 +2,8 @@
 
 Static website built with Vue 3 and Vite. Visitor-facing content uses Serbian Cyrillic. Images are local; Google Fonts loads externally. There is no backend or online booking service.
 
+Page creation, shared content ownership, accessibility checks and larger refactoring proposals are documented in [docs/odrzavanje-i-kvalitet.txt](docs/odrzavanje-i-kvalitet.txt).
+
 ## Development and build
 
 Requires Node.js 20.19+ or 22.12+ and npm.
@@ -49,9 +51,13 @@ Edit target: FIRST image, the portrait restaurant hall photograph. SECOND image 
 
 ## Hosting
 
-The build creates Brotli and gzip copies of HTML, JavaScript, CSS and SVG. Configure the host to negotiate these using Accept-Encoding, with the matching Content-Encoding, original Content-Type and Vary: Accept-Encoding.
+The build retains Brotli and gzip copies of text resources. Cloudflare Pages also provides native response compression; uploading sidecars does not by itself configure filename negotiation. Do not link to `.gz` or `.br` files or add a global Content-Encoding header.
 
-Use `Cache-Control: public, max-age=31536000, immutable` for hashed `/assets/*` and `/images/optimized/*`. Use revalidation for HTML and unversioned original images. Publish builds atomically or keep older hashed assets until cached pages expire. Actual compression, caching and performance must be checked on the chosen host.
+Vite generates `dist/_headers` from the actual hashed JS/CSS bundle names and optimized image hash families. Only these receive `Cache-Control: public, max-age=31536000, immutable`; HTML and unversioned resources revalidate. The generator detaches the broader Cache-Control before setting an exception, and fails if the policy would exceed Cloudflare Pages' 100-rule limit. These headers apply to Pages static assets, not responses produced by Workers or Pages Functions.
+
+Deploy the complete `dist/`, including `_headers` and `_redirects`. Publish atomically and retain previous hashed assets while older open pages may still request them. Vite preview does not emulate Pages header/redirect rules. Run `npm run test:hosting` after the build to check the policy and all compression sidecars locally.
+
+Manual DNS/TLS/www redirect steps, measured production behavior, email-obfuscation diagnostics and post-deployment acceptance checks are in [docs/hosting-tehnicki-seo.txt](docs/hosting-tehnicki-seo.txt). No dashboard changes or deployments are performed by the build.
 
 ## Search visibility and publishing
 

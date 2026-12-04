@@ -30,7 +30,8 @@
   overflow-wrap: anywhere;
 }
 .contact-bar a {
-  flex-shrink: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* Sections span the page; only their content uses the centered .wrap width. */
@@ -332,7 +333,7 @@ main > section {
   text-align: center;
   color: #332b22;
 }
-.package-header h4 {
+.package-header :is(h3, h4) {
   font-family: inherit;
   font-size: 1.7rem;
   line-height: 1.2;
@@ -467,7 +468,7 @@ main > section {
   .pricing-grid {
     gap: 13px;
   }
-  .package-header h4 {
+  .package-header :is(h3, h4) {
     font-size: 1.4rem;
   }
   .package-header p {
@@ -540,7 +541,7 @@ main > section {
     max-width: 390px;
     margin-inline: auto;
   }
-  .package-header h4 {
+  .package-header :is(h3, h4) {
     font-size: 1.8rem;
   }
   .package-header p {
@@ -1563,6 +1564,7 @@ main p { color: #41463d; font-weight: 500; }
   .footer-socials { justify-content: flex-start; flex-direction: column; gap: 18px; margin-top: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   .reveal-target,
   .reveal-pending {
     opacity: 1;
@@ -2409,7 +2411,7 @@ main p { color: #41463d; font-weight: 500; }
   color: #76533d;
   font-size: 0.78rem;
 }
-.drinks-included h4 {
+.drinks-included-heading :is(h3, h4) {
   margin: 0;
   color: #5a3427;
   font-family: var(--serif);
@@ -2429,7 +2431,7 @@ main p { color: #41463d; font-weight: 500; }
   padding-right: 0;
   border-right: 0;
 }
-.drinks-included .drinks-grid h5 {
+.drinks-included .drinks-grid :is(h4, h5) {
   margin: 0 0 7px;
   color: #633f30;
   font-size: 0.85rem;
@@ -2469,7 +2471,7 @@ main p { color: #41463d; font-weight: 500; }
 .menu-items li:last-child {
   border-bottom: 0;
 }
-.menu-items h5 {
+.menu-items :is(h4, h5) {
   margin: 0;
   color: #53382a;
   font-family: var(--serif);
@@ -2551,7 +2553,7 @@ main p { color: #41463d; font-weight: 500; }
   letter-spacing: 0.06em;
 }
 .celebration-offer-board .celebration-pricing > h3,
-.celebration-offer-board h3 {
+.celebration-offer-board .offer-board-heading :is(h2, h3) {
   margin: 0;
   color: #fff4d2;
   font-family: var(--serif);
@@ -2572,7 +2574,7 @@ main p { color: #41463d; font-weight: 500; }
   padding: 0 0 13px;
   border-bottom: 1px solid rgba(79, 41, 22, 0.45);
 }
-.celebration-offer-board .drinks-included h4 {
+.celebration-offer-board .drinks-included-heading :is(h3, h4) {
   color: #352015;
   font-size: 2.05rem;
   text-transform: uppercase;
@@ -2585,7 +2587,7 @@ main p { color: #41463d; font-weight: 500; }
 .celebration-offer-board .drinks-included .drinks-grid > div {
   border-right-color: rgba(74, 42, 24, 0.42);
 }
-.celebration-offer-board .drinks-included .drinks-grid h5 {
+.celebration-offer-board .drinks-included .drinks-grid :is(h4, h5) {
   color: #3b2418;
   font-family: var(--serif);
   font-size: 1.08rem;
@@ -2609,7 +2611,7 @@ main p { color: #41463d; font-weight: 500; }
   background: linear-gradient(90deg, #372016, #65351e 50%, #372016);
   border-bottom: 2px solid #c99b52;
 }
-.celebration-offer-board .menu-card .package-header h4 {
+.celebration-offer-board .menu-card .package-header :is(h3, h4) {
   color: inherit;
   font-family: var(--serif);
   font-size: 2rem;
@@ -2628,7 +2630,7 @@ main p { color: #41463d; font-weight: 500; }
 .celebration-offer-board .menu-items li {
   border-bottom-color: rgba(91, 51, 29, 0.35);
 }
-.celebration-offer-board .menu-items h5 {
+.celebration-offer-board .menu-items :is(h4, h5) {
   color: #392217;
   font-size: 1.1rem;
 }
@@ -2644,7 +2646,7 @@ main p { color: #41463d; font-weight: 500; }
   box-shadow: inset 0 0 0 2px #ead092;
   background: linear-gradient(135deg, #f8dfaa, #ead09a 55%, #f6dfae);
 }
-.menu-agreement h4 {
+.menu-agreement :is(h2, h4) {
   margin: 0 0 10px;
   color: #392217;
   font-family: var(--serif);
@@ -2657,6 +2659,14 @@ main p { color: #41463d; font-weight: 500; }
   color: #4b3022;
   font-size: 0.86rem;
   line-height: 1.55;
+}
+.menu-agreement p + p { margin-top: 12px; }
+.celebration-price-notice {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto 24px;
+  text-align: center;
 }
 .menu-agreement strong {
   display: block;
@@ -3091,12 +3101,18 @@ main p { color: #41463d; font-weight: 500; }
   font-weight: 700;
   letter-spacing: 0.08em;
 }
-.activities .animal-copy h3 {
+.activities .animal-copy :is(h3, h4) {
   margin: 0;
   color: #294030;
   font-family: var(--serif);
   font-size: clamp(1.75rem, 2.05vw, 2.2rem);
   line-height: 1.08;
+}
+.animal-group-heading {
+  margin: 28px 0 22px;
+  color: var(--green);
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  line-height: 1.1;
 }
 .activities .animal-copy > p:not(.animal-number) {
   margin: 12px 0 18px;

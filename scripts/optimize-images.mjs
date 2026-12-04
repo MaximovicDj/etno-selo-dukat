@@ -8,6 +8,16 @@ import { restaurantMenu } from '../src/restaurantMenu.js';
 // Menu posters are opened through direct original links, never responsive images.
 const originalOnly = new Set(restaurantMenu.map(menu => menu.source));
 
+// Reviewed individually: do not lower the quality of the rest of the library.
+// Transparent photographs/illustrations do not inherently require lossless RGB.
+const overrides = {
+  'images/dukat-banner-optimized.webp': { quality: 76, lossless: false },
+  'images/stay-hero-blue-cottage.png': { quality: 76, lossless: false },
+  'images/wednesday-poster-sharp-v2.webp': { quality: 90, lossless: false },
+  'images/celebration-offer.jpg': { quality: 88, lossless: false, widths: [640, 960] },
+  'images/restaurant-homestead-watermark.png': { quality: 80, lossless: false, widths: [640, 960] },
+};
+
 const root = 'public/images';
 const output = `${root}/optimized`;
 await mkdir(output, { recursive: true });
@@ -29,13 +39,14 @@ async function walk(directory) {
     const width = metadata.autoOrient?.width || metadata.width;
     const height = metadata.autoOrient?.height || metadata.height;
     const logo = entry.name.startsWith('dukat-logo');
-    // Preserve text, logos and transparency losslessly; photos use lighter WebP.
-    const lossless = logo || metadata.hasAlpha || /^(menu-|celebration-offer|wednesday-poster)/.test(entry.name);
-    const quality = 80;
+    // Keep the established defaults, except for the explicitly reviewed sources.
+    const profile = overrides[source];
+    const lossless = profile?.lossless ?? (logo || metadata.hasAlpha || /^(menu-|celebration-offer|wednesday-poster)/.test(entry.name));
+    const quality = profile?.quality ?? 80;
     const maxWidth = Math.min(width, 1440);
     // Decorations currently request only the native size; the logo renders at 64–74px.
     const candidates = logo ? [80, 160, 240, Math.min(240, maxWidth)]
-      : backgroundImages.includes(source) ? [maxWidth]
+      : backgroundImages.includes(source) ? [...(profile?.widths || []), maxWidth]
       : [160, 320, 480, 640, 768, 960, 1280, maxWidth];
     const widths = [...new Set(candidates.filter(w => w <= maxWidth))].sort((a,b) => a-b);
     const settings = { version: 3, quality, lossless, maxWidth, effort: 6, smartSubsample: true, alphaQuality: 100 };

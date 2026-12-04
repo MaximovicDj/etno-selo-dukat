@@ -1,0 +1,127 @@
+[
+  {
+    "exitCode": 0,
+    "source": "images/dukat-banner-optimized.webp",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.113842,
+      "time_total": 0.138393,
+      "size_download": 571382,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+      "content_type": "image/webp",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:30:36.3284264+01:00",
+    "url": "https://etnoselodukat.rs/images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+    "variant": {
+      "width": 1186,
+      "height": 1326,
+      "src": "images/optimized/dukat-banner-optimized-40b9777981-1186.webp",
+      "encoding": "q80",
+      "bytes": 571382,
+      "sha256": "fcd7b517d253b8d6b58cfb3fe993bc94dc5b55368d81922658bf87386ccedcbc"
+    }
+  },
+  {
+    "exitCode": 0,
+    "source": "images/stay-hero-blue-cottage.png",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.054258,
+      "time_total": 0.083323,
+      "size_download": 467714,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+      "content_type": "image/webp",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:30:36.4634257+01:00",
+    "url": "https://etnoselodukat.rs/images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+    "variant": {
+      "width": 1024,
+      "height": 1536,
+      "src": "images/optimized/stay-hero-blue-cottage-97965640b7-1024.webp",
+      "encoding": "q80",
+      "bytes": 467714,
+      "sha256": "e341a4114ea1a7682a1f75a6be1ad493b5fb0f534e59ab649682b0cf68b861ac"
+    }
+  },
+  {
+    "exitCode": 0,
+    "source": "images/wednesday-poster-sharp-v2.webp",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.222176,
+      "time_total": 0.309679,
+      "size_download": 743436,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/images/optimized/wednesday-poster-sharp-v2-ad1629b13d-640.webp",
+      "content_type": "image/webp",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:30:36.8551130+01:00",
+    "url": "https://etnoselodukat.rs/images/optimized/wednesday-poster-sharp-v2-ad1629b13d-640.webp",
+    "variant": {
+      "width": 640,
+      "height": 909,
+      "src": "images/optimized/wednesday-poster-sharp-v2-ad1629b13d-640.webp",
+      "encoding": "lossless",
+      "bytes": 743436,
+      "sha256": "9966aa9efb9a9736addcc18aedb337f815ed5818099c0d16d8c4684330aaad68"
+    }
+  },
+  {
+    "exitCode": 0,
+    "source": "images/retouched/celebration-gallery-1-contrast-v3.png",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.083615,
+      "time_total": 0.124544,
+      "size_download": 300158,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-1086.webp",
+      "content_type": "image/webp",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:30:37.0416954+01:00",
+    "url": "https://etnoselodukat.rs/images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-1086.webp",
+    "variant": {
+      "width": 1086,
+      "height": 1448,
+      "src": "images/optimized/celebration-gallery-1-contrast-v3-91e8f15899-1086.webp",
+      "encoding": "q80",
+      "bytes": 300158,
+      "sha256": "6c383b31ec431dffeca1c7d0ce3f3ca7f4a295e48b0c0b5ca1c5d91ddaf1d212"
+    }
+  },
+  {
+    "exitCode": 0,
+    "source": "images/dukat-logo-enhanced.png",
+    "metrics": {
+      "http_code": 200,
+      "time_starttransfer": 0.093103,
+      "time_total": 0.10761,
+      "size_download": 71758,
+      "redirect_url": null,
+      "url_effective": "https://etnoselodukat.rs/images/optimized/dukat-logo-enhanced-a5a4b90b3a-240.webp",
+      "content_type": "image/webp",
+      "num_redirects": 0,
+      "http_version": "1.1"
+    },
+    "capturedAt": "2026-12-02T15:30:37.2555767+01:00",
+    "url": "https://etnoselodukat.rs/images/optimized/dukat-logo-enhanced-a5a4b90b3a-240.webp",
+    "variant": {
+      "width": 240,
+      "height": 240,
+      "src": "images/optimized/dukat-logo-enhanced-a5a4b90b3a-240.webp",
+      "encoding": "lossless",
+      "bytes": 71758,
+      "sha256": "287ef3c37b27bed35670f9d673dfa6d5bdd93e226f2f02d1207b82720e0f0b6a"
+    }
+  }
+]

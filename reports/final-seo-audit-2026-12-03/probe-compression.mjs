@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { gunzipSync, brotliDecompressSync } from 'node:zlib';
+const run=promisify(execFile);
+const out=path.dirname(fileURLToPath(import.meta.url));
+const result=JSON.parse(fs.readFileSync(path.join(out,'http-results.json'),'utf8'));
+const url=result.results.find(x=>x.name==='js').url;
+const responses=await Promise.all(['identity','gzip','br'].map(async encoding=>{
+  const base=path.join(out,'production','compression-'+encoding);
+  await run('curl.exe',['-sS','--max-time','30','-H','Accept-Encoding: '+encoding,'-D',base+'.headers.txt','-o',base+'.body',url]);
+  const body=fs.readFileSync(base+'.body');
+  const headers=fs.readFileSync(base+'.headers.txt','utf8');
+  const actual=headers.match(/^content-encoding:\s*(\S+)/im)?.[1] || 'identity';
+  const decoded=actual==='gzip'?gunzipSync(body):actual==='br'?brotliDecompressSync(body):body;
+  return {encoding,actual,bytes:body.length,decodedBytes:decoded.length,vary:headers.match(/^vary:\s*(.+)/im)?.[1]?.trim(),decoded};
+}));
+const reference=responses[0].decoded;
+const summary={url,capturedAt:new Date().toISOString(),responses:responses.map(({decoded,...x})=>({...x,matchesIdentity:decoded.equals(reference)})),note:'Confirms wire content encoding; does not prove that hosting reads build sidecars.'};
+fs.writeFileSync(path.join(out,'compression.json'),JSON.stringify(summary,null,2));
+console.log(JSON.stringify(summary,null,2));
